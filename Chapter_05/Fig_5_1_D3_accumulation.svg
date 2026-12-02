@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1550" height="842" viewBox="0 0 1550 842" role="img" aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif">
+  <title id="title">Time integration for one PDM in scurve_adder36</title>
+  <desc id="desc">Sixteen input bytes are accumulated in parallel in 16 banks. Each bank holds 180 unsigned 32-bit sums. For input word zero, the example values 200, 190 and 210 at byte zero sum to 600. Sixteen sums leave in the corresponding positions of a 512-bit word.</desc>
+  <rect x="0" y="0" width="1550" height="842" fill="#f5f8fa" stroke="none" stroke-width="1.5" rx="0"/>
+  <rect x="0" y="0" width="1550" height="109" fill="#173650" stroke="none" stroke-width="1.5" rx="0"/>
+  <text x="35" y="26" font-size="15" fill="#bfd9e7" font-weight="700" text-anchor="start">FIGURE 5.1  ·  ZYNQBOARD / SPB-2</text>
+  <text x="34" y="66" font-size="36" fill="white" font-weight="700" text-anchor="start">Time integration in scurve_adder36</text>
+  <text x="36" y="94" font-size="19" fill="#d7e8ef" font-weight="400" text-anchor="start">One PDM  ·  36 MAPMTs  ·  2,880 byte positions per input frame</text>
+  <rect x="28" y="130" width="1494" height="239" fill="white" stroke="#c5d7e1" stroke-width="1.5" rx="14"/>
+  <text x="52" y="165" font-size="24" fill="#173650" font-weight="700" text-anchor="start">From one GTU to an integrated frame</text>
+  <rect x="53" y="190" width="368" height="123" fill="#e7f2f8" stroke="#c5d7e1" stroke-width="1.5" rx="10"/>
+  <text x="71" y="223" font-size="22" fill="#286e9b" font-weight="700" text-anchor="start">DataProvider → input FIFO</text>
+  <text x="71" y="260" font-size="18" fill="#203c50" font-weight="400" text-anchor="start">180 input words per GTU</text>
+  <text x="71" y="289" font-size="17" fill="#48677c" font-weight="400" text-anchor="start">128 bits = 16 unsigned bytes</text>
+  <rect x="498" y="190" width="493" height="123" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="10"/>
+  <text x="516" y="223" font-size="22" fill="#08796e" font-weight="700" text-anchor="start">Accumulator memory</text>
+  <text x="516" y="260" font-size="18" fill="#203c50" font-weight="400" text-anchor="start">16 banks × 180 addresses</text>
+  <text x="516" y="289" font-size="17" fill="#48677c" font-weight="400" text-anchor="start">32-bit read, add and write at each position</text>
+  <rect x="1067" y="190" width="428" height="123" fill="#f0ecf7" stroke="#c5d7e1" stroke-width="1.5" rx="10"/>
+  <text x="1085" y="223" font-size="22" fill="#725496" font-weight="700" text-anchor="start">Output FIFO → DMA → DDR3</text>
+  <text x="1085" y="260" font-size="18" fill="#203c50" font-weight="400" text-anchor="start">180 words per integrated frame</text>
+  <text x="1085" y="289" font-size="17" fill="#48677c" font-weight="400" text-anchor="start">512 bits = 16 unsigned 32-bit sums</text>
+  <path d="M 425 252 H 489" stroke="#286e9b" stroke-width="3" fill="none"/>
+  <path d="M 483 247 L 493 252 L 483 257" stroke="#286e9b" stroke-width="3" fill="none"/>
+  <path d="M 995 252 H 1058" stroke="#08796e" stroke-width="3" fill="none"/>
+  <path d="M 1052 247 L 1062 252 L 1052 257" stroke="#08796e" stroke-width="3" fill="none"/>
+  <text x="53" y="344" font-size="18" fill="#48677c" font-weight="400" text-anchor="start">Each exposure starts with cleared sums. Every new input frame revisits the same 180 word addresses.</text>
+  <rect x="28" y="391" width="1494" height="422" fill="white" stroke="#c5d7e1" stroke-width="1.5" rx="14"/>
+  <text x="52" y="430" font-size="24" fill="#173650" font-weight="700" text-anchor="start">One word address across three GTUs</text>
+  <text x="57" y="469" font-size="19" fill="#48677c" font-weight="700" text-anchor="start">Word 0</text>
+  <text x="294" y="469" font-size="18" fill="#48677c" font-weight="700" text-anchor="middle">Byte 0</text>
+  <text x="427" y="469" font-size="18" fill="#48677c" font-weight="700" text-anchor="middle">Byte 1</text>
+  <text x="560" y="469" font-size="18" fill="#48677c" font-weight="700" text-anchor="middle">Byte 2</text>
+  <text x="674" y="469" font-size="18" fill="#48677c" font-weight="700" text-anchor="middle">…</text>
+  <text x="57" y="511" font-size="19" fill="#286e9b" font-weight="700" text-anchor="start">GTU 0</text>
+  <rect x="239.5" y="484" width="109" height="37" fill="#e6f3ef" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="294" y="510" font-size="19" fill="#203c50" font-weight="700" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">200</text>
+  <rect x="372.5" y="484" width="109" height="37" fill="#e7f2f8" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="427" y="510" font-size="19" fill="#203c50" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">4</text>
+  <rect x="505.5" y="484" width="109" height="37" fill="#e7f2f8" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="560" y="510" font-size="19" fill="#203c50" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">0</text>
+  <rect x="643.5" y="484" width="61" height="37" fill="#e7f2f8" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="674" y="510" font-size="19" fill="#203c50" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">…</text>
+  <text x="57" y="560" font-size="19" fill="#286e9b" font-weight="700" text-anchor="start">GTU 1</text>
+  <rect x="239.5" y="533" width="109" height="37" fill="#e6f3ef" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="294" y="559" font-size="19" fill="#203c50" font-weight="700" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">190</text>
+  <rect x="372.5" y="533" width="109" height="37" fill="#e7f2f8" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="427" y="559" font-size="19" fill="#203c50" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">3</text>
+  <rect x="505.5" y="533" width="109" height="37" fill="#e7f2f8" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="560" y="559" font-size="19" fill="#203c50" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">2</text>
+  <rect x="643.5" y="533" width="61" height="37" fill="#e7f2f8" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="674" y="559" font-size="19" fill="#203c50" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">…</text>
+  <text x="57" y="609" font-size="19" fill="#286e9b" font-weight="700" text-anchor="start">GTU 2</text>
+  <rect x="239.5" y="582" width="109" height="37" fill="#e6f3ef" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="294" y="608" font-size="19" fill="#203c50" font-weight="700" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">210</text>
+  <rect x="372.5" y="582" width="109" height="37" fill="#e7f2f8" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="427" y="608" font-size="19" fill="#203c50" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">5</text>
+  <rect x="505.5" y="582" width="109" height="37" fill="#e7f2f8" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="560" y="608" font-size="19" fill="#203c50" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">1</text>
+  <rect x="643.5" y="582" width="61" height="37" fill="#e7f2f8" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="674" y="608" font-size="19" fill="#203c50" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">…</text>
+  <path d="M 294 626 V 650 m -4 -6 l 4 6 4 -6" fill="none" stroke="#08796e" stroke-width="2"/>
+  <path d="M 427 626 V 650 m -4 -6 l 4 6 4 -6" fill="none" stroke="#08796e" stroke-width="2"/>
+  <path d="M 560 626 V 650 m -4 -6 l 4 6 4 -6" fill="none" stroke="#08796e" stroke-width="2"/>
+  <text x="57" y="685" font-size="18" fill="#08796e" font-weight="700" text-anchor="start">Output word 0</text>
+  <rect x="239.5" y="658" width="109" height="38" fill="#bee6dc" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="294" y="685" font-size="19" fill="#08796e" font-weight="700" text-anchor="middle">600</text>
+  <rect x="372.5" y="658" width="109" height="38" fill="#e6f3ef" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="427" y="685" font-size="19" fill="#08796e" font-weight="700" text-anchor="middle">12</text>
+  <rect x="505.5" y="658" width="109" height="38" fill="#e6f3ef" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="560" y="685" font-size="19" fill="#08796e" font-weight="700" text-anchor="middle">3</text>
+  <rect x="643.5" y="658" width="61" height="38" fill="#e6f3ef" stroke="none" stroke-width="1.5" rx="5"/>
+  <text x="674" y="685" font-size="19" fill="#08796e" font-weight="700" text-anchor="middle">…</text>
+  <text x="57" y="743" font-size="18" fill="#48677c" font-weight="400" text-anchor="start">The other 13 lanes follow the same rule.</text>
+  <path d="M 759 461 V 768" stroke="#c5d7e1" stroke-width="1.6"/>
+  <text x="799" y="482" font-size="22" fill="#08796e" font-weight="700" text-anchor="start">One sum wider than an input byte</text>
+  <text x="799" y="530" font-size="28" fill="#203c50" font-weight="700" text-anchor="start">200 + 190 + 210 = 600</text>
+  <text x="799" y="567" font-size="19" fill="#48677c" font-weight="400" text-anchor="start">8 bits per input sample</text>
+  <text x="799" y="600" font-size="19" fill="#48677c" font-weight="400" text-anchor="start">10 bits needed for 600</text>
+  <rect x="799" y="627" width="610" height="59" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="9"/>
+  <text x="818" y="664" font-size="22" fill="#08796e" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">32-bit field [31:0] = 0x00000258</text>
+  <text x="799" y="736" font-size="18" fill="#48677c" font-weight="400" text-anchor="start">Lane j is packed into bits [32j + 31 : 32j].</text>
+</svg>

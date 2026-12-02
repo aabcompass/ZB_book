@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1250" height="560" viewBox="0 0 1250 560" role="img">
+  <title id="title">How a photon-counting trigger forms a decision</title>
+  <desc id="desc">Four adjacent pixels define one macropixel. Three hits in one spatial window over three GTUs activate the window for nHot equal to two. The PDM decision uses overlapping windows over a longer interval.</desc>
+  <rect stroke-width="1.5" x="0" y="0" width="1250" height="560" fill="#f4f8fa" stroke="none" rx="0" />
+  <rect stroke-width="1.5" x="0" y="0" width="1250" height="105" fill="#173650" stroke="none" rx="0" />
+  <text font-size="15" font-weight="700" text-anchor="start" x="35" y="32" fill="#bedbe8">FIGURE 7.1   ·   ZYNQBOARD / SPB-2</text>
+  <text font-size="34" font-weight="700" text-anchor="start" x="34" y="77" fill="white">How a photon-counting trigger forms a decision</text>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#2879a5" />
+    </marker>
+    <marker id="green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#008575" />
+    </marker>
+    <marker id="gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#99631a" />
+    </marker>
+  </defs>
+  <rect stroke-width="1.5" x="28" y="128" width="388" height="290" fill="white" stroke="#cfdee8" rx="10" />
+  <rect stroke-width="1.5" x="434" y="128" width="788" height="290" fill="white" stroke="#cfdee8" rx="10" />
+  <text font-size="25" font-weight="700" text-anchor="start" x="50" y="166" fill="#173650">One macropixel</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="50" y="195" fill="#49657a">Sum four adjacent pixel counts.</text>
+  <rect stroke-width="1.5" x="54" y="225" width="44" height="44" fill="#dbedf6" stroke="none" rx="4" />
+  <text font-size="20" font-weight="700" text-anchor="middle" x="76" y="253" fill="#173650">3</text>
+  <rect stroke-width="1.5" x="102" y="225" width="44" height="44" fill="#c0e0ec" stroke="none" rx="4" />
+  <text font-size="20" font-weight="700" text-anchor="middle" x="124" y="253" fill="#173650">5</text>
+  <rect stroke-width="1.5" x="54" y="273" width="44" height="44" fill="#a9d2e3" stroke="none" rx="4" />
+  <text font-size="20" font-weight="700" text-anchor="middle" x="76" y="301" fill="#173650">4</text>
+  <rect stroke-width="1.5" x="102" y="273" width="44" height="44" fill="#cee8f0" stroke="none" rx="4" />
+  <text font-size="20" font-weight="700" text-anchor="middle" x="124" y="301" fill="#173650">6</text>
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="160,271 197,271" />
+  <text font-size="22" font-weight="700" text-anchor="start" x="215" y="266" fill="#173650">18 counts</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="215" y="294" fill="#49657a">in one GTU</text>
+  <text font-size="17" font-weight="700" text-anchor="start" x="50" y="358" fill="#008575">A hit is one bit per GTU.</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="50" y="385" fill="#49657a">Set it when the sum exceeds</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="50" y="406" fill="#49657a">the local background threshold.</text>
+  <text font-size="25" font-weight="700" text-anchor="start" x="460" y="166" fill="#173650">One window across three consecutive GTUs</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="460" y="195" fill="#49657a">Each square represents one macropixel. A filled square marks a hit.</text>
+  <rect stroke-width="1.5" x="470" y="226" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="502" y="226" width="28" height="28" fill="#008575" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="534" y="226" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="470" y="258" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="502" y="258" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="534" y="258" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="470" y="290" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="502" y="290" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="534" y="290" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <text font-size="16" font-weight="700" text-anchor="middle" x="516" y="348" fill="#49657a">GTU t − 2</text>
+  <rect stroke-width="1.5" x="633" y="226" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="665" y="226" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="697" y="226" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="633" y="258" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="665" y="258" width="28" height="28" fill="#008575" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="697" y="258" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="633" y="290" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="665" y="290" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="697" y="290" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <text font-size="16" font-weight="700" text-anchor="middle" x="679" y="348" fill="#49657a">GTU t − 1</text>
+  <rect stroke-width="1.5" x="796" y="226" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="828" y="226" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="860" y="226" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="796" y="258" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="828" y="258" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="860" y="258" width="28" height="28" fill="#008575" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="796" y="290" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="828" y="290" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <rect stroke-width="1.5" x="860" y="290" width="28" height="28" fill="#edf5fa" stroke="#b9d1da" rx="3" />
+  <text font-size="16" font-weight="700" text-anchor="middle" x="842" y="348" fill="#49657a">GTU t</text>
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="567,271 607,271" />
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="730,271 770,271" />
+  <polyline fill="none" stroke="#008575" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)" points="897,271 941,271" />
+  <rect stroke-width="1.5" x="958" y="220" width="236" height="107" fill="#e6f4f1" stroke="none" rx="10" />
+  <text font-size="18" font-weight="700" text-anchor="start" x="976" y="253" fill="#008575">3 hits in 27 samples</text>
+  <text font-size="18" font-weight="400" text-anchor="start" x="976" y="282" fill="#173650">nHot = 2</text>
+  <text font-size="17" font-weight="700" text-anchor="start" x="976" y="308" fill="#008575">Window is active</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="460" y="391" fill="#49657a">Repeat for all 22 × 22 window positions on the 24 × 24 macropixel map.</text>
+  <rect stroke-width="1.5" x="28" y="437" width="1194" height="95" fill="#e8f1f7" stroke="#cfdee8" rx="10" />
+  <text font-size="22" font-weight="700" text-anchor="start" x="50" y="474" fill="#173650">PDM decision</text>
+  <text font-size="18" font-weight="400" text-anchor="start" x="253" y="473" fill="#14334a">Count active windows in each GTU. Sum those counts over the last nLength GTUs.</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="253" y="505" fill="#008575">Mark the photon trigger word when this sum reaches nActive.</text>
+</svg>

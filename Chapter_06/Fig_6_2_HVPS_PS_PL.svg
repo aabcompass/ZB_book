@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="965px" version="1.1" viewBox="0 0 1850 965" width="1850px">
+  <defs>
+    <marker id="end_axi" markerHeight="11" markerUnits="userSpaceOnUse" markerWidth="13" orient="auto" refX="11" refY="5">
+      <path d="M0 0 L11 5 L0 10 Z" fill="#486DA7"/>
+    </marker>
+    <marker id="end_irq" markerHeight="11" markerUnits="userSpaceOnUse" markerWidth="13" orient="auto" refX="11" refY="5">
+      <path d="M0 0 L11 5 L0 10 Z" fill="#30806B"/>
+    </marker>
+    <marker id="end_serial" markerHeight="11" markerUnits="userSpaceOnUse" markerWidth="13" orient="auto" refX="11" refY="5">
+      <path d="M0 0 L11 5 L0 10 Z" fill="#BD7C34"/>
+    </marker>
+    <marker id="end_auto" markerHeight="11" markerUnits="userSpaceOnUse" markerWidth="13" orient="auto" refX="11" refY="5">
+      <path d="M0 0 L11 5 L0 10 Z" fill="#9B5C96"/>
+    </marker>
+    <marker id="end_neutral" markerHeight="11" markerUnits="userSpaceOnUse" markerWidth="13" orient="auto" refX="11" refY="5">
+      <path d="M0 0 L11 5 L0 10 Z" fill="#718395"/>
+    </marker>
+  </defs>
+  <g id="page_and_title">
+    <rect fill="#FFFFFF" height="965" rx="0" ry="0" stroke="none" stroke-width="2" width="1850" x="0" y="0"/>
+    <text fill="#17324A" font-family="Liberation Sans, Arial, sans-serif" font-size="37" font-weight="bold" x="68" y="62">High-voltage control: functional partition between PS and PL</text>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="70" y="102">ZynqBoard (Zynq-7000 SoC): software configuration, FPGA interfaces and autonomous cathode switching</text>
+  </g>
+  <g id="zynqboard">
+    <rect fill="#FAFBFC" height="696" rx="23" ry="23" stroke="#B9C9D5" stroke-width="2.8" width="1434" x="65" y="140"/>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="bold" x="88" y="174">ZynqBoard</text>
+    <g id="processing_system_ps">
+      <rect fill="#ECF7F1" height="614" rx="18" ry="18" stroke="#286D57" stroke-width="2.7" width="466" x="100" y="193"/>
+      <rect fill="#DBEFE4" height="64" rx="18" ry="18" stroke="none" stroke-width="0" width="466" x="100" y="193"/>
+      <rect fill="#DBEFE4" height="22" rx="0" ry="0" stroke="none" stroke-width="0" width="466" x="100" y="235"/>
+      <text fill="#286D57" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" x="333" y="235">PS  ·  ARM processor</text>
+      <rect fill="#FFFFFF" height="169" rx="13" ry="13" stroke="#B6D6C7" stroke-width="1.8" width="410" x="128" y="278"/>
+      <text fill="#286D57" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" x="154" y="316">HVPS control firmware</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="154" y="353">Channel ON/OFF; DAC settings</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="154" y="385">Readback, fault handling</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="154" y="417">Interrupt processing; event log</text>
+      <rect fill="#FFFFFF" height="164" rx="13" ry="13" stroke="#B6D6C7" stroke-width="1.8" width="410" x="128" y="509"/>
+      <text fill="#286D57" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" x="154" y="550">Cathode and ADCV setup</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="154" y="588">Manual 18-bit cathode code</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="154" y="619">Automatic mode and timing</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="154" y="650">EC-to-HVPS channel mapping</text>
+    </g>
+    <g id="programmable_logic_pl">
+      <rect fill="#EFF6FC" height="614" rx="18" ry="18" stroke="#2D699B" stroke-width="2.7" width="801" x="654" y="193"/>
+      <rect fill="#DCEBFA" height="64" rx="18" ry="18" stroke="none" stroke-width="0" width="801" x="654" y="193"/>
+      <rect fill="#DCEBFA" height="22" rx="0" ry="0" stroke="none" stroke-width="0" width="801" x="654" y="235"/>
+      <text fill="#2D699B" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" x="1054" y="235">PL  ·  FPGA hardware</text>
+      <rect fill="#FFFFFF" height="169" rx="13" ry="13" stroke="#A9C5DF" stroke-width="1.8" width="707" x="710" y="278"/>
+      <text fill="#2D699B" font-family="Liberation Sans, Arial, sans-serif" font-size="27" font-weight="bold" x="739" y="315">Serial peripheral controller</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="739" y="354">SPI transactions: GPIO expanders and DACs</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="739" y="390">Input status: HVON / HVOK; interrupt output</text>
+      <rect fill="#FFFFFF" height="164" rx="13" ry="13" stroke="#A9C5DF" stroke-width="1.8" width="707" x="710" y="509"/>
+      <text fill="#2D699B" font-family="Liberation Sans, Arial, sans-serif" font-size="27" font-weight="bold" x="739" y="547">Cathode command generator</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="739" y="586">Select manual or automatic 18-bit command</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="739" y="622">Generate DATA_HV, CLK_HV and GTU_HV</text>
+      <rect fill="#FAF6FD" height="99" rx="13" ry="13" stroke="#C8ADD0" stroke-width="1.9" width="707" x="710" y="701"/>
+      <text fill="#9B5C96" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" x="739" y="737">ADCV option: pixel thresholds</text>
+      <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" x="739" y="772">Pixel counts → 9 EC flags → timers → state 3 ↔ 2</text>
+    </g>
+  </g>
+  <g id="external_hvps_context">
+    <rect fill="#FFF8EE" height="614" rx="18" ry="18" stroke="#A56D30" stroke-width="2.7" width="260" x="1540" y="193"/>
+    <rect fill="#FCEED8" height="64" rx="18" ry="18" stroke="none" stroke-width="0" width="260" x="1540" y="193"/>
+    <rect fill="#FCEED8" height="22" rx="0" ry="0" stroke="none" stroke-width="0" width="260" x="1540" y="235"/>
+    <text fill="#A56D30" font-family="Liberation Sans, Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" x="1670" y="235">HVPS hardware</text>
+    <rect fill="#FFFFFF" height="169" rx="13" ry="13" stroke="#D7B993" stroke-width="1.8" width="219" x="1561" y="278"/>
+    <text fill="#A56D30" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" x="1670" y="318">Interface PCB</text>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" x="1670" y="354">3 × MCP23S08</text>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" x="1670" y="385">3 × MAX5135</text>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" x="1670" y="419">ON/OFF, HVOK, DAC</text>
+    <rect fill="#FFFFFF" height="164" rx="13" ry="13" stroke="#D7B993" stroke-width="1.8" width="219" x="1561" y="509"/>
+    <text fill="#A56D30" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="bold" text-anchor="middle" x="1670" y="549">Cathode interface</text>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="normal" text-anchor="middle" x="1670" y="589">3 × 74HC595</text>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" x="1670" y="623">Switches (9 ECs)</text>
+    <rect fill="#FFFFFF" height="99" rx="13" ry="13" stroke="#D7B993" stroke-width="1.8" width="219" x="1561" y="701"/>
+    <text fill="#A56D30" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="bold" text-anchor="middle" x="1670" y="738">9 CW generators</text>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="normal" text-anchor="middle" x="1670" y="773">Current trip → OFF</text>
+  </g>
+  <g id="ps_pl_control_and_status_paths">
+    <polyline fill="none" marker-end="url(#end_axi)" points="540,310 706,310" stroke="#486DA7" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <text fill="#486DA7" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" x="625" y="294">AXI write</text>
+    <polyline fill="none" marker-end="url(#end_axi)" points="706,364 540,364" stroke="#486DA7" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3"/>
+    <text fill="#486DA7" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" x="625" y="349">AXI read</text>
+    <polyline fill="none" marker-end="url(#end_irq)" points="706,417 540,417" stroke="#30806B" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"/>
+    <text fill="#30806B" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="624" y="401">PL → PS IRQ</text>
+    <polyline fill="none" marker-end="url(#end_axi)" points="540,578 706,578" stroke="#486DA7" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <text fill="#486DA7" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" x="624" y="560">AXI4-Lite</text>
+  </g>
+  <g id="pl_hvps_external_signal_paths">
+    <polyline fill="none" marker-end="url(#end_serial)" points="1418,323 1557,323" stroke="#BD7C34" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <text fill="#A56D30" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" x="1487" y="305">SPI signals</text>
+    <polyline fill="none" marker-end="url(#end_irq)" points="1558,412 1418,412" stroke="#30806B" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <text fill="#30806B" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" x="1488" y="392">MISO / INT</text>
+    <polyline fill="none" marker-end="url(#end_serial)" points="1418,577 1557,577" stroke="#BD7C34" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <text fill="#A56D30" font-family="Liberation Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" x="1487" y="556">DATA / CLK / GTU</text>
+  </g>
+  <g id="autonomous_pl_adcv_feedback">
+    <polyline fill="none" marker-end="url(#end_auto)" points="1340,700 1340,674" stroke="#9B5C96" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <text fill="#9B5C96" font-family="Liberation Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="end" x="1306" y="693">auto</text>
+  </g>
+  <g id="pdm_pixel_data_to_pl">
+    <rect fill="#F5F8FA" height="78" rx="12" ry="12" stroke="#CED9E2" stroke-width="1.6" width="427" x="310" y="847"/>
+    <text fill="#17324A" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" x="522" y="877">PDM data from Artix</text>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" x="522" y="904">Photon counts per GTU</text>
+    <polyline fill="none" marker-end="url(#end_neutral)" points="738,884 767,884 767,806" stroke="#718395" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"/>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="normal" x="796" y="899">to PL illumination logic</text>
+  </g>
+  <g id="figure_notes_and_legend">
+    <text fill="#9B5C96" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="bold" x="1225" y="882">With ADCV, the PL handles each event</text>
+    <polyline fill="none" marker-end="url(#end_axi)" points="78,946 122,946" stroke="#486DA7" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"/>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="normal" x="136" y="952">AXI control / readback</text>
+    <polyline fill="none" marker-end="url(#end_irq)" points="460,946 504,946" stroke="#30806B" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"/>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="normal" x="520" y="952">Status / interrupt</text>
+    <polyline fill="none" marker-end="url(#end_serial)" points="840,946 884,946" stroke="#BD7C34" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"/>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="normal" x="900" y="952">HVPS interface signals</text>
+    <polyline fill="none" marker-end="url(#end_auto)" points="1292,946 1336,946" stroke="#9B5C96" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"/>
+    <text fill="#4F6779" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="normal" x="1352" y="952">Autonomous feedback</text>
+  </g>
+</svg>

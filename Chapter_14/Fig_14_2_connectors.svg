@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="657" viewBox="0 0 1200 657" role="img">
+  <title>ZynqBoard connector map</title>
+  <desc>Functional grouping of the six Cross Board connectors, CLKB, HVPS, Ethernet, auxiliary ports, and the DC supply. Positions are schematic.</desc>
+  <rect x="0" y="0" width="1200" height="657" fill="#f7fafb" stroke="none" rx="0" />
+  <rect x="0" y="0" width="1200" height="94" fill="#18374f" stroke="none" rx="0" />
+  <text x="32" y="32" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#c4dbe7">FIGURE 14.2  ·  ZYNQBOARD / SPB-2</text>
+  <text x="32" y="74" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#ffffff">ZynqBoard connector map</text>
+  <rect x="30" y="111" width="1140" height="52" fill="#edf5fa" stroke="#c7d9e3" rx="10" />
+  <text x="53" y="144" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#267da9">DC input</text>
+  <text x="195" y="144" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#1c374f">11–14 V DC</text>
+  <text x="450" y="144" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#1c374f">12 V nominal</text>
+  <text x="1146" y="144" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#4b677e">Board interface designators</text>
+  <rect x="30" y="180" width="704" height="320" fill="#ffffff" stroke="#c7d9e3" rx="10" />
+  <rect x="751" y="180" width="419" height="320" fill="#ffffff" stroke="#c7d9e3" rx="10" />
+  <text x="50" y="216" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#18374f">Three Cross Board interfaces</text>
+  <text x="50" y="247" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#4b677e">Daughtercard</text>
+  <text x="258" y="247" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#4b677e">Configuration</text>
+  <text x="445" y="247" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#4b677e">Readout link</text>
+  <rect x="48" y="263" width="667" height="53" fill="#edf5fa" stroke="none" rx="6" />
+  <text x="62" y="295" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#18374f">Cross Board 0</text>
+  <text x="260" y="295" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#267da9">X25</text>
+  <text x="445" y="295" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#008577">X26</text>
+  <text x="512" y="295" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#1c374f">→  Zynq HP33</text>
+  <rect x="48" y="326" width="667" height="53" fill="#f7fafb" stroke="none" rx="6" />
+  <text x="62" y="358" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#18374f">Cross Board 1</text>
+  <text x="260" y="358" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#267da9">X27</text>
+  <text x="445" y="358" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#008577">X28</text>
+  <text x="512" y="358" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#1c374f">→  Zynq HP34</text>
+  <rect x="48" y="389" width="667" height="53" fill="#edf5fa" stroke="none" rx="6" />
+  <text x="62" y="421" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#18374f">Cross Board 2</text>
+  <text x="260" y="421" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#267da9">X29</text>
+  <text x="445" y="421" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#008577">X30</text>
+  <text x="512" y="421" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#1c374f">→  Zynq HP35</text>
+  <text x="50" y="475" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#4b677e">Each readout link carries DATA, FRAME and a forwarded clock.</text>
+  <text x="771" y="216" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#18374f">External instruments and host</text>
+  <text x="772" y="268" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#008577">X3</text>
+  <text x="854" y="268" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#18374f">Clock Board</text>
+  <text x="772" y="293" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#4b677e">Clock, PPS, trigger and BUSY</text>
+  <line x1="772" y1="308" x2="1148" y2="308" stroke="#c7d9e3" stroke-width="1" />
+  <text x="772" y="347" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#008577">X4</text>
+  <text x="854" y="347" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#18374f">HVPS controller</text>
+  <text x="772" y="372" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#4b677e">Nine differential control/status pairs</text>
+  <line x1="772" y1="387" x2="1148" y2="387" stroke="#c7d9e3" stroke-width="1" />
+  <text x="772" y="426" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#008577">X21</text>
+  <text x="854" y="426" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#18374f">Ethernet</text>
+  <text x="772" y="451" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#4b677e">MDI through T1 to the network</text>
+  <rect x="30" y="518" width="704" height="108" fill="#e5f3ef" stroke="#c7d9e3" rx="10" />
+  <text x="51" y="550" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#18374f">Auxiliary interfaces</text>
+  <text x="51" y="581" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#008577">X7 / X9 / X10 / X12</text>
+  <text x="275" y="581" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#1c374f">Auxiliary trigger and GTX connections</text>
+  <text x="51" y="607" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#008577">X24</text>
+  <text x="275" y="607" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#1c374f">GPS-related signals in the PCB netlist</text>
+  <rect x="751" y="518" width="419" height="108" fill="#fbf1e0" stroke="#c7d9e3" rx="10" />
+  <text x="771" y="550" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#18374f">Supply current</text>
+  <text x="771" y="581" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#1c374f">ZynqBoard + 3 configured Cross Boards</text>
+  <text x="1148" y="581" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#aa6514">0.7 A</text>
+  <text x="771" y="607" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#1c374f">PDM with analog electronics</text>
+  <text x="1148" y="607" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#aa6514">1 A</text>
+</svg>

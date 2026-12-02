@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="494" viewBox="0 0 1200 494" role="img">
+  <title>One D1D3 acquisition session</title>
+  <desc>Independent D1 and D3 acquisition between start and stop. A partial D1 file and the HV log are published at stop.</desc>
+  <rect x="0" y="0" width="1200" height="494" fill="#f6f9fb" stroke="none" rx="0" />
+  <rect x="0" y="0" width="1200" height="94" fill="#18374f" stroke="none" rx="0" />
+  <text x="34" y="31" fill="#bcd6e3" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start">FIGURE 10.1  ·  ZYNQBOARD / SPB-2</text>
+  <text x="34" y="73" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="33" font-weight="700" text-anchor="start">One D1D3 acquisition session</text>
+  <rect x="30" y="118" width="1140" height="294" fill="#ffffff" stroke="#c5d8e2" rx="10" />
+  <text x="54" y="160" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start">Acquisition timeline</text>
+  <text x="340" y="192" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Start</text>
+  <line x1="340" y1="204" x2="340" y2="385" stroke="#c5d8e2" stroke-width="2" stroke-dasharray="7 6" />
+  <text x="880" y="192" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Stop</text>
+  <line x1="880" y1="204" x2="880" y2="385" stroke="#c5d8e2" stroke-width="2" stroke-dasharray="7 6" />
+  <text x="60" y="253" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">D1 trigger windows</text>
+  <text x="60" y="277" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">One window per trigger</text>
+  <line x1="340" y1="253" x2="880" y2="253" stroke="#287aa4" stroke-width="2" />
+  <rect x="393" y="236" width="36" height="32" fill="#eff5fa" stroke="#287aa4" rx="4" />
+  <circle cx="411" cy="252" r="6" fill="#287aa4" />
+  <rect x="482" y="236" width="36" height="32" fill="#eff5fa" stroke="#287aa4" rx="4" />
+  <circle cx="500" cy="252" r="6" fill="#287aa4" />
+  <rect x="602" y="236" width="36" height="32" fill="#eff5fa" stroke="#287aa4" rx="4" />
+  <circle cx="620" cy="252" r="6" fill="#287aa4" />
+  <rect x="770" y="236" width="36" height="32" fill="#eff5fa" stroke="#287aa4" rx="4" />
+  <circle cx="788" cy="252" r="6" fill="#287aa4" />
+  <text x="913" y="247" fill="#287aa4" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">Close final</text>
+  <text x="913" y="272" fill="#287aa4" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">D1 group</text>
+  <text x="60" y="335" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">D3 integration</text>
+  <text x="60" y="360" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Successive exposures</text>
+  <rect x="342.0" y="315" width="63" height="38" fill="#e7f4f0" stroke="#008677" rx="3" />
+  <rect x="409.5" y="315" width="63" height="38" fill="#e7f4f0" stroke="#008677" rx="3" />
+  <rect x="477.0" y="315" width="63" height="38" fill="#e7f4f0" stroke="#008677" rx="3" />
+  <rect x="544.5" y="315" width="63" height="38" fill="#e7f4f0" stroke="#008677" rx="3" />
+  <rect x="612.0" y="315" width="63" height="38" fill="#e7f4f0" stroke="#008677" rx="3" />
+  <rect x="679.5" y="315" width="63" height="38" fill="#e7f4f0" stroke="#008677" rx="3" />
+  <rect x="747.0" y="315" width="63" height="38" fill="#e7f4f0" stroke="#008677" rx="3" />
+  <rect x="814.5" y="315" width="63" height="38" fill="#e7f4f0" stroke="#008677" rx="3" />
+  <text x="913" y="331" fill="#008677" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start">Publish full series</text>
+  <text x="913" y="354" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">of 100 frames</text>
+  <text x="55" y="391" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Schematic timing. The number of exposures shown is illustrative.</text>
+  <rect x="30" y="429" width="1140" height="44" fill="#e7f4f0" stroke="#c5d8e2" rx="10" />
+  <text x="52" y="458" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">After stop, the CPU retrieves the remaining D1 file and the high-voltage log over FTP.</text>
+</svg>

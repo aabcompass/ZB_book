@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 804" width="1440" height="804" role="img" aria-labelledby="title desc">
+  <title id="title">Byte alignment and burst boundaries using FRAME</title>
+  <desc id="desc">Sixteen serial FRAME bits change from eight ones to eight zeros. The two aligned byte windows contain FF and 00. A shifted window across the falling edge contains four ones and four zeros. The receiver output is shown before, during and after a burst: VALID rises on word 1 and LAST is high with VALID on word 72.</desc>
+  <rect x="0" y="0" width="1440" height="804" rx="0" fill="white" stroke="none" />
+  <rect x="0" y="0" width="1440" height="9" rx="0" fill="#183552" stroke="none" />
+  <text x="39" y="59" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="38" font-weight="bold" text-anchor="start">Byte alignment and burst boundaries using FRAME</text>
+  <text x="41" y="95" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" text-anchor="start">Artix-7 to Zynq PL   •   one receive path   •   nominal 10 ns per byte</text>
+  <rect x="36" y="124" width="1368" height="322" rx="16" fill="#f6fafc" stroke="#c7d9e6" />
+  <rect x="61" y="143" width="40" height="33" rx="12" fill="#183552" stroke="none" />
+  <text x="81" y="166" fill="white" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" text-anchor="middle">A</text>
+  <text x="118" y="167" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="start">Serial FRAME at the end of a burst</text>
+  <text x="66" y="249" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="start">Serial bit slots</text>
+  <rect x="330" y="213" width="56" height="56" rx="4" fill="#cfece6" stroke="none" />
+  <text x="358.0" y="250" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <rect x="388" y="213" width="56" height="56" rx="4" fill="#cfece6" stroke="none" />
+  <text x="416.0" y="250" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <rect x="446" y="213" width="56" height="56" rx="4" fill="#cfece6" stroke="none" />
+  <text x="474.0" y="250" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <rect x="504" y="213" width="56" height="56" rx="4" fill="#cfece6" stroke="none" />
+  <text x="532.0" y="250" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <rect x="562" y="213" width="56" height="56" rx="4" fill="#cfece6" stroke="none" />
+  <text x="590.0" y="250" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <rect x="620" y="213" width="56" height="56" rx="4" fill="#cfece6" stroke="none" />
+  <text x="648.0" y="250" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <rect x="678" y="213" width="56" height="56" rx="4" fill="#cfece6" stroke="none" />
+  <text x="706.0" y="250" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <rect x="736" y="213" width="56" height="56" rx="4" fill="#cfece6" stroke="none" />
+  <text x="764.0" y="250" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <rect x="794" y="213" width="56" height="56" rx="4" fill="#e2eaf0" stroke="none" />
+  <text x="822.0" y="250" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="852" y="213" width="56" height="56" rx="4" fill="#e2eaf0" stroke="none" />
+  <text x="880.0" y="250" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="910" y="213" width="56" height="56" rx="4" fill="#e2eaf0" stroke="none" />
+  <text x="938.0" y="250" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="968" y="213" width="56" height="56" rx="4" fill="#e2eaf0" stroke="none" />
+  <text x="996.0" y="250" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="1026" y="213" width="56" height="56" rx="4" fill="#e2eaf0" stroke="none" />
+  <text x="1054.0" y="250" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="1084" y="213" width="56" height="56" rx="4" fill="#e2eaf0" stroke="none" />
+  <text x="1112.0" y="250" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="1142" y="213" width="56" height="56" rx="4" fill="#e2eaf0" stroke="none" />
+  <text x="1170.0" y="250" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="1200" y="213" width="56" height="56" rx="4" fill="#e2eaf0" stroke="none" />
+  <text x="1228.0" y="250" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <line x1="793" y1="192" x2="793" y2="274" stroke="#183552" stroke-width="2" stroke-dasharray="4 3" />
+  <text x="794" y="192" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="normal" text-anchor="middle">FRAME falls</text>
+  <text x="66" y="306" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" text-anchor="start">Aligned windows</text>
+  <path d="M 332 281 v 8 H 790 v -8" fill="none" stroke="#007b6c" stroke-width="3" />
+  <text x="561.0" y="314" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">0xFF  ·  valid byte</text>
+  <path d="M 796 281 v 8 H 1254 v -8" fill="none" stroke="#4b6278" stroke-width="3" />
+  <text x="1025.0" y="314" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">0x00  ·  idle</text>
+  <text x="66" y="374" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" text-anchor="start">Shifted window</text>
+  <path d="M 564 342 v 8 H 1022 v -8" fill="none" stroke="#734c94" stroke-width="3" />
+  <text x="793.0" y="375" fill="#734c94" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Mixed byte  ·  BITSLIP request</text>
+  <text x="66" y="419" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal" text-anchor="start">One BITSLIP command acts on all 14 inputs of this receiver. The other two receivers align independently.</text>
+  <rect x="36" y="462" width="1368" height="304" rx="16" fill="#f6fafc" stroke="#c7d9e6" />
+  <rect x="61" y="481" width="40" height="33" rx="12" fill="#183552" stroke="none" />
+  <text x="81" y="504" fill="white" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" text-anchor="middle">B</text>
+  <text x="118" y="505" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="start">One complete burst at the receiver output</text>
+  <rect x="351.0" y="532" width="194.4" height="43" rx="5" fill="#e6edf1" stroke="none" />
+  <text x="448.7" y="560" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="middle">Idle</text>
+  <text x="448.7" y="614" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <text x="448.7" y="667" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="550.4" y="532" width="194.4" height="43" rx="5" fill="#dceef7" stroke="none" />
+  <text x="648.1" y="560" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="middle">Word 1</text>
+  <rect x="550.4" y="578" width="194.4" height="105" rx="5" fill="#e1f2ed" stroke="none" />
+  <text x="648.1" y="614" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <text x="648.1" y="667" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="749.8" y="532" width="194.4" height="43" rx="5" fill="#dceef7" stroke="none" />
+  <text x="847.5" y="560" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="middle">Words 2–71</text>
+  <text x="847.5" y="614" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <text x="847.5" y="667" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <rect x="949.2" y="532" width="194.4" height="43" rx="5" fill="#dceef7" stroke="none" />
+  <text x="1046.9" y="560" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="middle">Word 72</text>
+  <rect x="949.2" y="578" width="194.4" height="105" rx="5" fill="#e1f2ed" stroke="none" />
+  <text x="1046.9" y="614" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <text x="1046.9" y="667" fill="#007b6c" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+  <rect x="1148.6" y="532" width="194.4" height="43" rx="5" fill="#e6edf1" stroke="none" />
+  <text x="1246.3" y="560" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="middle">Idle</text>
+  <text x="1246.3" y="614" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <text x="1246.3" y="667" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0</text>
+  <line x1="65" y1="578" x2="1346" y2="578" stroke="#c7d9e6" stroke-width="1" />
+  <line x1="65" y1="629" x2="1346" y2="629" stroke="#c7d9e6" stroke-width="1" />
+  <line x1="65" y1="684" x2="1346" y2="684" stroke="#c7d9e6" stroke-width="1" />
+  <text x="66" y="560" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="start">DATA[95:0]</text>
+  <text x="66" y="614" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="start">VALID</text>
+  <text x="66" y="667" fill="#183552" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="start">LAST</text>
+  <text x="66" y="726" fill="#4b6278" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal" text-anchor="start">Each valid clock carries one byte per lane. VALID starts at word 1. The falling edge of FRAME marks word 72 with LAST.</text>
+</svg>

@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1310" viewBox="0 0 2100 1310" version="1.1">
+  <title>SPB-2: Artix-7 to Zynq-7000 data reception</title>
+  <desc>Editable SVG functional reconstruction of SPB-2 Artix to Zynq LVDS DDR links, 12 scientific payload lanes per Artix and the Zynq SelectIO/BITSLIP receiver. 14 configured SelectIO inputs are not 14 scientific payload lanes. Data-rate calculations assume 1.05 us GTU and 72 bytes per MAPMT. The PCB manufacturer controls differential impedance and guarantees 100 Ω. Payload rates are computed as bytes per GTU divided by the GTU period.</desc>
+  <defs>
+    <marker id="m-blue" markerWidth="13" markerHeight="13" refX="12" refY="6.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L12 6.5 L1 12 Z" fill="#2C78AB"/>
+    </marker>
+    <marker id="m-purple" markerWidth="13" markerHeight="13" refX="12" refY="6.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L12 6.5 L1 12 Z" fill="#8560AA"/>
+    </marker>
+    <marker id="m-teal" markerWidth="13" markerHeight="13" refX="12" refY="6.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L12 6.5 L1 12 Z" fill="#138B7A"/>
+    </marker>
+    <marker id="m-amber" markerWidth="13" markerHeight="13" refX="12" refY="6.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L12 6.5 L1 12 Z" fill="#BA7D2D"/>
+    </marker>
+  </defs>
+  <g id="header">
+    <rect x="0" y="0" width="2100" height="1310" rx="0" ry="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+    <rect x="0" y="0" width="2100" height="11" rx="0" ry="0" fill="#17324F" stroke="#17324F" stroke-width="0"/>
+    <text x="66" y="91" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="47" font-weight="700">SPB-2: Artix-7 → Zynq-7000 data reception</text>
+    <text x="68" y="143" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="400">Three source-synchronous LVDS links   •   400 MHz forwarded clock   •   DDR serial payload</text>
+    <line x1="68" y1="181" x2="2032" y2="181" stroke="#D5E3ED" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g id="three_parallel_interfaces">
+    <rect x="60" y="205" width="1980" height="539" rx="23" ry="23" fill="#F9FCFE" stroke="#D6E5EE" stroke-width="2"/>
+    <text x="89" y="250" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="700">A  /  Three independent Artix receive paths</text>
+    <text x="2003" y="249" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end">One identical receiver per Cross Board</text>
+    <text x="86" y="289" fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">ARTIX / SOURCE</text>
+    <text x="410" y="289" fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">LVDS CONNECTION</text>
+    <text x="771" y="289" fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">ZYNQ SELECTIO</text>
+    <text x="1103" y="289" fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">FRAME ALIGNMENT</text>
+    <text x="1420" y="289" fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">RX OUTPUT</text>
+    <rect x="1790" y="318" width="223" height="369" rx="18" ry="18" fill="#EBF2F9" stroke="#BBD9E9" stroke-width="2"/>
+    <text x="1901.5" y="362" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle">Data</text>
+    <text x="1901.5" y="394" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle">Converter</text>
+    <line x1="1812" y1="417" x2="1991" y2="417" stroke="#BBD9E9" stroke-width="2" stroke-linecap="round"/>
+    <text x="1901" y="458" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">3 input clocks</text>
+    <text x="1901" y="488" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle">CDC / FIFO</text>
+    <text x="1901" y="517" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle">multiplexing</text>
+    <rect x="1820" y="550" width="162" height="43" rx="10" ry="10" fill="#EAF5FB" stroke="#BBD9E9" stroke-width="1.4"/>
+    <text x="1901.0" y="577.79" fill="#2C78AB" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">next section</text>
+    <text x="1901" y="611" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle">AXIS output</text>
+    <text x="1901" y="644" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">after remap</text>
+    <rect x="84" y="319" width="267" height="102" rx="15" ry="15" fill="#E9F7F3" stroke="#B9DCD3" stroke-width="1.6"/>
+    <rect x="84" y="319" width="7" height="102" rx="3" ry="3" fill="#138B7A" stroke="#138B7A" stroke-width="0"/>
+    <text x="108" y="355" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700">Artix-7  ·  link 0</text>
+    <text x="108" y="387" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400">XC7A35T  ·  12 MAPMT</text>
+    <rect x="402" y="319" width="326" height="102" rx="12" ry="12" fill="#FFFFFF" stroke="#C9DCE8" stroke-width="1.5"/>
+    <line x1="421" y1="341" x2="477" y2="341" stroke="#2C78AB" stroke-width="5" stroke-linecap="round"/>
+    <line x1="421" y1="365" x2="477" y2="365" stroke="#138B7A" stroke-width="4" stroke-linecap="round"/>
+    <line x1="421" y1="389" x2="477" y2="389" stroke="#8560AA" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="490" y="347" fill="#2C78AB" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">12 × DATA · DDR</text>
+    <text x="490" y="371" fill="#138B7A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">FRAME · LVDS</text>
+    <text x="490" y="395" fill="#8560AA" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">CLK · 400 MHz</text>
+    <rect x="771" y="319" width="263" height="102" rx="15" ry="15" fill="#EAF5FB" stroke="#BBD9E9" stroke-width="1.6"/>
+    <rect x="771" y="319" width="7" height="102" rx="3" ry="3" fill="#2C78AB" stroke="#2C78AB" stroke-width="0"/>
+    <text x="795" y="355" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">SelectIO / ISERDES</text>
+    <text x="795" y="387" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">14 × 1:8 DDR</text>
+    <text x="795" y="412" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">LVDS · input delay</text>
+    <rect x="1100" y="319" width="262" height="102" rx="15" ry="15" fill="#F4EFFA" stroke="#D8C9EA" stroke-width="1.6"/>
+    <rect x="1100" y="319" width="7" height="102" rx="3" ry="3" fill="#8560AA" stroke="#8560AA" stroke-width="0"/>
+    <text x="1124" y="355" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">BITSLIP / FRAME</text>
+    <text x="1124" y="387" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">0x00 / 0xFF alignment</text>
+    <text x="1124" y="412" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">VALID · LAST</text>
+    <rect x="1410" y="319" width="289" height="102" rx="15" ry="15" fill="#E9F7F3" stroke="#B9DCD3" stroke-width="1.6"/>
+    <rect x="1410" y="319" width="7" height="102" rx="3" ry="3" fill="#138B7A" stroke="#138B7A" stroke-width="0"/>
+    <text x="1434" y="355" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">Byte-parallel receive</text>
+    <text x="1434" y="387" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">12 × 8b = 96b</text>
+    <text x="1434" y="412" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">clk_art  ≈ 100 MHz</text>
+    <path d="M351 371 H397" fill="none" stroke="#2C78AB" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-blue)"/>
+    <path d="M729 371 H766" fill="none" stroke="#2C78AB" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-blue)"/>
+    <path d="M1036 371 H1095" fill="none" stroke="#8560AA" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-purple)"/>
+    <path d="M1364 371 H1405" fill="none" stroke="#138B7A" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-teal)"/>
+    <path d="M1702 371 H1783" fill="none" stroke="#2C78AB" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-blue)"/>
+    <rect x="84" y="438" width="267" height="102" rx="15" ry="15" fill="#E9F7F3" stroke="#B9DCD3" stroke-width="1.6"/>
+    <rect x="84" y="438" width="7" height="102" rx="3" ry="3" fill="#138B7A" stroke="#138B7A" stroke-width="0"/>
+    <text x="108" y="474" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700">Artix-7  ·  link 1</text>
+    <text x="108" y="506" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400">XC7A35T  ·  12 MAPMT</text>
+    <rect x="402" y="438" width="326" height="102" rx="12" ry="12" fill="#FFFFFF" stroke="#C9DCE8" stroke-width="1.5"/>
+    <line x1="421" y1="460" x2="477" y2="460" stroke="#2C78AB" stroke-width="5" stroke-linecap="round"/>
+    <line x1="421" y1="484" x2="477" y2="484" stroke="#138B7A" stroke-width="4" stroke-linecap="round"/>
+    <line x1="421" y1="508" x2="477" y2="508" stroke="#8560AA" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="490" y="466" fill="#2C78AB" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">12 × DATA · DDR</text>
+    <text x="490" y="490" fill="#138B7A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">FRAME · LVDS</text>
+    <text x="490" y="514" fill="#8560AA" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">CLK · 400 MHz</text>
+    <rect x="771" y="438" width="263" height="102" rx="15" ry="15" fill="#EAF5FB" stroke="#BBD9E9" stroke-width="1.6"/>
+    <rect x="771" y="438" width="7" height="102" rx="3" ry="3" fill="#2C78AB" stroke="#2C78AB" stroke-width="0"/>
+    <text x="795" y="474" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">SelectIO / ISERDES</text>
+    <text x="795" y="506" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">14 × 1:8 DDR</text>
+    <text x="795" y="531" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">LVDS · input delay</text>
+    <rect x="1100" y="438" width="262" height="102" rx="15" ry="15" fill="#F4EFFA" stroke="#D8C9EA" stroke-width="1.6"/>
+    <rect x="1100" y="438" width="7" height="102" rx="3" ry="3" fill="#8560AA" stroke="#8560AA" stroke-width="0"/>
+    <text x="1124" y="474" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">BITSLIP / FRAME</text>
+    <text x="1124" y="506" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">0x00 / 0xFF alignment</text>
+    <text x="1124" y="531" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">VALID · LAST</text>
+    <rect x="1410" y="438" width="289" height="102" rx="15" ry="15" fill="#E9F7F3" stroke="#B9DCD3" stroke-width="1.6"/>
+    <rect x="1410" y="438" width="7" height="102" rx="3" ry="3" fill="#138B7A" stroke="#138B7A" stroke-width="0"/>
+    <text x="1434" y="474" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">Byte-parallel receive</text>
+    <text x="1434" y="506" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">12 × 8b = 96b</text>
+    <text x="1434" y="531" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">clk_art  ≈ 100 MHz</text>
+    <path d="M351 490 H397" fill="none" stroke="#2C78AB" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-blue)"/>
+    <path d="M729 490 H766" fill="none" stroke="#2C78AB" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-blue)"/>
+    <path d="M1036 490 H1095" fill="none" stroke="#8560AA" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-purple)"/>
+    <path d="M1364 490 H1405" fill="none" stroke="#138B7A" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-teal)"/>
+    <path d="M1702 490 H1783" fill="none" stroke="#2C78AB" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-blue)"/>
+    <rect x="84" y="557" width="267" height="102" rx="15" ry="15" fill="#E9F7F3" stroke="#B9DCD3" stroke-width="1.6"/>
+    <rect x="84" y="557" width="7" height="102" rx="3" ry="3" fill="#138B7A" stroke="#138B7A" stroke-width="0"/>
+    <text x="108" y="593" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700">Artix-7  ·  link 2</text>
+    <text x="108" y="625" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400">XC7A35T  ·  12 MAPMT</text>
+    <rect x="402" y="557" width="326" height="102" rx="12" ry="12" fill="#FFFFFF" stroke="#C9DCE8" stroke-width="1.5"/>
+    <line x1="421" y1="579" x2="477" y2="579" stroke="#2C78AB" stroke-width="5" stroke-linecap="round"/>
+    <line x1="421" y1="603" x2="477" y2="603" stroke="#138B7A" stroke-width="4" stroke-linecap="round"/>
+    <line x1="421" y1="627" x2="477" y2="627" stroke="#8560AA" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="490" y="585" fill="#2C78AB" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">12 × DATA · DDR</text>
+    <text x="490" y="609" fill="#138B7A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">FRAME · LVDS</text>
+    <text x="490" y="633" fill="#8560AA" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">CLK · 400 MHz</text>
+    <rect x="771" y="557" width="263" height="102" rx="15" ry="15" fill="#EAF5FB" stroke="#BBD9E9" stroke-width="1.6"/>
+    <rect x="771" y="557" width="7" height="102" rx="3" ry="3" fill="#2C78AB" stroke="#2C78AB" stroke-width="0"/>
+    <text x="795" y="593" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">SelectIO / ISERDES</text>
+    <text x="795" y="625" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">14 × 1:8 DDR</text>
+    <text x="795" y="650" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">LVDS · input delay</text>
+    <rect x="1100" y="557" width="262" height="102" rx="15" ry="15" fill="#F4EFFA" stroke="#D8C9EA" stroke-width="1.6"/>
+    <rect x="1100" y="557" width="7" height="102" rx="3" ry="3" fill="#8560AA" stroke="#8560AA" stroke-width="0"/>
+    <text x="1124" y="593" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">BITSLIP / FRAME</text>
+    <text x="1124" y="625" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">0x00 / 0xFF alignment</text>
+    <text x="1124" y="650" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">VALID · LAST</text>
+    <rect x="1410" y="557" width="289" height="102" rx="15" ry="15" fill="#E9F7F3" stroke="#B9DCD3" stroke-width="1.6"/>
+    <rect x="1410" y="557" width="7" height="102" rx="3" ry="3" fill="#138B7A" stroke="#138B7A" stroke-width="0"/>
+    <text x="1434" y="593" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">Byte-parallel receive</text>
+    <text x="1434" y="625" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">12 × 8b = 96b</text>
+    <text x="1434" y="650" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">clk_art  ≈ 100 MHz</text>
+    <path d="M351 609 H397" fill="none" stroke="#2C78AB" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-blue)"/>
+    <path d="M729 609 H766" fill="none" stroke="#2C78AB" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-blue)"/>
+    <path d="M1036 609 H1095" fill="none" stroke="#8560AA" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-purple)"/>
+    <path d="M1364 609 H1405" fill="none" stroke="#138B7A" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-teal)"/>
+    <path d="M1702 609 H1783" fill="none" stroke="#2C78AB" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m-blue)"/>
+  </g>
+  <g id="link_rates">
+    <rect x="60" y="770" width="1980" height="345" rx="23" ry="23" fill="#F9FCFE" stroke="#D6E5EE" stroke-width="2"/>
+    <text x="88" y="812" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="700">B  /  Science payload and bandwidth budget</text>
+    <text x="2004" y="812" fill="#2C78AB" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="end">SPB-2 GTU = 1.05 µs</text>
+    <rect x="88" y="836" width="579" height="240" rx="15" ry="15" fill="#EAF5FB" stroke="#BBD9E9" stroke-width="1.6"/>
+    <rect x="88" y="836" width="7" height="240" rx="3" ry="3" fill="#2C78AB" stroke="#2C78AB" stroke-width="0"/>
+    <text x="112" y="872" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700">One MAPMT  /  GTU</text>
+    <text x="112" y="904" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400">64 PC  ×  8b    = 512b</text>
+    <text x="112" y="929" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400">8 KI/QDC × 8b  =   64b</text>
+    <text x="112" y="954" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400">72 bytes = 576 bits per MAPMT</text>
+    <rect x="110" y="1001" width="515" height="53" rx="10" ry="10" fill="#EAF5FB" stroke="#BBD9E9" stroke-width="1.4"/>
+    <text x="367.5" y="1036.38" fill="#2C78AB" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">576b / lane / GTU</text>
+    <rect x="691" y="836" width="602" height="240" rx="15" ry="15" fill="#E9F7F3" stroke="#B9DCD3" stroke-width="1.6"/>
+    <rect x="691" y="836" width="7" height="240" rx="3" ry="3" fill="#138B7A" stroke="#138B7A" stroke-width="0"/>
+    <text x="715" y="872" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700">One Artix  /  GTU</text>
+    <text x="715" y="904" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400">12 MAPMT × 72B  =  864B</text>
+    <text x="715" y="929" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400">Required  ≈ 0.823 GB/s</text>
+    <text x="715" y="954" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400">Physical DATA capacity  = 1.20 GB/s</text>
+    <rect x="715" y="1001" width="532" height="53" rx="10" ry="10" fill="#E9F7F3" stroke="#B9DCD3" stroke-width="1.4"/>
+    <text x="981.0" y="1035.64" fill="#138B7A" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">12 × 800Mb/s  =  9.6Gb/s</text>
+    <rect x="1320" y="836" width="690" height="240" rx="15" ry="15" fill="#F4EFFA" stroke="#D8C9EA" stroke-width="1.6"/>
+    <rect x="1320" y="836" width="7" height="240" rx="3" ry="3" fill="#8560AA" stroke="#8560AA" stroke-width="0"/>
+    <text x="1344" y="872" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700">Three Artix  /  GTU</text>
+    <text x="1344" y="904" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400">3 × 864B  =  2592B of ASIC data</text>
+    <text x="1344" y="929" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400">Required  ≈ 2.47 GB/s total</text>
+    <text x="1344" y="954" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400">Mean payload rate at the Zynq input</text>
+    <rect x="1350" y="1001" width="624" height="53" rx="10" ry="10" fill="#F4EFFA" stroke="#D8C9EA" stroke-width="1.4"/>
+    <text x="1662.0" y="1034.9" fill="#8560AA" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">2592 B / 1.05 µs ≈ 2.47 GB/s</text>
+  </g>
+  <g id="engineering_notes">
+    <rect x="61" y="1140" width="1978" height="136" rx="18" ry="18" fill="#F1F6FA" stroke="#D4E2ED" stroke-width="1.5"/>
+    <text x="88" y="1179" fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">IMPLEMENTATION NOTES</text>
+    <line x1="88" y1="1197" x2="1995" y2="1197" stroke="#D5E3ED" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="89" y="1225" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400">•  SelectIO is configured for 14 LVDS inputs per Artix: 12 science lanes; FRAME can be selected from input 12 or 13.</text>
+    <text x="89" y="1252" fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400">•  PCB differential impedance: manufacturer-tested and guaranteed at 100 Ω. Zynq inputs use on-chip termination (DIFF_TERM).</text>
+    <text x="2012" y="1296" fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end">Source: Zynq RTL + author notes · SPB-2 configuration</text>
+  </g>
+</svg>

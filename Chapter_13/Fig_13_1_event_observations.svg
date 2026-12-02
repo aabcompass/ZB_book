@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="483" viewBox="0 0 1200 483" role="img">
+  <title>From a trigger pulse to a visible D1 file</title>
+  <desc>Illustrative acquisition. Four external pulses, three accepted captures, and zero complete files before stop. Stop publishes a partial D1 file.</desc>
+  <rect x="0" y="0" width="1200" height="483" fill="#f6f9fb" stroke="none" rx="0" />
+  <rect x="0" y="0" width="1200" height="94" fill="#18374f" stroke="none" rx="0" />
+  <text x="34" y="31" fill="#bcd6e3" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start">FIGURE 13.1  ·  ZYNQBOARD / SPB-2</text>
+  <text x="34" y="73" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="33" font-weight="700" text-anchor="start">From a trigger pulse to a visible D1 file</text>
+  <text x="40" y="140" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">Example: one of four new external pulses arrives while D1 is busy.</text>
+  <rect x="34" y="177" width="343" height="176" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <text x="52" y="211" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">New external pulses</text>
+  <text x="52" y="266" fill="#287aa4" font-family="DejaVu Sans, sans-serif" font-size="44" font-weight="700" text-anchor="start">4</text>
+  <text x="52" y="300" fill="#203e58" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Clock Board input</text>
+  <text x="52" y="331" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">trg clkb cnt?</text>
+  <rect x="428" y="177" width="343" height="176" fill="#e7f4f0" stroke="#c5d8e2" rx="10" />
+  <text x="446" y="211" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">New D1 captures</text>
+  <text x="446" y="266" fill="#008677" font-family="DejaVu Sans, sans-serif" font-size="44" font-weight="700" text-anchor="start">3</text>
+  <text x="446" y="300" fill="#203e58" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">D1 trigger latch</text>
+  <text x="446" y="331" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">trg glob cnt?</text>
+  <rect x="822" y="177" width="343" height="176" fill="#fcf1df" stroke="#c5d8e2" rx="10" />
+  <text x="840" y="211" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">Closed D1 files</text>
+  <text x="840" y="266" fill="#b47224" font-family="DejaVu Sans, sans-serif" font-size="44" font-weight="700" text-anchor="start">0</text>
+  <text x="840" y="300" fill="#203e58" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">First group still open</text>
+  <text x="840" y="331" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">FTP directory</text>
+  <line x1="379" y1="259" x2="419" y2="259" stroke="#4b677e" stroke-width="3" />
+  <polygon points="419,259 409,253 409,265" fill="#4b677e" />
+  <line x1="773" y1="259" x2="813" y2="259" stroke="#4b677e" stroke-width="3" />
+  <polygon points="813,259 803,253 803,265" fill="#4b677e" />
+  <rect x="34" y="378" width="1131" height="81" fill="#ffffff" stroke="#c5d8e2" rx="10" />
+  <text x="54" y="411" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">After instrument stop</text>
+  <text x="54" y="439" fill="#203e58" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" text-anchor="start">The FTP directory now contains one D1 file holding all three accepted records.</text>
+</svg>

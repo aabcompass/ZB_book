@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="513" viewBox="0 0 1200 513" role="img">
+  <title>Boot sources and configuration targets</title>
+  <desc>SD starts U-Boot. TFTP supplies bitstream and ELF. The running ARM application loads the separate SD image over SPI into the cross boards.</desc>
+  <rect x="0" y="0" width="1200" height="513" fill="#f6f9fb" stroke="none" rx="0" />
+  <rect x="0" y="0" width="1200" height="94" fill="#18374f" stroke="none" rx="0" />
+  <text x="34" y="31" fill="#bcd6e3" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start">FIGURE 12.1  ·  ZYNQBOARD / SPB-2</text>
+  <text x="34" y="73" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="33" font-weight="700" text-anchor="start">Boot sources and configuration targets</text>
+  <text x="44" y="140" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">Source</text>
+  <text x="358" y="140" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">Loading stage</text>
+  <text x="868" y="140" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">Target</text>
+  <rect x="34" y="159" width="272" height="70" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <rect x="348" y="159" width="466" height="70" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <rect x="858" y="159" width="306" height="70" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <text x="47" y="188" fill="#287aa4" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">SD card</text>
+  <text x="47" y="212" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">BOOT.bin</text>
+  <text x="362" y="188" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Initial boot</text>
+  <text x="362" y="212" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Start the network-capable loader</text>
+  <text x="872" y="188" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">U-Boot</text>
+  <text x="872" y="212" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Runs on the Zynq ARM</text>
+  <line x1="307" y1="194" x2="339" y2="194" stroke="#287aa4" stroke-width="3" />
+  <polygon points="339,194 329,188 329,200" fill="#287aa4" />
+  <line x1="815" y1="194" x2="849" y2="194" stroke="#287aa4" stroke-width="3" />
+  <polygon points="849,194 839,188 839,200" fill="#287aa4" />
+  <rect x="34" y="242" width="272" height="70" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <rect x="348" y="242" width="466" height="70" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <rect x="858" y="242" width="306" height="70" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <text x="47" y="271" fill="#287aa4" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">TFTP server</text>
+  <text x="47" y="295" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">design_1_wrapper.bit</text>
+  <text x="362" y="271" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">U-Boot retrieves the bitstream</text>
+  <text x="362" y="295" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Configure the Zynq programmable logic</text>
+  <text x="872" y="271" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Zynq PL</text>
+  <text x="872" y="295" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Detector and AXI logic</text>
+  <line x1="307" y1="277" x2="339" y2="277" stroke="#287aa4" stroke-width="3" />
+  <polygon points="339,277 329,271 329,283" fill="#287aa4" />
+  <line x1="815" y1="277" x2="849" y2="277" stroke="#287aa4" stroke-width="3" />
+  <polygon points="849,277 839,271 839,283" fill="#287aa4" />
+  <rect x="34" y="325" width="272" height="70" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <rect x="348" y="325" width="466" height="70" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <rect x="858" y="325" width="306" height="70" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <text x="47" y="354" fill="#287aa4" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">TFTP server</text>
+  <text x="47" y="378" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">lwip_proj.elf</text>
+  <text x="362" y="354" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">U-Boot retrieves the executable</text>
+  <text x="362" y="378" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Load the image and transfer control</text>
+  <text x="872" y="354" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Zynq PS</text>
+  <text x="872" y="378" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Detector application</text>
+  <line x1="307" y1="360" x2="339" y2="360" stroke="#287aa4" stroke-width="3" />
+  <polygon points="339,360 329,354 329,366" fill="#287aa4" />
+  <line x1="815" y1="360" x2="849" y2="360" stroke="#287aa4" stroke-width="3" />
+  <polygon points="849,360 839,354 839,366" fill="#287aa4" />
+  <rect x="34" y="408" width="272" height="70" fill="#e7f4f0" stroke="#c5d8e2" rx="10" />
+  <rect x="348" y="408" width="466" height="70" fill="#e7f4f0" stroke="#c5d8e2" rx="10" />
+  <rect x="858" y="408" width="306" height="70" fill="#e7f4f0" stroke="#c5d8e2" rx="10" />
+  <text x="47" y="437" fill="#008677" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">SD card</text>
+  <text x="47" y="461" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Artix53.bit</text>
+  <text x="362" y="437" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">ARM application reads the Artix image</text>
+  <text x="362" y="461" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Transfer over AXI Quad SPI</text>
+  <text x="872" y="437" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Three Cross Boards</text>
+  <text x="872" y="461" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">External Artix-7 devices</text>
+  <line x1="307" y1="443" x2="339" y2="443" stroke="#008677" stroke-width="3" />
+  <polygon points="339,443 329,437 329,449" fill="#008677" />
+  <line x1="815" y1="443" x2="849" y2="443" stroke="#008677" stroke-width="3" />
+  <polygon points="849,443 839,437 839,449" fill="#008677" />
+</svg>

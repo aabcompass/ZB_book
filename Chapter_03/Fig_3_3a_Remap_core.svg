@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1775" viewBox="0 0 2400 1775" font-family="DejaVu Sans, sans-serif">
+<title>SPB-2 axis_pixel_remap: programmable PC byte remapping</title>
+<desc>Functional structure of axis_pixel_remap: assemble five 128-bit beats into an 80-byte MAPMT record, remap its 64 PC bytes using 64 parallel registered byte selectors, delay the unchanged 16-byte tail, carry sidebands through an AXI Stream register slice, and serialize the reconstructed record into five 128-bit beats. Four 64-byte tables are loaded together through AXIS32 and selected by the incoming local MAPMT tag. Revision 0003fa4ae6186f6c3fb6a95271cada5b1898ea11.</desc>
+<defs>
+<marker id="a317bb1" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#317bb1"/></marker>
+<marker id="a198c83" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#198c83"/></marker>
+<marker id="a7962ad" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#7962ad"/></marker>
+<marker id="aac7127" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#ac7127"/></marker>
+<marker id="a567083" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#567083"/></marker>
+</defs>
+<rect x="0" y="0" width="2400" height="1775" rx="0" fill="#f6f8fb" stroke="#f6f8fb" stroke-width="2"/>
+<rect x="0" y="0" width="2400" height="160" rx="0" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="60" y="55" font-size="23" font-weight="700" fill="#a9cfdf" text-anchor="start">FIGURE 3.3A  ·  SOC ZYNQBOARD / SPB-2</text>
+<text x="60" y="106" font-size="41" font-weight="700" fill="white" text-anchor="start">axis_pixel_remap: programmable PC byte remapping</text>
+<text x="60" y="144" font-size="24" font-weight="400" fill="#d5e6ef" text-anchor="start">64 PC values · 4 programmable tables · 80-byte MAPMT record format preserved</text>
+<rect x="60" y="200" width="2280" height="610" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="220" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="250" font-size="26" font-weight="700" fill="white" text-anchor="middle">A</text>
+<text x="142" y="250" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Scientific data path — one MAPMT record</text>
+<text x="2308" y="249" font-size="24" font-weight="700" fill="#567083" text-anchor="end">CLK200MHz</text>
+<rect x="815" y="307" width="700" height="431" rx="17" fill="#f7f9fb" stroke="#d7e2e9" stroke-width="1.6"/>
+<text x="1165" y="290" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">Selected table M[0…63] · from panel C</text>
+<polyline points="1165,297 1165,329" fill="none" stroke="#7962ad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)" stroke-dasharray="9 7"/>
+<rect x="95" y="400" width="285" height="160" rx="16" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="237.5" y="438" font-size="26" font-weight="700" fill="#317bb1" text-anchor="middle">Input stream</text>
+<text x="237.5" y="476" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">AXIS128b@200MHz</text>
+<text x="237.5" y="507" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">5 beats / MAPMT</text>
+<text x="237.5" y="538" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">TUSER[7:0] + TLAST</text>
+<polyline points="380,480 440,480" fill="none" stroke="#317bb1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a317bb1)"/>
+<rect x="440" y="395" width="280" height="170" rx="16" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="580" y="432" font-size="25" font-weight="700" fill="#317bb1" text-anchor="middle">Record assembly</text>
+<text x="580" y="470" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">128 → 640b</text>
+<text x="580" y="502" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">5 beats → 80 B</text>
+<text x="580" y="534" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">Tags: 5×16b → 80b</text>
+<rect x="850" y="330" width="630" height="115" rx="14" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="1165" y="367" font-size="26" font-weight="700" fill="#7962ad" text-anchor="middle">64 parallel registered byte selectors</text>
+<text x="1165" y="402" font-size="28" font-weight="700" fill="#1d3448" text-anchor="middle">PC_out[k] = PC_in[M[k]]</text>
+<text x="1165" y="429" font-size="21" font-weight="400" fill="#567083" text-anchor="middle">64 B PC · one register stage</text>
+<polyline points="720,430 767,430 767,388 850,388" fill="none" stroke="#317bb1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a317bb1)"/>
+<text x="777" y="374" font-size="20" font-weight="400" fill="#317bb1" text-anchor="middle">512b</text>
+<rect x="850" y="482" width="630" height="103" rx="14" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="1165" y="518" font-size="25" font-weight="700" fill="#198c83" text-anchor="middle">Unchanged tail · one register stage</text>
+<text x="1165" y="557" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">16 B: 8 B KI + 8 additional byte positions</text>
+<polyline points="720,486 795,486 795,534 850,534" fill="none" stroke="#198c83" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a198c83)"/>
+<text x="777" y="571" font-size="20" font-weight="400" fill="#198c83" text-anchor="middle">128b</text>
+<rect x="850" y="625" width="630" height="92" rx="14" fill="#f0f4f7" stroke="#567083" stroke-width="2"/>
+<text x="1165" y="660" font-size="24" font-weight="700" fill="#567083" text-anchor="middle">Sideband pipeline · AXIS register slice</text>
+<text x="1165" y="696" font-size="21" font-weight="400" fill="#567083" text-anchor="middle">VALID / TLAST / TUSER80 · TDATA output unused</text>
+<polyline points="720,535 745,535 745,671 850,671" fill="none" stroke="#567083" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a567083)" stroke-dasharray="9 7"/>
+<text x="730" y="704" font-size="19" font-weight="400" fill="#567083" text-anchor="end">control + tags</text>
+<rect x="1655" y="395" width="280" height="170" rx="16" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="1795" y="432" font-size="26" font-weight="700" fill="#317bb1" text-anchor="middle">Record output</text>
+<text x="1795" y="470" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">Join 64 B + 16 B</text>
+<text x="1795" y="502" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">640 → 128b</text>
+<text x="1795" y="534" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">5 beats / MAPMT</text>
+<polyline points="1480,388 1560,388 1560,451 1655,451" fill="none" stroke="#7962ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<polyline points="1480,534 1595,534 1595,489 1655,489" fill="none" stroke="#198c83" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a198c83)"/>
+<polyline points="1480,671 1628,671 1628,533 1655,533" fill="none" stroke="#567083" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a567083)" stroke-dasharray="9 7"/>
+<text x="1557" y="369" font-size="20" font-weight="700" fill="#7962ad" text-anchor="middle">PC</text>
+<text x="1569" y="564" font-size="20" font-weight="700" fill="#198c83" text-anchor="middle">tail</text>
+<polyline points="1935,480 2010,480" fill="none" stroke="#317bb1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a317bb1)"/>
+<rect x="2010" y="400" width="290" height="160" rx="16" fill="#edf7fa" stroke="#317bb1" stroke-width="2"/>
+<text x="2155" y="438" font-size="26" font-weight="700" fill="#317bb1" text-anchor="middle">Output stream</text>
+<text x="2155" y="476" font-size="21" font-weight="400" fill="#1d3448" text-anchor="middle">AXIS128b@200MHz</text>
+<text x="2155" y="507" font-size="21" font-weight="400" fill="#1d3448" text-anchor="middle">PC remapped</text>
+<text x="2155" y="538" font-size="21" font-weight="400" fill="#1d3448" text-anchor="middle">KI / tags carried through</text>
+<text x="2155" y="610" font-size="22" font-weight="700" fill="#567083" text-anchor="middle">Record size unchanged</text>
+<text x="2155" y="644" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">TLAST: PDM frame end</text>
+<text x="87" y="778" font-size="23" font-weight="400" fill="#567083" text-anchor="start">PC / tail registers are clocked continuously; stream validity and frame boundaries are carried by the wrapper.</text>
+<rect x="60" y="845" width="1345" height="460" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="865" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="895" font-size="26" font-weight="700" fill="white" text-anchor="middle">B</text>
+<text x="142" y="895" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Load all four tables from PS</text>
+<rect x="95" y="958" width="250" height="139" rx="14" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="220" y="995" font-size="24" font-weight="700" fill="#317bb1" text-anchor="middle">PS configuration</text>
+<text x="220" y="1033" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">AXIS32b</text>
+<text x="220" y="1065" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">64 words = 256 B</text>
+<polyline points="345,1027 400,1027" fill="none" stroke="#317bb1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a317bb1)"/>
+<rect x="400" y="958" width="330" height="139" rx="14" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="565" y="995" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">Configuration assembly</text>
+<text x="565" y="1033" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">32 → 2048b</text>
+<text x="565" y="1065" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">Apply when wide VALID</text>
+<polyline points="730,1027 785,1027" fill="none" stroke="#317bb1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a317bb1)"/>
+<rect x="785" y="935" width="585" height="185" rx="14" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="1077.5" y="971" font-size="25" font-weight="700" fill="#7962ad" text-anchor="middle">4 tables × 64 entries × 8b</text>
+<rect x="803" y="992" width="127" height="98" rx="10" fill="white" stroke="#7962ad" stroke-width="1.7"/>
+<text x="866.5" y="1027" font-size="25" font-weight="700" fill="#7962ad" text-anchor="middle">map0</text>
+<text x="866.5" y="1061" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">64 B</text>
+<rect x="941" y="992" width="127" height="98" rx="10" fill="white" stroke="#7962ad" stroke-width="1.7"/>
+<text x="1004.5" y="1027" font-size="25" font-weight="700" fill="#7962ad" text-anchor="middle">map1</text>
+<text x="1004.5" y="1061" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">64 B</text>
+<rect x="1079" y="992" width="127" height="98" rx="10" fill="white" stroke="#7962ad" stroke-width="1.7"/>
+<text x="1142.5" y="1027" font-size="25" font-weight="700" fill="#7962ad" text-anchor="middle">map2</text>
+<text x="1142.5" y="1061" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">64 B</text>
+<rect x="1217" y="992" width="127" height="98" rx="10" fill="white" stroke="#7962ad" stroke-width="1.7"/>
+<text x="1280.5" y="1027" font-size="25" font-weight="700" fill="#7962ad" text-anchor="middle">map3</text>
+<text x="1280.5" y="1061" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">64 B</text>
+<text x="95" y="1170" font-size="25" font-weight="700" fill="#1d3448" text-anchor="start">One load updates map0…map3 together.</text>
+<text x="95" y="1207" font-size="23" font-weight="400" fill="#567083" text-anchor="start">Each entry is an input-byte index: 0…63.</text>
+<text x="95" y="1244" font-size="23" font-weight="400" fill="#567083" text-anchor="start">TDEST=1 routes the configuration stream to this block.</text>
+<text x="95" y="1277" font-size="21" font-weight="400" fill="#567083" text-anchor="start">Table updates are not synchronized to GTU.</text>
+<rect x="1440" y="845" width="900" height="460" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="1462" y="865" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="1483" y="895" font-size="26" font-weight="700" fill="white" text-anchor="middle">C</text>
+<text x="1522" y="895" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Select the table for the current MAPMT</text>
+<text x="1470" y="944" font-size="24" font-weight="700" fill="#7962ad" text-anchor="start">j = incoming s_axis_tuser[3:0]</text>
+<text x="1470" y="978" font-size="22" font-weight="400" fill="#567083" text-anchor="start">Same selection rule for all three Artix branches</text>
+<text x="1488" y="1023" font-size="20" font-weight="700" fill="#567083" text-anchor="start">LOCAL MAPMT j</text>
+<text x="1960" y="1023" font-size="20" font-weight="700" fill="#567083" text-anchor="start">SELECTED TABLE</text>
+<rect x="1468" y="1040" width="844" height="41" rx="7" fill="#f7f4fb" stroke="#f7f4fb" stroke-width="2"/>
+<text x="1491" y="1069" font-size="24" font-weight="700" fill="#1d3448" text-anchor="start">0, 2, 4</text>
+<polyline points="1835,1060 1900,1060" fill="none" stroke="#7962ad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<text x="1970" y="1069" font-size="24" font-weight="700" fill="#7962ad" text-anchor="start">map0</text>
+<rect x="1468" y="1086" width="844" height="41" rx="7" fill="#f7f4fb" stroke="#f7f4fb" stroke-width="2"/>
+<text x="1491" y="1115" font-size="24" font-weight="700" fill="#1d3448" text-anchor="start">1, 3, 5</text>
+<polyline points="1835,1106 1900,1106" fill="none" stroke="#7962ad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<text x="1970" y="1115" font-size="24" font-weight="700" fill="#7962ad" text-anchor="start">map1</text>
+<rect x="1468" y="1132" width="844" height="41" rx="7" fill="#f7f4fb" stroke="#f7f4fb" stroke-width="2"/>
+<text x="1491" y="1161" font-size="24" font-weight="700" fill="#1d3448" text-anchor="start">6, 8, 10</text>
+<polyline points="1835,1152 1900,1152" fill="none" stroke="#7962ad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<text x="1970" y="1161" font-size="24" font-weight="700" fill="#7962ad" text-anchor="start">map2</text>
+<rect x="1468" y="1178" width="844" height="41" rx="7" fill="#f7f4fb" stroke="#f7f4fb" stroke-width="2"/>
+<text x="1491" y="1207" font-size="24" font-weight="700" fill="#1d3448" text-anchor="start">7, 9, 11</text>
+<polyline points="1835,1198 1900,1198" fill="none" stroke="#7962ad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<text x="1970" y="1207" font-size="24" font-weight="700" fill="#7962ad" text-anchor="start">map3</text>
+<text x="1470" y="1260" font-size="23" font-weight="700" fill="#7962ad" text-anchor="start">Registered map_curr → PC selectors in panel A</text>
+<rect x="60" y="1340" width="2280" height="330" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="1360" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="1390" font-size="26" font-weight="700" fill="white" text-anchor="middle">D</text>
+<text x="142" y="1390" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Record format and mapping direction</text>
+<text x="95" y="1434" font-size="25" font-weight="700" fill="#173650" text-anchor="start">One record = 5×128b = 80 B</text>
+<rect x="95" y="1460" width="232" height="78" rx="9" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="211.0" y="1491" font-size="22" font-weight="700" fill="#7962ad" text-anchor="middle">Word 0</text>
+<text x="211.0" y="1522" font-size="21" font-weight="400" fill="#1d3448" text-anchor="middle">PC slots 0…15</text>
+<rect x="333" y="1460" width="232" height="78" rx="9" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="449.0" y="1491" font-size="22" font-weight="700" fill="#7962ad" text-anchor="middle">Word 1</text>
+<text x="449.0" y="1522" font-size="21" font-weight="400" fill="#1d3448" text-anchor="middle">PC slots 16…31</text>
+<rect x="571" y="1460" width="232" height="78" rx="9" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="687.0" y="1491" font-size="22" font-weight="700" fill="#7962ad" text-anchor="middle">Word 2</text>
+<text x="687.0" y="1522" font-size="21" font-weight="400" fill="#1d3448" text-anchor="middle">PC slots 32…47</text>
+<rect x="809" y="1460" width="232" height="78" rx="9" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="925.0" y="1491" font-size="22" font-weight="700" fill="#7962ad" text-anchor="middle">Word 3</text>
+<text x="925.0" y="1522" font-size="21" font-weight="400" fill="#1d3448" text-anchor="middle">PC slots 48…63</text>
+<rect x="1047" y="1460" width="232" height="78" rx="9" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="1163.0" y="1491" font-size="22" font-weight="700" fill="#198c83" text-anchor="middle">Word 4</text>
+<text x="1163.0" y="1522" font-size="20" font-weight="400" fill="#1d3448" text-anchor="middle">KI + extra positions</text>
+<text x="95" y="1577" font-size="23" font-weight="700" fill="#7962ad" text-anchor="start">Words 0…3: 64 PC bytes remapped as one set</text>
+<text x="95" y="1617" font-size="23" font-weight="700" fill="#198c83" text-anchor="start">Word 4: 16-byte tail retained</text>
+<line x1="1340" y1="1430" x2="1340" y2="1635" stroke="#d7e2e9" stroke-width="2"/>
+<text x="1380" y="1434" font-size="24" font-weight="700" fill="#173650" text-anchor="start">Map entry = source index for an output position</text>
+<text x="1380" y="1480" font-size="26" font-weight="700" fill="#7962ad" text-anchor="start">Example:  M = [2, 0, 3, 1, …]</text>
+<text x="1380" y="1523" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">PC_out = [PC_in[2], PC_in[0], PC_in[3], PC_in[1], …]</text>
+<text x="1380" y="1570" font-size="22" font-weight="400" fill="#567083" text-anchor="start">Logical M[k] is byte (63−k) of map_curr[511:0].</text>
+<text x="1380" y="1611" font-size="22" font-weight="400" fill="#567083" text-anchor="start">Repeated indices duplicate values; no arithmetic is applied.</text>
+<text x="60" y="1710" font-size="21" font-weight="400" fill="#567083" text-anchor="start">Functional structure of the existing RTL. Handshake return paths are omitted; continuous-flow assumptions are discussed in the notes.</text>
+<text x="60" y="1745" font-size="21" font-weight="400" fill="#567083" text-anchor="start">Source: axis_pixel_remap.vhd + pixel_remap_v2.vhd + IP configuration · aabcompass/zynq_board @ 0003fa4ae618.</text>
+</svg>

@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1670" viewBox="0 0 2400 1670" font-family="DejaVu Sans, sans-serif">
+<title>DataConverter output: word order and AXIS sidebands</title><desc>Logical format of 180 valid 128-bit output transfers per PDM frame. TUSER encodes PC_TLAST, KI, Artix and local MAPMT. Clock gaps are not shown. Source revision 0003fa4ae6186f6c3fb6a95271cada5b1898ea11.</desc><defs>
+<marker id="a317bb1" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#317bb1"/></marker>
+<marker id="a198c83" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#198c83"/></marker>
+<marker id="a7962ad" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#7962ad"/></marker>
+<marker id="aac7127" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#ac7127"/></marker>
+<marker id="a567083" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#567083"/></marker>
+</defs>
+<rect x="0" y="0" width="2400" height="1670" rx="0" fill="#f6f8fb" stroke="#f6f8fb" stroke-width="2"/>
+<rect x="0" y="0" width="2400" height="160" rx="0" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="60" y="55" font-size="23" font-weight="700" fill="#a9cfdf" text-anchor="start">FIGURE 3.2  ·  SOC ZYNQBOARD / SPB-2</text>
+<text x="60" y="106" font-size="40" font-weight="700" fill="white" text-anchor="start">DataConverter output: word order &amp; AXIS sidebands</text>
+<text x="60" y="145" font-size="24" font-weight="400" fill="#d5e6ef" text-anchor="start">AXIS128b@200MHz · 36 MAPMT records · 180 valid beats · 2880 byte positions per PDM frame</text>
+<rect x="60" y="200" width="2280" height="330" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="220" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="250" font-size="26" font-weight="700" fill="white" text-anchor="middle">A</text>
+<text x="142" y="250" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Frame order after Pixel Remapping</text>
+<text x="2310" y="250" font-size="22" font-weight="400" fill="#567083" text-anchor="end">Valid transfers only · clock gaps omitted</text>
+<rect x="95" y="291" width="715" height="163" rx="14" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="113" y="328" font-size="26" font-weight="700" fill="#317bb1" text-anchor="start">Artix 0</text>
+<text x="790" y="328" font-size="24" font-weight="400" fill="#567083" text-anchor="end">beats 0…59</text>
+<rect x="113.0" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="139.8" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">0</text>
+<rect x="169.6" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="196.4" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">1</text>
+<rect x="226.2" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="253.0" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">2</text>
+<rect x="282.8" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="309.6" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">3</text>
+<rect x="339.4" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="366.2" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">4</text>
+<rect x="396.0" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="422.8" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">5</text>
+<rect x="452.6" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="479.40000000000003" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">6</text>
+<rect x="509.2" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="536.0" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">7</text>
+<rect x="565.8" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="592.5999999999999" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">8</text>
+<rect x="622.4000000000001" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="649.2" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">9</text>
+<rect x="679.0" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="705.8" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">10</text>
+<rect x="735.6" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#317bb1" stroke-width="1.4"/>
+<text x="762.4" y="381" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">11</text>
+<text x="113" y="432" font-size="23" font-weight="400" fill="#1d3448" text-anchor="start">Local MAPMT j: 0 → 1 → … → 11</text>
+<rect x="840" y="291" width="715" height="163" rx="14" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="858" y="328" font-size="26" font-weight="700" fill="#198c83" text-anchor="start">Artix 1</text>
+<text x="1535" y="328" font-size="24" font-weight="400" fill="#567083" text-anchor="end">beats 60…119</text>
+<rect x="858.0" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="884.8" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">0</text>
+<rect x="914.6" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="941.4" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">1</text>
+<rect x="971.2" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="998.0" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">2</text>
+<rect x="1027.8" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="1054.6" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">3</text>
+<rect x="1084.4" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="1111.2" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">4</text>
+<rect x="1141.0" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="1167.8" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">5</text>
+<rect x="1197.6" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="1224.3999999999999" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">6</text>
+<rect x="1254.2" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="1281.0" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">7</text>
+<rect x="1310.8" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="1337.6" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">8</text>
+<rect x="1367.4" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="1394.2" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">9</text>
+<rect x="1424.0" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="1450.8" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">10</text>
+<rect x="1480.6" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#198c83" stroke-width="1.4"/>
+<text x="1507.3999999999999" y="381" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">11</text>
+<text x="858" y="432" font-size="23" font-weight="400" fill="#1d3448" text-anchor="start">Local MAPMT j: 0 → 1 → … → 11</text>
+<rect x="1585" y="291" width="715" height="163" rx="14" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="1603" y="328" font-size="26" font-weight="700" fill="#7962ad" text-anchor="start">Artix 2</text>
+<text x="2280" y="328" font-size="24" font-weight="400" fill="#567083" text-anchor="end">beats 120…179</text>
+<rect x="1603.0" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="1629.8" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">0</text>
+<rect x="1659.6" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="1686.3999999999999" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">1</text>
+<rect x="1716.2" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="1743.0" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">2</text>
+<rect x="1772.8" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="1799.6" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">3</text>
+<rect x="1829.4" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="1856.2" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">4</text>
+<rect x="1886.0" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="1912.8" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">5</text>
+<rect x="1942.6" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="1969.3999999999999" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">6</text>
+<rect x="1999.2" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="2026.0" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">7</text>
+<rect x="2055.8" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="2082.6000000000004" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">8</text>
+<rect x="2112.4" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="2139.2000000000003" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">9</text>
+<rect x="2169.0" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="2195.8" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">10</text>
+<rect x="2225.6" y="349" width="53.6" height="47" rx="6" fill="white" stroke="#7962ad" stroke-width="1.4"/>
+<text x="2252.4" y="381" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">11</text>
+<text x="1603" y="432" font-size="23" font-weight="400" fill="#1d3448" text-anchor="start">Local MAPMT j: 0 → 1 → … → 11</text>
+<text x="95" y="496" font-size="24" font-weight="700" fill="#173650" text-anchor="start">Source IDs: 0x00…0x0B  |  0x10…0x1B  |  0x20…0x2B</text>
+<text x="2300" y="496" font-size="24" font-weight="700" fill="#7962ad" text-anchor="end">TLAST=1 only on final beat n=179</text>
+<rect x="60" y="560" width="2280" height="405" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="580" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="610" font-size="26" font-weight="700" fill="white" text-anchor="middle">B</text>
+<text x="142" y="610" font-size="28" font-weight="700" fill="#173650" text-anchor="start">One MAPMT record: five consecutive valid words</text>
+<text x="2306" y="611" font-size="22" font-weight="400" fill="#567083" text-anchor="end">Example: Artix 1 / MAPMT 6 · source ID 0x16 · n=90…94</text>
+<rect x="95" y="651" width="412" height="247" rx="14" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="301" y="691" font-size="28" font-weight="700" fill="#317bb1" text-anchor="middle">W0  ·  n=90</text>
+<text x="301" y="734" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">PC slots 0…15</text>
+<text x="301" y="767" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">16 output bytes</text>
+<text x="301" y="815" font-size="27" font-weight="700" fill="#317bb1" text-anchor="middle">TUSER = 0x16</text>
+<text x="301" y="853" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">PC_TLAST=0  ·  KI=0</text>
+<text x="301" y="881" font-size="21" font-weight="400" fill="#567083" text-anchor="middle">TLAST=0</text>
+<rect x="539" y="651" width="412" height="247" rx="14" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="745" y="691" font-size="28" font-weight="700" fill="#317bb1" text-anchor="middle">W1  ·  n=91</text>
+<text x="745" y="734" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">PC slots 16…31</text>
+<text x="745" y="767" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">16 output bytes</text>
+<text x="745" y="815" font-size="27" font-weight="700" fill="#317bb1" text-anchor="middle">TUSER = 0x16</text>
+<text x="745" y="853" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">PC_TLAST=0  ·  KI=0</text>
+<text x="745" y="881" font-size="21" font-weight="400" fill="#567083" text-anchor="middle">TLAST=0</text>
+<rect x="983" y="651" width="412" height="247" rx="14" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="1189" y="691" font-size="28" font-weight="700" fill="#317bb1" text-anchor="middle">W2  ·  n=92</text>
+<text x="1189" y="734" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">PC slots 32…47</text>
+<text x="1189" y="767" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">16 output bytes</text>
+<text x="1189" y="815" font-size="27" font-weight="700" fill="#317bb1" text-anchor="middle">TUSER = 0x16</text>
+<text x="1189" y="853" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">PC_TLAST=0  ·  KI=0</text>
+<text x="1189" y="881" font-size="21" font-weight="400" fill="#567083" text-anchor="middle">TLAST=0</text>
+<rect x="1427" y="651" width="412" height="247" rx="14" fill="#fcf4e7" stroke="#ac7127" stroke-width="2"/>
+<text x="1633" y="691" font-size="28" font-weight="700" fill="#ac7127" text-anchor="middle">W3  ·  n=93</text>
+<text x="1633" y="734" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">PC slots 48…63</text>
+<text x="1633" y="767" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">16 output bytes</text>
+<text x="1633" y="815" font-size="27" font-weight="700" fill="#ac7127" text-anchor="middle">TUSER = 0x96</text>
+<text x="1633" y="853" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">PC_TLAST=1  ·  KI=0</text>
+<text x="1633" y="881" font-size="21" font-weight="400" fill="#567083" text-anchor="middle">TLAST=0</text>
+<rect x="1871" y="651" width="412" height="247" rx="14" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="2077" y="691" font-size="28" font-weight="700" fill="#198c83" text-anchor="middle">W4  ·  n=94</text>
+<text x="2077" y="734" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">8 B KI + 8 B extra</text>
+<text x="2077" y="767" font-size="24" font-weight="400" fill="#1d3448" text-anchor="middle">16-byte tail</text>
+<text x="2077" y="815" font-size="27" font-weight="700" fill="#198c83" text-anchor="middle">TUSER = 0x56</text>
+<text x="2077" y="853" font-size="23" font-weight="400" fill="#1d3448" text-anchor="middle">PC_TLAST=0  ·  KI=1</text>
+<text x="2077" y="881" font-size="21" font-weight="400" fill="#567083" text-anchor="middle">TLAST=0</text>
+<text x="95" y="938" font-size="24" font-weight="400" fill="#567083" text-anchor="start">PC_TLAST marks the end of the 64-byte PC part; the KI flag covers the whole fifth word.</text>
+<rect x="60" y="995" width="1260" height="495" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="1015" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="1045" font-size="26" font-weight="700" fill="white" text-anchor="middle">C</text>
+<text x="142" y="1045" font-size="28" font-weight="700" fill="#173650" text-anchor="start">TUSER[7:0] — source ID and record flags</text>
+<rect x="95" y="1092" width="143" height="107" rx="9" fill="#fcf4e7" stroke="#ac7127" stroke-width="2"/>
+<text x="166.5" y="1125" font-size="21" font-weight="700" fill="#ac7127" text-anchor="middle">bits 7</text>
+<text x="166.5" y="1170" font-size="22" font-weight="700" fill="#ac7127" text-anchor="middle">PC_TLAST</text>
+<rect x="243" y="1092" width="143" height="107" rx="9" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="314.5" y="1125" font-size="21" font-weight="700" fill="#198c83" text-anchor="middle">bits 6</text>
+<text x="314.5" y="1170" font-size="22" font-weight="700" fill="#198c83" text-anchor="middle">KI</text>
+<rect x="391" y="1092" width="291" height="107" rx="9" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="536.5" y="1125" font-size="21" font-weight="700" fill="#317bb1" text-anchor="middle">bits 5:4</text>
+<text x="536.5" y="1170" font-size="22" font-weight="700" fill="#317bb1" text-anchor="middle">Artix ID</text>
+<rect x="687" y="1092" width="587" height="107" rx="9" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="980.5" y="1125" font-size="21" font-weight="700" fill="#7962ad" text-anchor="middle">bits 3:0</text>
+<text x="980.5" y="1170" font-size="22" font-weight="700" fill="#7962ad" text-anchor="middle">MAPMT ID</text>
+<text x="95" y="1252" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">[7] = 1 on W3: last PC word</text>
+<text x="95" y="1290" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">[6] = 1 on W4: KI-containing word</text>
+<text x="95" y="1328" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">[5:4] = Artix i, range 0…2</text>
+<text x="95" y="1366" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">[3:0] = local MAPMT j, range 0…11</text>
+<text x="95" y="1434" font-size="27" font-weight="700" fill="#173650" text-anchor="start">source_id = 16×i + j</text>
+<text x="95" y="1469" font-size="22" font-weight="400" fill="#567083" text-anchor="start">TUSER = source_id | (W3 ? 0x80 : 0) | (W4 ? 0x40 : 0)</text>
+<rect x="1350" y="995" width="990" height="495" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="1372" y="1015" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="1393" y="1045" font-size="26" font-weight="700" fill="white" text-anchor="middle">D</text>
+<text x="1432" y="1045" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Boundary markers and output signals</text>
+<text x="1380" y="1095" font-size="24" font-weight="700" fill="#173650" text-anchor="start">At the final MAPMT (Artix 2 / j=11):</text>
+<text x="1380" y="1135" font-size="25" font-weight="700" fill="#ac7127" text-anchor="start">W3: TUSER=0xAB, TLAST=0</text>
+<text x="1380" y="1175" font-size="24" font-weight="700" fill="#198c83" text-anchor="start">W4: TUSER=0x6B, TLAST=1  →  end of PDM frame</text>
+<line x1="1380" y1="1200" x2="2310" y2="1200" stroke="#d7e2e9" stroke-width="2"/>
+<text x="1380" y="1234" font-size="22" font-weight="700" fill="#173650" text-anchor="start">TDATA[127:0]</text>
+<text x="1650" y="1234" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">16 byte positions per word</text>
+<text x="1380" y="1273" font-size="22" font-weight="700" fill="#173650" text-anchor="start">TUSER[7:0]</text>
+<text x="1650" y="1273" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Source ID + PC / KI flags</text>
+<text x="1380" y="1312" font-size="22" font-weight="700" fill="#173650" text-anchor="start">TVALID</text>
+<text x="1650" y="1312" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Qualifies data and sidebands</text>
+<text x="1380" y="1351" font-size="22" font-weight="700" fill="#173650" text-anchor="start">TLAST</text>
+<text x="1650" y="1351" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">One PDM-frame boundary</text>
+<text x="1380" y="1390" font-size="22" font-weight="700" fill="#173650" text-anchor="start">TREADY</text>
+<text x="1650" y="1390" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Port present; unused in this RTL</text>
+<text x="1380" y="1460" font-size="21" font-weight="400" fill="#567083" text-anchor="start">TKEEP / TSTRB / TID / TDEST: absent on this output</text>
+<rect x="60" y="1520" width="2280" height="76" rx="14" fill="#eef3f8" stroke="#d7e2e9" stroke-width="2"/>
+<text x="92" y="1568" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Word index: n = 60×i + 5×j + w</text>
+<text x="2308" y="1568" font-size="26" font-weight="400" fill="#1d3448" text-anchor="end">Byte offset: 16×n + b  ·  byte b = TDATA[8b+7:8b]</text>
+<text x="60" y="1638" font-size="21" font-weight="400" fill="#567083" text-anchor="start">Logical stream format, not a measured timing trace. RTL: data_converter.vhd + axis_pixel_remap.vhd @ 0003fa4ae618.</text>
+</svg>

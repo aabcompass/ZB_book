@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1250" height="556" viewBox="0 0 1250 556" role="img">
+  <title id="title">Configuration paths from ZynqBoard to the detector</title>
+  <desc id="desc">SPI sends the Artix bitstream or a 32-bit operating word. Separate Slow Control logic shifts SPACIROC3 settings along six parallel chains of six ASICs via the Cross Boards.</desc>
+  <rect stroke-width="1.5" x="0" y="0" width="1250" height="556" fill="#f4f8fa" stroke="none" rx="0" />
+  <rect stroke-width="1.5" x="0" y="0" width="1250" height="105" fill="#173650" stroke="none" rx="0" />
+  <text font-size="15" font-weight="700" text-anchor="start" x="35" y="32" fill="#bedbe8">FIGURE 8.1   ·   ZYNQBOARD / SPB-2</text>
+  <text font-size="34" font-weight="700" text-anchor="start" x="34" y="77" fill="white">Configuration paths from ZynqBoard to the detector</text>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#2879a5" />
+    </marker>
+    <marker id="green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#008575" />
+    </marker>
+    <marker id="gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#99631a" />
+    </marker>
+  </defs>
+  <rect stroke-width="1.5" x="26" y="129" width="1198" height="177" fill="white" stroke="#cfdee8" rx="10" />
+  <text font-size="23" font-weight="700" text-anchor="start" x="49" y="165" fill="#173650">Cross Board FPGA configuration</text>
+  <rect stroke-width="1.5" x="48" y="191" width="346" height="75" fill="#edf5fa" stroke="#cfdee8" rx="8" />
+  <text font-size="20" font-weight="700" text-anchor="start" x="65" y="221" fill="#173650">ARM</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="65" y="248" fill="#49657a">Bitstream or operating word</text>
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="395,228 441,228" />
+  <rect stroke-width="1.5" x="451" y="191" width="346" height="75" fill="#edf5fa" stroke="#cfdee8" rx="8" />
+  <text font-size="20" font-weight="700" text-anchor="start" x="468" y="221" fill="#173650">AXI Quad SPI</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="468" y="248" fill="#49657a">Serial data and clock</text>
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="798,228 844,228" />
+  <rect stroke-width="1.5" x="854" y="191" width="346" height="75" fill="#edf5fa" stroke="#cfdee8" rx="8" />
+  <text font-size="20" font-weight="700" text-anchor="start" x="871" y="221" fill="#173650">Artix-7 on Cross Boards</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="871" y="248" fill="#49657a">LATCH selects working register</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="50" y="291" fill="#49657a">DONE reports configuration status. A 32-bit operating word can be latched on one board or all three.</text>
+  <rect stroke-width="1.5" x="26" y="332" width="1198" height="177" fill="white" stroke="#cfdee8" rx="10" />
+  <text font-size="23" font-weight="700" text-anchor="start" x="49" y="368" fill="#173650">Front-end ASIC Slow Control</text>
+  <rect stroke-width="1.5" x="48" y="394" width="346" height="75" fill="#e6f4f1" stroke="#cfdee8" rx="8" />
+  <text font-size="20" font-weight="700" text-anchor="start" x="65" y="424" fill="#173650">ARM</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="65" y="451" fill="#49657a">Settings for 36 SPACIROC3s</text>
+  <polyline fill="none" stroke="#008575" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)" points="395,431 441,431" />
+  <rect stroke-width="1.5" x="451" y="394" width="346" height="75" fill="#e6f4f1" stroke="#cfdee8" rx="8" />
+  <text font-size="20" font-weight="700" text-anchor="start" x="468" y="424" fill="#173650">spaciroc3_sc</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="468" y="451" fill="#49657a">Parallel serial-chain controller</text>
+  <polyline fill="none" stroke="#008575" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)" points="798,431 844,431" />
+  <rect stroke-width="1.5" x="854" y="394" width="346" height="75" fill="#e6f4f1" stroke="#cfdee8" rx="8" />
+  <text font-size="20" font-weight="700" text-anchor="start" x="871" y="424" fill="#173650">SPACIROC3 on EC-Units</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="871" y="451" fill="#49657a">Six chains of six ASICs</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="50" y="494" fill="#49657a">The last ASIC in each chain returns serial data to Zynq for readback.</text>
+</svg>

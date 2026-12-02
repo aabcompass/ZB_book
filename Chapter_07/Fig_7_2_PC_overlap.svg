@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1260" height="575" viewBox="0 0 1260 575" role="img">
+  <title id="title">How four hits contribute to a PDM trigger</title>
+  <desc id="desc">In one GTU four adjacent interior macropixels cross threshold. Twelve spatial windows contain at least two of these hits. Their contributions persist over three temporal windows, giving totals of 12, 24 and 36.</desc>
+  <rect stroke-width="1.5" x="0" y="0" width="1260" height="575" fill="#f4f8fa" stroke="none" rx="0" />
+  <rect stroke-width="1.5" x="0" y="0" width="1260" height="105" fill="#173650" stroke="none" rx="0" />
+  <text font-size="15" font-weight="700" text-anchor="start" x="35" y="32" fill="#bedbe8">FIGURE 7.2   ·   ZYNQBOARD / SPB-2</text>
+  <text font-size="34" font-weight="700" text-anchor="start" x="34" y="77" fill="white">How four hits contribute to a PDM trigger</text>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#2879a5" />
+    </marker>
+    <marker id="green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#008575" />
+    </marker>
+    <marker id="gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#99631a" />
+    </marker>
+  </defs>
+  <rect stroke-width="1.5" x="26" y="132" width="328" height="329" fill="white" stroke="#cfdee8" rx="10" />
+  <rect stroke-width="1.5" x="371" y="132" width="426" height="329" fill="white" stroke="#cfdee8" rx="10" />
+  <rect stroke-width="1.5" x="814" y="132" width="420" height="329" fill="white" stroke="#cfdee8" rx="10" />
+  <text font-size="23" font-weight="700" text-anchor="start" x="46" y="170" fill="#173650">One frame at t</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="46" y="198" fill="#49657a">Macropixels above threshold</text>
+  <rect stroke-width="1.5" x="102" y="226" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="132" y="226" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="162" y="226" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="192" y="226" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="222" y="226" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="252" y="226" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="102" y="256" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="132" y="256" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="162" y="256" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="192" y="256" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="222" y="256" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="252" y="256" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="102" y="286" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="132" y="286" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="162" y="286" width="26" height="26" fill="#008575" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="192" y="286" width="26" height="26" fill="#008575" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="222" y="286" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="252" y="286" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="102" y="316" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="132" y="316" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="162" y="316" width="26" height="26" fill="#008575" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="192" y="316" width="26" height="26" fill="#008575" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="222" y="316" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="252" y="316" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="102" y="346" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="132" y="346" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="162" y="346" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="192" y="346" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="222" y="346" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="252" y="346" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="102" y="376" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="132" y="376" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="162" y="376" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="192" y="376" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="222" y="376" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <rect stroke-width="1.5" x="252" y="376" width="26" height="26" fill="#edf5fa" stroke="#bdd2de" rx="3" />
+  <text font-size="16" font-weight="400" text-anchor="middle" x="190" y="436" fill="#49657a">Interior patch of the PDM</text>
+  <text font-size="23" font-weight="700" text-anchor="start" x="392" y="170" fill="#173650">Overlapping 3 × 3 windows</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="392" y="198" fill="#49657a">Hits counted at each window position</text>
+  <rect stroke-width="1.5" x="488" y="218" width="44" height="44" fill="#edf5fa" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="510" y="247" fill="#49657a">1</text>
+  <rect stroke-width="1.5" x="536" y="218" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="558" y="247" fill="white">2</text>
+  <rect stroke-width="1.5" x="584" y="218" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="606" y="247" fill="white">2</text>
+  <rect stroke-width="1.5" x="632" y="218" width="44" height="44" fill="#edf5fa" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="654" y="247" fill="#49657a">1</text>
+  <rect stroke-width="1.5" x="488" y="266" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="510" y="295" fill="white">2</text>
+  <rect stroke-width="1.5" x="536" y="266" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="558" y="295" fill="white">4</text>
+  <rect stroke-width="1.5" x="584" y="266" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="606" y="295" fill="white">4</text>
+  <rect stroke-width="1.5" x="632" y="266" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="654" y="295" fill="white">2</text>
+  <rect stroke-width="1.5" x="488" y="314" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="510" y="343" fill="white">2</text>
+  <rect stroke-width="1.5" x="536" y="314" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="558" y="343" fill="white">4</text>
+  <rect stroke-width="1.5" x="584" y="314" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="606" y="343" fill="white">4</text>
+  <rect stroke-width="1.5" x="632" y="314" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="654" y="343" fill="white">2</text>
+  <rect stroke-width="1.5" x="488" y="362" width="44" height="44" fill="#edf5fa" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="510" y="391" fill="#49657a">1</text>
+  <rect stroke-width="1.5" x="536" y="362" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="558" y="391" fill="white">2</text>
+  <rect stroke-width="1.5" x="584" y="362" width="44" height="44" fill="#008575" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="606" y="391" fill="white">2</text>
+  <rect stroke-width="1.5" x="632" y="362" width="44" height="44" fill="#edf5fa" stroke="#bbd2d7" rx="5" />
+  <text font-size="21" font-weight="700" text-anchor="middle" x="654" y="391" fill="#49657a">1</text>
+  <text font-size="16" font-weight="700" text-anchor="middle" x="584" y="436" fill="#008575">nHot = 2 selects 12 of 16 windows.</text>
+  <text font-size="23" font-weight="700" text-anchor="start" x="834" y="170" fill="#173650">Accumulation across GTUs</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="834" y="198" fill="#49657a">nLength = 20  ·  nActive = 34</text>
+  <text font-size="18" font-weight="700" text-anchor="middle" x="1009" y="248" fill="#173650">t</text>
+  <text font-size="18" font-weight="700" text-anchor="middle" x="1091" y="248" fill="#173650">t + 1</text>
+  <text font-size="18" font-weight="700" text-anchor="middle" x="1178" y="248" fill="#173650">t + 2</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="836" y="293" fill="#173650">Active A</text>
+  <rect stroke-width="1.5" x="979" y="268" width="60" height="37" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="19" font-weight="700" text-anchor="middle" x="1009" y="294" fill="#173650">12</text>
+  <rect stroke-width="1.5" x="1061" y="268" width="60" height="37" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="19" font-weight="700" text-anchor="middle" x="1091" y="294" fill="#173650">12</text>
+  <rect stroke-width="1.5" x="1148" y="268" width="60" height="37" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="19" font-weight="700" text-anchor="middle" x="1178" y="294" fill="#173650">12</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="836" y="344" fill="#173650">Total B</text>
+  <rect stroke-width="1.5" x="979" y="319" width="60" height="37" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="19" font-weight="700" text-anchor="middle" x="1009" y="345" fill="#173650">12</text>
+  <rect stroke-width="1.5" x="1061" y="319" width="60" height="37" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="19" font-weight="700" text-anchor="middle" x="1091" y="345" fill="#173650">24</text>
+  <rect stroke-width="1.5" x="1148" y="319" width="60" height="37" fill="#008575" stroke="none" rx="5" />
+  <text font-size="19" font-weight="700" text-anchor="middle" x="1178" y="345" fill="white">36</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="835" y="405" fill="#008575">Trigger threshold reached at t + 2.</text>
+  <rect stroke-width="1.5" x="26" y="484" width="1208" height="64" fill="#e7f1f7" stroke="#cfdee8" rx="10" />
+  <text font-size="20" font-weight="700" text-anchor="start" x="46" y="523" fill="#173650">At t + 2, the trigger word carries A = 12. The internal decision uses B = 36.</text>
+</svg>

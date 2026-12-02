@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="549" viewBox="0 0 1200 549" role="img">
+  <title>How lane skew reduces the common sampling window</title>
+  <desc>Two ideal bit intervals of 1.25 ns are offset by 0.10 ns. Their overlap is 1.15 ns. This is a timing illustration, not an eye measurement.</desc>
+  <rect x="0" y="0" width="1200" height="549" fill="#f7fafb" stroke="none" rx="0" />
+  <rect x="0" y="0" width="1200" height="94" fill="#18374f" stroke="none" rx="0" />
+  <text x="32" y="32" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#c4dbe7">FIGURE 14.6  ·  ZYNQBOARD / SPB-2</text>
+  <text x="32" y="74" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#ffffff">How lane skew reduces the common sampling window</text>
+  <rect x="30" y="114" width="1140" height="338" fill="#ffffff" stroke="#c7d9e3" rx="10" />
+  <text x="54" y="152" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#18374f">Two data lanes referenced to the same forwarded clock</text>
+  <text x="54" y="181" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#4b677e">Active transmission at 800 Mbit/s per lane. All times are relative to the start of the illustrated bit on lane A.</text>
+  <text x="55" y="242" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1c374f">Lane A</text>
+  <rect x="240" y="214" width="787.5" height="42" fill="#edf5fa" stroke="#267da9" rx="4" />
+  <text x="633.75" y="241" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#267da9">1 UI = 1.25 ns</text>
+  <text x="55" y="311" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1c374f">Lane B</text>
+  <rect x="303.0" y="283" width="787.5" height="42" fill="#e5f3ef" stroke="#008577" rx="4" />
+  <text x="696.75" y="310" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#008577">1 UI = 1.25 ns</text>
+  <text x="55" y="383" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1c374f">Common interval</text>
+  <rect x="303.0" y="355" width="724.5" height="42" fill="#fbf1e0" stroke="#aa6514" rx="4" />
+  <text x="665.25" y="382" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#aa6514">1.15 ns overlap</text>
+  <line x1="240" y1="259" x2="240" y2="411" stroke="#4b677e" stroke-width="1.2" stroke-dasharray="7 5" />
+  <line x1="303.0" y1="329" x2="303.0" y2="411" stroke="#4b677e" stroke-width="1.2" stroke-dasharray="7 5" />
+  <line x1="1027.5" y1="259" x2="1027.5" y2="411" stroke="#4b677e" stroke-width="1.2" stroke-dasharray="7 5" />
+  <line x1="1090.5" y1="329" x2="1090.5" y2="411" stroke="#4b677e" stroke-width="1.2" stroke-dasharray="7 5" />
+  <line x1="240" y1="410" x2="240" y2="417" stroke="#4b677e" stroke-width="1.5" />
+  <text x="240" y="437" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#4b677e">0</text>
+  <line x1="303.0" y1="410" x2="303.0" y2="417" stroke="#4b677e" stroke-width="1.5" />
+  <text x="303.0" y="437" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#4b677e">0.10</text>
+  <line x1="1027.5" y1="410" x2="1027.5" y2="417" stroke="#4b677e" stroke-width="1.5" />
+  <text x="1027.5" y="437" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#4b677e">1.25</text>
+  <line x1="1090.5" y1="410" x2="1090.5" y2="417" stroke="#4b677e" stroke-width="1.5" />
+  <text x="1090.5" y="437" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#4b677e">1.35</text>
+  <line x1="240" y1="412" x2="1090.5" y2="412" stroke="#4b677e" stroke-width="1.5" />
+  <text x="1143" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#4b677e">ns</text>
+  <line x1="243" y1="274" x2="302.0" y2="274" stroke="#aa6514" stroke-width="2" />
+  <polygon points="302.0,274 292.0,269 292.0,279" fill="#aa6514" />
+  <text x="315.0" y="276" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#aa6514">+0.10 ns</text>
+  <rect x="30" y="469" width="1140" height="59" fill="#e5f3ef" stroke="#c7d9e3" rx="10" />
+  <text x="52" y="494" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#18374f">Illustrative skew only. Finite edge rates, jitter and receiver setup/hold further reduce the usable window.</text>
+  <text x="52" y="516" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#4b677e">The ideal overlap describes these two lanes. A multi-lane receiver must satisfy every lane in its group.</text>
+</svg>

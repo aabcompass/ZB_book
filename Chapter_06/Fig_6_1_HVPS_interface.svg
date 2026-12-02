@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="1120px" version="1.1" viewBox="0 0 2200 1120" width="2200px">
+  <title>Editable block diagram of the nine-pair differential X4 interface between ZynqBoard PL and HVPS, showing PS/PL roles, DC-DC &amp; HK interface board, one CW board, and four 64-channel MAPMTs per EC. CW-board internals are functional only.</title>
+  <defs>
+    <marker id="arr_blue" markerHeight="10" markerUnits="userSpaceOnUse" markerWidth="11" orient="auto" refX="10" refY="5">
+      <path d="M 0,0 L 11,5 L 0,10 Z" fill="#236A9C"/>
+    </marker>
+    <marker id="arr_green" markerHeight="10" markerUnits="userSpaceOnUse" markerWidth="11" orient="auto" refX="10" refY="5">
+      <path d="M 0,0 L 11,5 L 0,10 Z" fill="#24775F"/>
+    </marker>
+    <marker id="arr_orange" markerHeight="10" markerUnits="userSpaceOnUse" markerWidth="11" orient="auto" refX="10" refY="5">
+      <path d="M 0,0 L 11,5 L 0,10 Z" fill="#A9682E"/>
+    </marker>
+    <marker id="arr_purple" markerHeight="10" markerUnits="userSpaceOnUse" markerWidth="11" orient="auto" refX="10" refY="5">
+      <path d="M 0,0 L 11,5 L 0,10 Z" fill="#72598E"/>
+    </marker>
+    <marker id="arr_sub" markerHeight="10" markerUnits="userSpaceOnUse" markerWidth="11" orient="auto" refX="10" refY="5">
+      <path d="M 0,0 L 11,5 L 0,10 Z" fill="#506479"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect fill="#FFFFFF" height="1120" rx="0" ry="0" stroke="none" stroke-width="2" width="2200" x="0" y="0"/>
+    <polyline fill="none" points="50,928 2150,928" stroke="#E4EAF0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+  <g id="titles">
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start" x="58" y="65">High-voltage control interface: ZynqBoard to one elementary cell</text>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" x="60" y="106">One HVPS interface board serves nine CW channels; one CW board and its four-MAPMT elementary cell are shown in detail.</text>
+  </g>
+  <g id="zynqboard">
+    <rect fill="#F1F7FC" height="778" rx="20" ry="20" stroke="#236A9C" stroke-width="2.5" width="445" x="48" y="140"/>
+    <rect fill="#DDECFA" height="63" rx="20" ry="20" stroke="none" stroke-width="2" width="445" x="48" y="140"/>
+    <rect fill="#DDECFA" height="21" rx="0" ry="0" stroke="none" stroke-width="2" width="445" x="48" y="182"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" x="270" y="181">ZynqBoard</text>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" x="270" y="219">Zynq-7000 SoC</text>
+    <rect fill="#E7F5ED" height="131" rx="15" ry="15" stroke="#24775F" stroke-width="2" width="395" x="73" y="250"/>
+    <text fill="#24775F" font-family="Liberation Sans, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" x="93" y="281">PS  /  ARM</text>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" x="93" y="312">Configuration: ON/OFF, DAC codes</text>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" x="93" y="344">Status readout, interrupts, logging</text>
+    <polyline fill="none" marker-end="url(#arr_green)" points="278,383 278,417" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#24775F" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="293" y="404">AXI</text>
+    <rect fill="#DDECFA" height="430" rx="15" ry="15" stroke="#236A9C" stroke-width="2" width="395" x="73" y="423"/>
+    <text fill="#236A9C" font-family="Liberation Sans, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" x="93" y="457">PL  /  FPGA</text>
+    <rect fill="#FFFFFF" height="122" rx="10" ry="10" stroke="#92B7D6" stroke-width="1.5" width="359" x="91" y="486"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" x="109" y="518">Cathode control</text>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" x="109" y="547">Manual or ADCV command</text>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" x="109" y="577">18-bit control word and timing</text>
+    <rect fill="#FFFFFF" height="126" rx="10" ry="10" stroke="#90B9A9" stroke-width="1.5" width="359" x="91" y="646"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" x="109" y="680">HV serial communication</text>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" x="109" y="711">SPI to GPIO expanders and DACs</text>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" x="109" y="742">Status/interrupt capture</text>
+    <rect fill="#ECF4FB" height="45" rx="8" ry="8" stroke="none" stroke-width="2" width="359" x="91" y="792"/>
+    <text fill="#236A9C" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="269" y="822">Photon counts from Artix</text>
+    <polyline fill="none" marker-end="url(#arr_blue)" points="112,800 84,800 84,579 94,579" stroke="#236A9C" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+    <text fill="#236A9C" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" x="270" y="890">All physical HVPS I/O pins are in PL</text>
+  </g>
+  <g id="signal_cable_X4">
+    <rect fill="#F8FAFC" height="778" rx="18" ry="18" stroke="#C4D0DC" stroke-width="2.0" width="594" x="519" y="140"/>
+    <rect fill="#EAF0F5" height="63" rx="18" ry="18" stroke="none" stroke-width="2" width="594" x="519" y="140"/>
+    <rect fill="#EAF0F5" height="21" rx="0" ry="0" stroke="none" stroke-width="2" width="594" x="519" y="182"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" x="816" y="181">ZB ↔ HVPS  ·  connector X4</text>
+    <rect fill="#D8ECF9" height="35" rx="7" ry="7" stroke="none" stroke-width="2" width="554" x="539" y="229"/>
+    <text fill="#236A9C" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" x="553" y="255">CATHODE SWITCHING</text>
+    <text fill="#236A9C" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" x="1075" y="255">3 pairs</text>
+    <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="551" y="291">Signal  (ZB net name)</text>
+    <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="904" y="291">Function</text>
+    <rect fill="#FFFFFF" height="40" rx="5" ry="5" stroke="#DCE6EE" stroke-width="1" width="554" x="539" y="306"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="551" y="332">DIN_SW  /  DATA_HV</text>
+    <polyline fill="none" marker-end="url(#arr_blue)" points="849,326 882,326" stroke="#236A9C" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="899" y="332">Cathode codes (18 bits)</text>
+    <rect fill="#FFFFFF" height="40" rx="5" ry="5" stroke="#DCE6EE" stroke-width="1" width="554" x="539" y="349"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="551" y="375">Clk_SW  /  CLK_HV</text>
+    <polyline fill="none" marker-end="url(#arr_blue)" points="849,369 882,369" stroke="#236A9C" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="899" y="375">Shift clock (74HC595)</text>
+    <rect fill="#FFFFFF" height="40" rx="5" ry="5" stroke="#DCE6EE" stroke-width="1" width="554" x="539" y="392"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="551" y="418">GTU_SW  /  GTU_HV</text>
+    <polyline fill="none" marker-end="url(#arr_blue)" points="849,412 882,412" stroke="#236A9C" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="899" y="418">Latch pulse; CW GTU</text>
+    <rect fill="#DDF0E5" height="35" rx="7" ry="7" stroke="none" stroke-width="2" width="554" x="539" y="457"/>
+    <text fill="#24775F" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="553" y="483">HV CONFIGURATION AND STATUS</text>
+    <text fill="#24775F" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" x="1075" y="483">6 pairs</text>
+    <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="551" y="515">Signal  (ZB net name)</text>
+    <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="904" y="515">Function</text>
+    <rect fill="#FFFFFF" height="43" rx="5" ry="5" stroke="#DCE6EE" stroke-width="1" width="554" x="539" y="529"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="550" y="557">Clk_EXP_DAC  /  SCK</text>
+    <polyline fill="none" marker-end="url(#arr_green)" points="849,551 882,551" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="899" y="557">Serial clock</text>
+    <rect fill="#FFFFFF" height="43" rx="5" ry="5" stroke="#DCE6EE" stroke-width="1" width="554" x="539" y="576"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="550" y="604">DIN_EXP_DAC  /  MOSI</text>
+    <polyline fill="none" marker-end="url(#arr_green)" points="849,598 882,598" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="899" y="604">Write data</text>
+    <rect fill="#FFFFFF" height="43" rx="5" ry="5" stroke="#DCE6EE" stroke-width="1" width="554" x="539" y="623"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="550" y="651">CS_EXP</text>
+    <polyline fill="none" marker-end="url(#arr_green)" points="849,645 882,645" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="899" y="651">Select GPIO</text>
+    <rect fill="#FFFFFF" height="43" rx="5" ry="5" stroke="#DCE6EE" stroke-width="1" width="554" x="539" y="670"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="550" y="698">CS_DAC</text>
+    <polyline fill="none" marker-end="url(#arr_green)" points="849,692 882,692" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="899" y="698">Select DACs</text>
+    <rect fill="#FFFFFF" height="43" rx="5" ry="5" stroke="#DCE6EE" stroke-width="1" width="554" x="539" y="717"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="550" y="745">DOUT_EXP_DAC  /  MISO</text>
+    <polyline fill="none" marker-end="url(#arr_green)" points="882,739 849,739" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="899" y="745">Readback data</text>
+    <rect fill="#FFFFFF" height="43" rx="5" ry="5" stroke="#DCE6EE" stroke-width="1" width="554" x="539" y="764"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="550" y="792">Intr_EXP_DAC  /  INT</text>
+    <polyline fill="none" marker-end="url(#arr_green)" points="882,786 849,786" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="899" y="792">Interrupt</text>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="816" y="845">9 differential P/N pairs — 18 physical wires</text>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" x="816" y="878">PS accesses peripherals through PL (AXI)</text>
+  </g>
+  <g id="HVPS_assembly">
+    <rect fill="#FEF9F2" height="778" rx="20" ry="20" stroke="#A9682E" stroke-width="2.5" width="615" x="1142" y="140"/>
+    <rect fill="#FFF2E4" height="63" rx="18" ry="18" stroke="none" stroke-width="2" width="615" x="1142" y="140"/>
+    <rect fill="#FFF2E4" height="20" rx="0" ry="0" stroke="none" stroke-width="2" width="615" x="1142" y="183"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle" x="1449" y="181">HVPS assembly</text>
+    <g id="HVPS_DC_DC_and_HK_interface_PCB">
+      <rect fill="#FFFFFF" height="633" rx="14" ry="14" stroke="#D0B08C" stroke-width="2" width="333" x="1160" y="217"/>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" x="1326" y="251">Interface PCB</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" x="1326" y="278">DC-DC &amp; HK</text>
+      <rect fill="#E9F4FC" height="109" rx="10" ry="10" stroke="#A4C9E2" stroke-width="1.5" width="297" x="1178" y="307"/>
+      <text fill="#236A9C" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" x="1326" y="339">3 × 74HC595</text>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" x="1326" y="369">18 cathode-selection bits</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" x="1326" y="395">SwA / SwB  (2 per EC)</text>
+      <rect fill="#F2F7FC" height="72" rx="10" ry="10" stroke="#B7C8D8" stroke-width="1.4" width="297" x="1178" y="434"/>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" x="1326" y="463">GTU pulse drivers</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" x="1326" y="488">GTU+ / GTU−  to CW</text>
+      <rect fill="#E7F5ED" height="116" rx="10" ry="10" stroke="#9EC7B7" stroke-width="1.5" width="297" x="1178" y="527"/>
+      <text fill="#24775F" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" x="1326" y="561">3 × MAX5135</text>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" x="1326" y="591">12-bit DAC; 9 outputs</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" x="1326" y="618">HVSet[1…9]  (analog)</text>
+      <rect fill="#E7F5ED" height="128" rx="10" ry="10" stroke="#9EC7B7" stroke-width="1.5" width="297" x="1178" y="661"/>
+      <text fill="#24775F" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" x="1326" y="696">3 × MCP23S08</text>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" x="1326" y="726">9 × ON/OFF; 9 × HVOK</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="1326" y="758">Status and interrupt logic</text>
+      <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="1326" y="828">One interface PCB serves all 9 CW boards</text>
+    </g>
+    <g id="CW_board_single_channel_functional">
+      <rect fill="#FFF9F1" height="633" rx="14" ry="14" stroke="#CFA571" stroke-width="2" width="228" x="1510" y="217"/>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" x="1624" y="251">CW board</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="1624" y="278">1 of 9 (shown)</text>
+      <rect fill="#FFFFFF" height="109" rx="10" ry="10" stroke="#CCB18F" stroke-width="1.3" width="195" x="1526" y="307"/>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" x="1624" y="342">Cathode</text>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" x="1624" y="370">switching</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="1624" y="397">SwA/SwB + GTU</text>
+      <rect fill="#FFFFFF" height="116" rx="10" ry="10" stroke="#CCB18F" stroke-width="1.3" width="195" x="1526" y="527"/>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" x="1624" y="559">Cockcroft–</text>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" x="1624" y="586">Walton HV</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="1624" y="616">HVSet, ON/OFF</text>
+      <rect fill="#FFF0E9" height="128" rx="10" ry="10" stroke="#D79D85" stroke-width="1.3" width="195" x="1526" y="661"/>
+      <text fill="#8D4531" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" x="1624" y="697">Current trip</text>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="1624" y="729">MAPMT current</text>
+      <text fill="#8D4531" font-family="Liberation Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="1624" y="753">Overload → OFF</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" x="1624" y="775">Restart: new ON</text>
+      <rect fill="#FCE7D1" height="37" rx="8" ry="8" stroke="none" stroke-width="2" width="195" x="1526" y="805"/>
+      <text fill="#A9682E" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="1624" y="831">HV bias outputs</text>
+    </g>
+    <polyline fill="none" marker-end="url(#arr_blue)" points="1476,360 1524,360" stroke="#236A9C" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3"/>
+    <polyline fill="none" marker-end="url(#arr_blue)" points="1476,469 1502,469 1502,404 1524,404" stroke="#236A9C" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+    <polyline fill="none" marker-end="url(#arr_green)" points="1476,581 1524,581" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3"/>
+    <polyline fill="none" marker-end="url(#arr_green)" points="1476,694 1523,694" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <polyline fill="none" marker-end="url(#arr_green)" points="1523,762 1476,762" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  </g>
+  <g id="EC_unit_four_64_channel_MAPMTs">
+    <rect fill="#FCF9FF" height="778" rx="20" ry="20" stroke="#72598E" stroke-width="2.5" width="370" x="1780" y="140"/>
+    <rect fill="#F4EEFA" height="63" rx="18" ry="18" stroke="none" stroke-width="2" width="370" x="1780" y="140"/>
+    <rect fill="#F4EEFA" height="20" rx="0" ry="0" stroke="none" stroke-width="2" width="370" x="1780" y="183"/>
+    <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" x="1965" y="181">Elementary Cell (EC)</text>
+    <text fill="#72598E" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" x="1965" y="221">4 × 64-channel MAPMTs</text>
+    <g id="MAPMT_1_64_channels">
+      <rect fill="#FFFFFF" height="128" rx="13" ry="13" stroke="#C9BEDA" stroke-width="1.7" width="307" x="1825" y="255"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="278.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="278.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="278.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="278.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="278.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="278.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="278.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="278.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="287.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="287.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="287.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="287.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="287.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="287.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="287.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="287.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="296.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="296.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="296.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="296.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="296.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="296.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="296.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="296.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="305.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="305.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="305.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="305.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="305.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="305.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="305.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="305.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="314.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="314.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="314.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="314.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="314.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="314.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="314.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="314.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="324.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="324.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="324.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="324.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="324.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="324.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="324.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="324.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="333.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="333.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="333.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="333.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="333.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="333.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="333.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="333.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="342.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="342.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="342.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="342.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="342.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="342.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="342.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="342.4"/>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start" x="1941" y="302">MAPMT 1</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="1941" y="336">64 pixels (8 × 8)</text>
+      <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="1941" y="363">64 anode channels</text>
+    </g>
+    <g id="MAPMT_2_64_channels">
+      <rect fill="#FFFFFF" height="128" rx="13" ry="13" stroke="#C9BEDA" stroke-width="1.7" width="307" x="1825" y="403"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="426.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="426.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="426.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="426.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="426.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="426.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="426.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="426.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="435.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="435.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="435.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="435.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="435.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="435.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="435.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="435.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="444.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="444.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="444.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="444.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="444.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="444.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="444.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="444.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="453.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="453.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="453.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="453.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="453.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="453.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="453.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="453.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="462.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="462.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="462.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="462.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="462.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="462.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="462.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="462.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="472.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="472.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="472.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="472.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="472.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="472.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="472.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="472.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="481.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="481.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="481.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="481.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="481.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="481.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="481.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="481.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="490.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="490.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="490.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="490.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="490.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="490.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="490.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="490.4"/>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start" x="1941" y="450">MAPMT 2</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="1941" y="484">64 pixels (8 × 8)</text>
+      <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="1941" y="511">64 anode channels</text>
+    </g>
+    <g id="MAPMT_3_64_channels">
+      <rect fill="#FFFFFF" height="128" rx="13" ry="13" stroke="#C9BEDA" stroke-width="1.7" width="307" x="1825" y="551"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="574.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="574.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="574.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="574.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="574.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="574.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="574.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="574.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="583.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="583.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="583.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="583.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="583.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="583.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="583.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="583.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="592.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="592.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="592.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="592.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="592.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="592.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="592.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="592.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="601.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="601.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="601.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="601.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="601.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="601.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="601.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="601.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="610.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="610.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="610.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="610.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="610.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="610.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="610.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="610.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="620.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="620.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="620.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="620.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="620.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="620.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="620.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="620.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="629.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="629.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="629.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="629.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="629.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="629.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="629.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="629.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="638.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="638.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="638.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="638.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="638.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="638.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="638.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="638.4"/>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start" x="1941" y="598">MAPMT 3</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="1941" y="632">64 pixels (8 × 8)</text>
+      <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="1941" y="659">64 anode channels</text>
+    </g>
+    <g id="MAPMT_4_64_channels">
+      <rect fill="#FFFFFF" height="128" rx="13" ry="13" stroke="#C9BEDA" stroke-width="1.7" width="307" x="1825" y="699"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="722.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="722.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="722.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="722.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="722.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="722.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="722.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="722.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="731.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="731.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="731.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="731.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="731.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="731.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="731.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="731.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="740.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="740.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="740.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="740.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="740.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="740.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="740.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="740.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="749.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="749.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="749.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="749.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="749.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="749.6"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="749.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="749.6"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="758.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="758.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="758.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="758.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="758.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="758.8"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="758.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="758.8"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="768.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="768.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="768.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="768.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="768.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="768.0"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="768.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="768.0"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="777.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="777.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="777.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="777.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="777.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="777.2"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="777.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="777.2"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1844.0" y="786.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1853.2" y="786.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1862.4" y="786.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1871.6" y="786.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1880.8" y="786.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1890.0" y="786.4"/>
+      <rect fill="#C6CEEB" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1899.2" y="786.4"/>
+      <rect fill="#A9B6DC" height="7.6" rx="1" ry="1" stroke="none" stroke-width="0" width="7.6" x="1908.4" y="786.4"/>
+      <text fill="#203449" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start" x="1941" y="746">MAPMT 4</text>
+      <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" x="1941" y="780">64 pixels (8 × 8)</text>
+      <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="1941" y="807">64 anode channels</text>
+    </g>
+    <text fill="#72598E" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="1965" y="880">256 anode channels per EC</text>
+  </g>
+  <g id="CW_to_MAPMT_bias_distribution">
+    <polyline fill="none" points="1722,823 1807,823 1807,316" stroke="#A9682E" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <polyline fill="none" marker-end="url(#arr_orange)" points="1807,319 1825,319" stroke="#A9682E" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <polyline fill="none" marker-end="url(#arr_orange)" points="1807,467 1825,467" stroke="#A9682E" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <polyline fill="none" marker-end="url(#arr_orange)" points="1807,615 1825,615" stroke="#A9682E" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <polyline fill="none" marker-end="url(#arr_orange)" points="1807,763 1825,763" stroke="#A9682E" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text fill="#A9682E" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="1758" y="850">HV</text>
+  </g>
+  <g id="photon_count_feedback_via_Artix">
+    <polyline fill="none" marker-end="url(#arr_blue)" points="1975,919 1975,978 260,978 260,835" stroke="#236A9C" stroke-dasharray="8 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <rect fill="#FFFFFF" height="52" rx="26" ry="26" stroke="#D0E2F0" stroke-width="1.3" width="904" x="724" y="952"/>
+    <text fill="#236A9C" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" x="1176" y="984">Photon-count feedback: MAPMT anodes → SPACIROC → Artix → PL (ADCV)</text>
+    <text fill="#506479" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" x="1176" y="1036">The photon-data path is independent of the nine HVPS control pairs on X4.</text>
+    <text fill="#6A7D90" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" x="50" y="1082">Arrows indicate logical information flow; physical circuitry inside the CW board is shown functionally (CW PCB schematic not available).</text>
+  </g>
+  <g id="grouped_external_links">
+    <polyline fill="none" marker-end="url(#arr_blue)" points="451,543 508,543 508,384 517,384" stroke="#236A9C" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <polyline fill="none" marker-end="url(#arr_green)" points="451,707 517,707" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <polyline fill="none" marker-end="url(#arr_blue)" points="1114,350 1177,350" stroke="#236A9C" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <polyline fill="none" marker-end="url(#arr_green)" points="1114,725 1177,725" stroke="#24775F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  </g>
+</svg>

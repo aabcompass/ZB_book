@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1835" viewBox="0 0 2400 1835" font-family="DejaVu Sans, sans-serif">
+<title>CLKB: PPS time reference and trigger exchange</title><desc>The selected PPS edge advances Unix seconds and resets the data-frame GTU counter. A separate common trigger is synchronized and aligned with an incoming data frame. BUSY extends from event service to rearm. Delays are schematic.</desc><defs>
+<marker id="a317bb1" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#317bb1"/></marker>
+<marker id="a198c83" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#198c83"/></marker>
+<marker id="a7962ad" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#7962ad"/></marker>
+<marker id="aac7127" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#ac7127"/></marker>
+<marker id="a567083" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#567083"/></marker>
+</defs>
+<rect x="0" y="0" width="2400" height="1835" rx="0" fill="#f6f8fb" stroke="#f6f8fb" stroke-width="2"/>
+<rect x="0" y="0" width="2400" height="160" rx="0" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="60" y="55" font-size="23" font-weight="700" fill="#a9cfdf" text-anchor="start">FIGURE 4.1B  ·  SOC ZYNQBOARD / SPB-2</text>
+<text x="60" y="106" font-size="40" font-weight="700" fill="white" text-anchor="start">CLKB second boundaries and event synchronization</text>
+<text x="60" y="145" font-size="24" font-weight="400" fill="#d5e6ef" text-anchor="start">Independent controls select the source of the second marker and the source of the D1 trigger</text>
+<rect x="60" y="200" width="2280" height="640" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="220" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="250" font-size="26" font-weight="700" fill="white" text-anchor="middle">A</text>
+<text x="142" y="250" font-size="28" font-weight="700" fill="#173650" text-anchor="start">PPS marks the second boundary and the PS sets absolute time</text>
+<text x="100" y="320" font-size="25" font-weight="700" fill="#198c83" text-anchor="start">PPS path inside ZynqBoard</text>
+<text x="100" y="377" font-size="23" font-weight="400" fill="#1d3448" text-anchor="start">After differential input</text>
+<text x="100" y="467" font-size="23" font-weight="400" fill="#1d3448" text-anchor="start">After inversion + CDC</text>
+<text x="100" y="557" font-size="23" font-weight="400" fill="#1d3448" text-anchor="start">Selected second marker</text>
+<text x="100" y="650" font-size="23" font-weight="400" fill="#1d3448" text-anchor="start">(UNIX seconds, GTU count)</text>
+<polyline points="620,350 800,350 800,385 1080,385 1080,350 1610,350" fill="none" stroke="#567083" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="620,475 865,475 865,440 1145,440 1145,475 1610,475" fill="none" stroke="#198c83" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="620,565 925,565 925,530 960,530 960,565 1610,565" fill="none" stroke="#198c83" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="800,391 865,432" fill="none" stroke="#198c83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a198c83)" stroke-dasharray="9 7"/>
+<text x="1095" y="414" font-size="20" font-weight="400" fill="#567083" text-anchor="start">4-stage CDC into PS FCLK1</text>
+<line x1="925" y1="575" x2="925" y2="730" stroke="#198c83" stroke-width="2"/>
+<rect x="650" y="620" width="230" height="57" rx="10" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="765.0" y="658" font-size="27" font-weight="700" fill="#198c83" text-anchor="middle">(S, n)</text>
+<rect x="945" y="620" width="260" height="57" rx="10" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="1075.0" y="658" font-size="27" font-weight="700" fill="#198c83" text-anchor="middle">(S + 1, 0)</text>
+<rect x="1290" y="620" width="290" height="57" rx="10" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="1435.0" y="658" font-size="27" font-weight="700" fill="#198c83" text-anchor="middle">(S + 1, 1…)</text>
+<polyline points="880,648 945,648" fill="none" stroke="#198c83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a198c83)"/>
+<polyline points="1205,648 1290,648" fill="none" stroke="#317bb1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a317bb1)"/>
+<text x="1025" y="718" font-size="21" font-weight="400" fill="#198c83" text-anchor="middle">second boundary</text>
+<text x="1410" y="718" font-size="21" font-weight="400" fill="#317bb1" text-anchor="middle">data GTU boundaries</text>
+<rect x="1710" y="305" width="590" height="230" rx="14" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="1734" y="345" font-size="28" font-weight="700" fill="#198c83" text-anchor="start">Flow Reg0[19] · USE_1PPS</text>
+<text x="1734" y="384" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">1 → CLKB PPS</text>
+<text x="1734" y="419" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">0 → internal second timer</text>
+<text x="1734" y="454" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Startup PS setting: 1</text>
+<text x="1734" y="489" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Selection follows the programmed bit</text>
+<rect x="1710" y="565" width="590" height="180" rx="14" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="1734" y="605" font-size="28" font-weight="700" fill="#7962ad" text-anchor="start">Absolute time from PS</text>
+<text x="1734" y="644" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">SNTP response or setunixtime</text>
+<text x="1734" y="679" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">SET_TIME loads seconds / GTU value</text>
+<text x="1734" y="714" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">The PS sets the Unix epoch time</text>
+<text x="100" y="790" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">The GTU count follows incoming data frames. The external CLKB GTU input is a separate diagnostic signal.</text>
+<rect x="60" y="875" width="2280" height="835" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="895" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="925" font-size="26" font-weight="700" fill="white" text-anchor="middle">B</text>
+<text x="142" y="925" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Example event exchange with CLKB_MODE = 1</text>
+<rect x="185" y="962" width="490" height="66" rx="12" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="430" y="1006" font-size="28" font-weight="700" fill="#317bb1" text-anchor="middle">Flow Control on Zynq</text>
+<line x1="430" y1="1030" x2="430" y2="1615" stroke="#d7e2e9" stroke-width="3"/>
+<rect x="970" y="962" width="490" height="66" rx="12" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="1215" y="1006" font-size="28" font-weight="700" fill="#198c83" text-anchor="middle">CLKB adapter</text>
+<line x1="1215" y1="1030" x2="1215" y2="1615" stroke="#d7e2e9" stroke-width="3"/>
+<rect x="1785" y="962" width="490" height="66" rx="12" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="2030" y="1006" font-size="28" font-weight="700" fill="#7962ad" text-anchor="middle">External CLKB</text>
+<line x1="2030" y1="1030" x2="2030" y2="1615" stroke="#d7e2e9" stroke-width="3"/>
+<polyline points="430,1080 1215,1080" fill="none" stroke="#317bb1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a317bb1)"/>
+<text x="820" y="1064" font-size="23" font-weight="400" fill="#317bb1" text-anchor="middle">Optional local trigger (PC, KI or periodic)</text>
+<polyline points="1215,1125 2030,1125" fill="none" stroke="#317bb1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a317bb1)"/>
+<text x="1622" y="1109" font-size="23" font-weight="400" fill="#317bb1" text-anchor="middle">Registered TRIG_L1</text>
+<polyline points="2030,1195 1215,1195" fill="none" stroke="#198c83" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a198c83)"/>
+<text x="1622" y="1179" font-size="23" font-weight="400" fill="#198c83" text-anchor="middle">Externally issued EXT_TRIG</text>
+<polyline points="1215,1255 430,1255" fill="none" stroke="#198c83" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a198c83)"/>
+<text x="820" y="1239" font-size="23" font-weight="400" fill="#198c83" text-anchor="middle">IBUFDS + CDC → rising edge</text>
+<rect x="130" y="1290" width="600" height="112" rx="13" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="430" y="1325" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">START = 1 and PAUSE = 0</text>
+<text x="430" y="1356" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">Wait for the next input GTU boundary</text>
+<text x="430" y="1387" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">Event-service logic accepts the request</text>
+<polyline points="430,1440 1215,1440 2030,1440" fill="none" stroke="#7962ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<text x="820" y="1423" font-size="23" font-weight="400" fill="#7962ad" text-anchor="middle">BUSY asserts at service acceptance</text>
+<text x="1622" y="1423" font-size="23" font-weight="400" fill="#7962ad" text-anchor="middle">Output register → BUSY pair</text>
+<rect x="130" y="1470" width="600" height="60" rx="12" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="430" y="1509" font-size="24" font-weight="700" fill="#317bb1" text-anchor="middle">Capture → PS service → release</text>
+<polyline points="430,1580 1215,1580 2030,1580" fill="none" stroke="#7962ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<text x="820" y="1563" font-size="23" font-weight="400" fill="#7962ad" text-anchor="middle">BUSY clears when ready again</text>
+<text x="1622" y="1563" font-size="22" font-weight="400" fill="#7962ad" text-anchor="middle">Subject to START / PAUSE / override</text>
+<text x="100" y="1647" font-size="22" font-weight="400" fill="#567083" text-anchor="start">Example with Flow Control initially ready and normal output levels.</text>
+<text x="100" y="1685" font-size="23" font-weight="400" fill="#567083" text-anchor="start">A ready board can accept the common EXT_TRIG even when another PDM generates the local trigger.</text>
+<text x="60" y="1760" font-size="23" font-weight="400" fill="#567083" text-anchor="start">TRIG_L1 and BUSY pass through output registers before reaching their differential pairs.</text>
+<text x="60" y="1798" font-size="21" font-weight="400" fill="#567083" text-anchor="start">Sources: clkb_core.vhd · flow_control_d1.vhd (interface and time counters only) · PS time-setting functions</text>
+</svg>

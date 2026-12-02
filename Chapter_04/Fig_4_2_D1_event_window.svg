@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1740" viewBox="0 0 2400 1740" font-family="DejaVu Sans, sans-serif">
+<title>D1 history window and packet timing</title><desc>Event window with H = 11,520 words and N = 128 GTUs. The figure shows trigger alignment, the readout sequence and calculated timing for a 1.05 microsecond GTU.</desc><defs>
+<marker id="a317bb1" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#317bb1"/></marker>
+<marker id="a198c83" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#198c83"/></marker>
+<marker id="a7962ad" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#7962ad"/></marker>
+<marker id="aac7127" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#ac7127"/></marker>
+<marker id="a567083" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#567083"/></marker>
+</defs>
+<rect x="0" y="0" width="2400" height="1740" rx="0" fill="#f6f8fb" stroke="#f6f8fb" stroke-width="2"/>
+<rect x="0" y="0" width="2400" height="160" rx="0" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="60" y="55" font-size="23" font-weight="700" fill="#a9cfdf" text-anchor="start">FIGURE 4.2  ·  SOC ZYNQBOARD / SPB-2</text>
+<text x="60" y="106" font-size="40" font-weight="700" fill="white" text-anchor="start">D1 event window and output packet</text>
+<text x="60" y="145" font-size="24" font-weight="400" fill="#d5e6ef" text-anchor="start">H controls retained history · N controls selected GTU records · packet length is fixed separately in the RTL</text>
+<rect x="60" y="200" width="2280" height="540" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="220" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="250" font-size="26" font-weight="700" fill="white" text-anchor="middle">A</text>
+<text x="142" y="250" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Frame order around the accepted trigger</text>
+<text x="95" y="300" font-size="25" font-weight="400" fill="#173650" text-anchor="start">At startup H = 11,520 words (64 GTUs) and N = 128 complete frames.</text>
+<line x1="420" y1="375" x2="2020" y2="375" stroke="#198c83" stroke-width="3"/>
+<line x1="420" y1="366" x2="420" y2="389" stroke="#198c83" stroke-width="3"/>
+<line x1="2020" y1="366" x2="2020" y2="389" stroke="#198c83" stroke-width="3"/>
+<text x="1220" y="357" font-size="27" font-weight="700" fill="#198c83" text-anchor="middle">Selected window: N = 128 complete GTU records</text>
+<rect x="95" y="420" width="325" height="100" rx="8" fill="#f0f3f6" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="420" y="420" width="800" height="100" rx="8" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<rect x="1220" y="420" width="800" height="100" rx="8" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<rect x="2020" y="420" width="285" height="100" rx="8" fill="#f0f3f6" stroke="#d7e2e9" stroke-width="2"/>
+<text x="257" y="478" font-size="26" font-weight="400" fill="#567083" text-anchor="middle">Older data</text>
+<text x="820" y="478" font-size="28" font-weight="700" fill="#198c83" text-anchor="middle">Earlier GTUs retained in FIFO</text>
+<text x="1620" y="478" font-size="28" font-weight="700" fill="#317bb1" text-anchor="middle">Later GTUs in the window</text>
+<text x="2162" y="478" font-size="26" font-weight="400" fill="#567083" text-anchor="middle">Later data</text>
+<line x1="1220" y1="397" x2="1220" y2="585" stroke="#7962ad" stroke-width="4"/>
+<text x="1220" y="623" font-size="26" font-weight="700" fill="#7962ad" text-anchor="middle">Trigger vicinity</text>
+<text x="820" y="566" font-size="24" font-weight="400" fill="#198c83" text-anchor="middle">Nominal history: approximately 64 GTUs</text>
+<text x="1620" y="566" font-size="24" font-weight="400" fill="#317bb1" text-anchor="middle">The input continues to arrive during readout</text>
+<text x="95" y="676" font-size="22" font-weight="400" fill="#567083" text-anchor="start">The window starts at the next complete FIFO frame. Threshold, occupancy and pipeline phase affect the exact placement.</text>
+<text x="95" y="708" font-size="22" font-weight="400" fill="#567083" text-anchor="start">After startup, the pre-trigger history builds up as frames arrive.</text>
+<rect x="60" y="770" width="2280" height="355" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="790" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="820" font-size="26" font-weight="700" fill="white" text-anchor="middle">B</text>
+<text x="142" y="820" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Event-service phases — functional summary of the cooperating state machines</text>
+<rect x="95" y="865" width="455" height="180" rx="14" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="119" y="905" font-size="28" font-weight="700" fill="#7962ad" text-anchor="start">Ready for a request</text>
+<text x="119" y="944" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">START = 1 and PAUSE = 0</text>
+<text x="119" y="979" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">History is maintained</text>
+<text x="119" y="1014" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Service state 0: busy=0</text>
+<rect x="680" y="865" width="490" height="180" rx="14" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="704" y="905" font-size="28" font-weight="700" fill="#7962ad" text-anchor="start">Align and capture</text>
+<text x="704" y="944" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Align request to input GTU</text>
+<text x="704" y="979" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Select FIFO frame boundary</text>
+<text x="704" y="1014" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Forward N complete frames</text>
+<rect x="1300" y="865" width="490" height="180" rx="14" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="1324" y="905" font-size="28" font-weight="700" fill="#7962ad" text-anchor="start">Finish and relax</text>
+<text x="1324" y="944" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Observe output packet end</text>
+<text x="1324" y="979" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Wait programmed clock count</text>
+<text x="1324" y="1014" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Service remains busy</text>
+<rect x="1920" y="865" width="385" height="180" rx="14" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="1944" y="905" font-size="28" font-weight="700" fill="#7962ad" text-anchor="start">Release</text>
+<text x="1944" y="944" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">PS RELEASE or</text>
+<text x="1944" y="979" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">release_always</text>
+<text x="1944" y="1014" font-size="22" font-weight="400" fill="#1d3448" text-anchor="start">Return to request service</text>
+<polyline points="550,955 680,955" fill="none" stroke="#7962ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<polyline points="1170,955 1300,955" fill="none" stroke="#7962ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<polyline points="1790,955 1920,955" fill="none" stroke="#7962ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a7962ad)"/>
+<text x="95" y="1090" font-size="22" font-weight="400" fill="#567083" text-anchor="start">Flow Control services one event at a time. The next capture requires a new trigger after rearming.</text>
+<rect x="60" y="1155" width="1110" height="465" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="1175" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="1205" font-size="26" font-weight="700" fill="white" text-anchor="middle">C</text>
+<text x="142" y="1205" font-size="28" font-weight="700" fill="#173650" text-anchor="start">DMA payload and packet boundary</text>
+<rect x="95" y="1250" width="1040" height="215" rx="14" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="119" y="1290" font-size="28" font-weight="700" fill="#317bb1" text-anchor="start">128 GTUs × 2880 B = 368,640 B = 360 KiB</text>
+<text x="119" y="1329" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">Each GTU: 36 × (64 PC + 8 KI + 8 extra bytes)</text>
+<text x="119" y="1364" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">128 → 64-bit conversion preserves the payload sequence</text>
+<text x="119" y="1399" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">46,080 × 64-bit words with TLAST on the final word</text>
+<text x="119" y="1434" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">Trigger metadata are read separately through registers</text>
+<text x="95" y="1522" font-size="23" font-weight="400" fill="#567083" text-anchor="start">The packet counter is fixed at 0xB400 output words.</text>
+<text x="95" y="1557" font-size="23" font-weight="400" fill="#567083" text-anchor="start">Window length, packet length and DMA byte count must agree.</text>
+<rect x="1200" y="1155" width="1140" height="465" rx="20" fill="white" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="1222" y="1175" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="1243" y="1205" font-size="26" font-weight="700" fill="white" text-anchor="middle">D</text>
+<text x="1282" y="1205" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Throughput balance · GTU = 1.05 µs</text>
+<text x="1235" y="1266" font-size="24" font-weight="700" fill="#173650" text-anchor="start">Input average</text>
+<text x="1235" y="1300" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">2880 B / 1.05 µs ≈ 2.743 GB/s</text>
+<text x="1235" y="1344" font-size="24" font-weight="700" fill="#173650" text-anchor="start">Output bus ceiling</text>
+<text x="1235" y="1378" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">8 B × 200 MHz = 1.600 GB/s</text>
+<text x="1235" y="1422" font-size="24" font-weight="700" fill="#173650" text-anchor="start">128-GTU source interval</text>
+<text x="1235" y="1456" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">128 × 1.05 µs = 134.4 µs</text>
+<text x="1235" y="1500" font-size="24" font-weight="700" fill="#173650" text-anchor="start">Minimum payload readout</text>
+<text x="1235" y="1534" font-size="24" font-weight="400" fill="#1d3448" text-anchor="start">368,640 B / 1.600 GB/s = 230.4 µs</text>
+<text x="1235" y="1592" font-size="23" font-weight="700" fill="#198c83" text-anchor="start">FIFO occupancy grows during a capture burst.</text>
+<text x="60" y="1670" font-size="23" font-weight="400" fill="#173650" text-anchor="start">At one 64-bit word per clock, the output bus carries 1.600 GB/s. DMA pauses increase the readout time.</text>
+<text x="60" y="1710" font-size="21" font-weight="400" fill="#567083" text-anchor="start">Source: flow_control_d1 RTL, FIFO / DWC XCI, PS initialization and pdmdata.h at hv_cath / 69e285ead136.</text>
+</svg>

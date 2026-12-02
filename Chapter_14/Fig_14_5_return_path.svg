@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="499" viewBox="0 0 1200 499" role="img">
+  <title>The return path beneath a high-speed trace</title>
+  <desc>Two illustrative top views of one signal trace over its reference plane. A plane slot forces the plane return current to detour around the end of the gap.</desc>
+  <rect x="0" y="0" width="1200" height="499" fill="#f7fafb" stroke="none" rx="0" />
+  <rect x="0" y="0" width="1200" height="94" fill="#18374f" stroke="none" rx="0" />
+  <text x="32" y="32" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#c4dbe7">FIGURE 14.5  ·  ZYNQBOARD / SPB-2</text>
+  <text x="32" y="74" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#ffffff">The return path beneath a high-speed trace</text>
+  <rect x="30" y="117" width="559" height="284" fill="#ffffff" stroke="#c7d9e3" rx="10" />
+  <text x="50" y="153" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#18374f">Continuous reference plane</text>
+  <rect x="54" y="184" width="510" height="166" fill="#e5f3ef" stroke="#a1cfc3" rx="5" />
+  <text x="70" y="207" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#008577">Reference copper</text>
+  <line x1="77" y1="237" x2="534" y2="237" stroke="#267da9" stroke-width="5" />
+  <polygon points="534,237 524,232 524,242" fill="#267da9" />
+  <line x1="534" y1="260" x2="77" y2="260" stroke="#008577" stroke-width="4" />
+  <polygon points="77,260 87,255 87,265" fill="#008577" />
+  <text x="57" y="376" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#4b677e">Small loop near the trace</text>
+  <rect x="611" y="117" width="559" height="284" fill="#ffffff" stroke="#c7d9e3" rx="10" />
+  <text x="631" y="153" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#18374f">Slot across the return path</text>
+  <rect x="635" y="184" width="510" height="166" fill="#e5f3ef" stroke="#a1cfc3" rx="5" />
+  <text x="651" y="207" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#008577">Reference copper</text>
+  <rect x="877" y="182" width="23" height="117" fill="#ffffff" stroke="none" rx="0" />
+  <line x1="877" y1="184" x2="877" y2="299" stroke="#c7d9e3" stroke-width="1" />
+  <line x1="900" y1="184" x2="900" y2="299" stroke="#c7d9e3" stroke-width="1" />
+  <line x1="877" y1="299" x2="900" y2="299" stroke="#c7d9e3" stroke-width="1" />
+  <line x1="658" y1="237" x2="1115" y2="237" stroke="#267da9" stroke-width="5" />
+  <polygon points="1115,237 1105,232 1105,242" fill="#267da9" />
+  <polyline points="1115,260 949,260 919,315 859,315 827,260 697,260" fill="none" stroke="#008577" stroke-width="4" stroke-linejoin="round" />
+  <line x1="699" y1="260" x2="658" y2="260" stroke="#008577" stroke-width="4" />
+  <polygon points="658,260 668,255 668,265" fill="#008577" />
+  <text x="638" y="376" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#4b677e">Larger loop around the slot</text>
+  <rect x="30" y="420" width="1140" height="58" fill="#edf5fa" stroke="#c7d9e3" rx="10" />
+  <line x1="52" y1="451" x2="100" y2="451" stroke="#267da9" stroke-width="4" />
+  <polygon points="100,451 90,446 90,456" fill="#267da9" />
+  <text x="116" y="457" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#18374f">Forward signal current</text>
+  <line x1="492" y1="451" x2="445" y2="451" stroke="#008577" stroke-width="4" />
+  <polygon points="445,451 455,446 455,456" fill="#008577" />
+  <text x="510" y="457" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#18374f">Plane return current</text>
+  <text x="1149" y="456" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#4b677e">Conceptual top view</text>
+</svg>

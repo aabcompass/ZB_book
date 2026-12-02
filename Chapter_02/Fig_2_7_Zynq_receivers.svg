@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="1430" version="1.1" viewBox="0 0 2200 1430" width="2200">
+  <title>SPB-2: ZynqBoard LVDS receiver configuration and synchronization</title>
+  <desc>Editable vector block diagram of the ZynqBoard-only Artix input receiver: three 14-lane SelectIO DDR 8:1 paths, FRAME pattern checking and automatic BITSLIP, 96-bit science output plus VALID/LAST, software RUN and alternate FRAME control, 24-bit BITSLIP counters, fixed Vivado SelectIO settings. Does not describe Artix or SPACIROC internal configuration. Based on zynq_board design_1.tcl, bitslip_sm.vhd, axi_data_provider_z3.vhd, data_provider.c/h, clks.xdc, and author notes.</desc>
+  <defs>
+    <marker id="blue-arrow" markerHeight="13" markerUnits="userSpaceOnUse" markerWidth="13" orient="auto" refX="12" refY="6">
+      <path d="M1,1 L12,6 L1,11 Z" fill="#2C78AB"/>
+    </marker>
+    <marker id="teal-arrow" markerHeight="13" markerUnits="userSpaceOnUse" markerWidth="13" orient="auto" refX="12" refY="6">
+      <path d="M1,1 L12,6 L1,11 Z" fill="#138B7A"/>
+    </marker>
+    <marker id="purple-arrow" markerHeight="13" markerUnits="userSpaceOnUse" markerWidth="13" orient="auto" refX="12" refY="6">
+      <path d="M1,1 L12,6 L1,11 Z" fill="#8560AA"/>
+    </marker>
+  </defs>
+  <g id="header">
+    <rect fill="#FFFFFF" height="1430" rx="0" ry="0" stroke="none" stroke-width="0" width="2200" x="0" y="0"/>
+    <rect fill="#17324F" height="11" rx="0" ry="0" stroke="none" stroke-width="0" width="2200" x="0" y="0"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="47" font-weight="700" text-anchor="start" x="68" y="94">SPB-2: Zynq input receivers — control &amp; alignment</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" x="69" y="150">Receiver-side configuration only  •  Three independent Artix LVDS links  •  DDR400</text>
+    <polyline fill="none" points="69,188 2131,188" stroke="#D5E3ED" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+  <g id="three_receivers">
+    <rect fill="#F9FCFE" height="703" rx="23" ry="23" stroke="#D6E5EE" stroke-width="2" width="2080" x="60" y="207"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" x="90" y="253">A  /  Three independent receiver paths</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" x="2100" y="251">Identical data path · separate FRAME alignment</text>
+    <text fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="88" y="305">SOURCE</text>
+    <text fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="357" y="305">LVDS INPUT</text>
+    <text fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="706" y="305">ZYNQ SELECTIO</text>
+    <text fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="1050" y="305">FRAME / BITSLIP</text>
+    <text fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="1434" y="305">RX OUTPUT</text>
+    <rect fill="#EBF2F9" height="516" rx="19" ry="19" stroke="#BBD9E9" stroke-width="1.9" width="290" x="1824" y="335"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle" x="1969" y="397">Data</text>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle" x="1969" y="435">Converter</text>
+    <polyline fill="none" points="1851,464 2086,464" stroke="#BBD9E9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="1969" y="517">Three independent</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="1969" y="544">RX clock domains</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="1969" y="594">CDC · FIFOs</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="1969" y="626">multiplexing</text>
+    <rect fill="#EAF5FB" height="29" rx="8" ry="8" stroke="#BBD9E9" stroke-width="1.2" width="187" x="1876" y="695"/>
+    <text fill="#2C78AB" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="1969.5" y="715">NEXT SECTION</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="1969" y="774">AXI Stream output</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="1969" y="801">after conversion</text>
+  </g>
+  <g id="receiver_link_0">
+    <rect fill="#E9F7F3" height="118" rx="14" ry="14" stroke="#B9DCD3" stroke-width="1.7" width="224" x="90" y="332"/>
+    <rect fill="#138B7A" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="90" y="332"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="112" y="368">Artix-7 · link 0</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="112" y="398">External source</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="112" y="428">12 MAPMT</text>
+    <rect fill="#FFFFFF" height="118" rx="14" ry="14" stroke="#C9DCE8" stroke-width="1.7" width="306" x="356" y="332"/>
+    <rect fill="#2C78AB" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="356" y="332"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="378" y="368">12 DATA @800Mb/s</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="378" y="398">FRAME: main / spare</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="378" y="428">CLK400 · DDR</text>
+    <rect fill="#EAF5FB" height="118" rx="14" ry="14" stroke="#BBD9E9" stroke-width="1.7" width="295" x="708" y="332"/>
+    <rect fill="#2C78AB" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="708" y="332"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="730" y="368">SelectIO / ISERDES</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="730" y="398">14 inputs · DDR 8:1</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="730" y="428">112b@100MHz</text>
+    <rect fill="#F4EFFA" height="118" rx="14" ry="14" stroke="#D8C9EA" stroke-width="1.7" width="338" x="1050" y="332"/>
+    <rect fill="#8560AA" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="1050" y="332"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="1072" y="368">FRAME + auto BITSLIP</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1072" y="398">0x00 / 0xFF → aligned</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1072" y="428">main / spare · Reg8[0]</text>
+    <rect fill="#E9F7F3" height="118" rx="14" ry="14" stroke="#B9DCD3" stroke-width="1.7" width="340" x="1435" y="332"/>
+    <rect fill="#138B7A" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="1435" y="332"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="1457" y="368">DATA96b@100MHz</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1457" y="398">VALID + LAST</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1457" y="428">No TREADY</text>
+    <polyline fill="none" marker-end="url(#blue-arrow)" points="314,392 348,392" stroke="#2C78AB" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#blue-arrow)" points="662,392 700,392" stroke="#2C78AB" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#purple-arrow)" points="1003,392 1042,392" stroke="#8560AA" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#teal-arrow)" points="1388,392 1427,392" stroke="#138B7A" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#blue-arrow)" points="1775,392 1815,392" stroke="#2C78AB" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#purple-arrow)" points="1198,450 1198,468 852,468 852,451" stroke="#8560AA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+    <text fill="#8560AA" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="1017" y="499">BITSLIP → 14 lanes</text>
+  </g>
+  <g id="receiver_link_1">
+    <rect fill="#E9F7F3" height="118" rx="14" ry="14" stroke="#B9DCD3" stroke-width="1.7" width="224" x="90" y="530"/>
+    <rect fill="#138B7A" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="90" y="530"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="112" y="566">Artix-7 · link 1</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="112" y="596">External source</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="112" y="626">12 MAPMT</text>
+    <rect fill="#FFFFFF" height="118" rx="14" ry="14" stroke="#C9DCE8" stroke-width="1.7" width="306" x="356" y="530"/>
+    <rect fill="#2C78AB" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="356" y="530"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="378" y="566">12 DATA @800Mb/s</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="378" y="596">FRAME: main / spare</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="378" y="626">CLK400 · DDR</text>
+    <rect fill="#EAF5FB" height="118" rx="14" ry="14" stroke="#BBD9E9" stroke-width="1.7" width="295" x="708" y="530"/>
+    <rect fill="#2C78AB" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="708" y="530"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="730" y="566">SelectIO / ISERDES</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="730" y="596">14 inputs · DDR 8:1</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="730" y="626">112b@100MHz</text>
+    <rect fill="#F4EFFA" height="118" rx="14" ry="14" stroke="#D8C9EA" stroke-width="1.7" width="338" x="1050" y="530"/>
+    <rect fill="#8560AA" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="1050" y="530"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="1072" y="566">FRAME + auto BITSLIP</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1072" y="596">0x00 / 0xFF → aligned</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1072" y="626">main FRAME only</text>
+    <rect fill="#E9F7F3" height="118" rx="14" ry="14" stroke="#B9DCD3" stroke-width="1.7" width="340" x="1435" y="530"/>
+    <rect fill="#138B7A" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="1435" y="530"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="1457" y="566">DATA96b@100MHz</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1457" y="596">VALID + LAST</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1457" y="626">No TREADY</text>
+    <polyline fill="none" marker-end="url(#blue-arrow)" points="314,590 348,590" stroke="#2C78AB" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#blue-arrow)" points="662,590 700,590" stroke="#2C78AB" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#purple-arrow)" points="1003,590 1042,590" stroke="#8560AA" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#teal-arrow)" points="1388,590 1427,590" stroke="#138B7A" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#blue-arrow)" points="1775,590 1815,590" stroke="#2C78AB" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#purple-arrow)" points="1198,648 1198,666 852,666 852,649" stroke="#8560AA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+    <text fill="#8560AA" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="1017" y="697">BITSLIP → 14 lanes</text>
+  </g>
+  <g id="receiver_link_2">
+    <rect fill="#E9F7F3" height="118" rx="14" ry="14" stroke="#B9DCD3" stroke-width="1.7" width="224" x="90" y="728"/>
+    <rect fill="#138B7A" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="90" y="728"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="112" y="764">Artix-7 · link 2</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="112" y="794">External source</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="112" y="824">12 MAPMT</text>
+    <rect fill="#FFFFFF" height="118" rx="14" ry="14" stroke="#C9DCE8" stroke-width="1.7" width="306" x="356" y="728"/>
+    <rect fill="#2C78AB" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="356" y="728"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="378" y="764">12 DATA @800Mb/s</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="378" y="794">FRAME: main / spare</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="378" y="824">CLK400 · DDR</text>
+    <rect fill="#EAF5FB" height="118" rx="14" ry="14" stroke="#BBD9E9" stroke-width="1.7" width="295" x="708" y="728"/>
+    <rect fill="#2C78AB" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="708" y="728"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="730" y="764">SelectIO / ISERDES</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="730" y="794">14 inputs · DDR 8:1</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="730" y="824">112b@100MHz</text>
+    <rect fill="#F4EFFA" height="118" rx="14" ry="14" stroke="#D8C9EA" stroke-width="1.7" width="338" x="1050" y="728"/>
+    <rect fill="#8560AA" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="1050" y="728"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="1072" y="764">FRAME + auto BITSLIP</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1072" y="794">0x00 / 0xFF → aligned</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1072" y="824">main FRAME only</text>
+    <rect fill="#E9F7F3" height="118" rx="14" ry="14" stroke="#B9DCD3" stroke-width="1.7" width="340" x="1435" y="728"/>
+    <rect fill="#138B7A" height="118" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="1435" y="728"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="1457" y="764">DATA96b@100MHz</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1457" y="794">VALID + LAST</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="1457" y="824">No TREADY</text>
+    <polyline fill="none" marker-end="url(#blue-arrow)" points="314,788 348,788" stroke="#2C78AB" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#blue-arrow)" points="662,788 700,788" stroke="#2C78AB" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#purple-arrow)" points="1003,788 1042,788" stroke="#8560AA" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#teal-arrow)" points="1388,788 1427,788" stroke="#138B7A" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#blue-arrow)" points="1775,788 1815,788" stroke="#2C78AB" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <polyline fill="none" marker-end="url(#purple-arrow)" points="1198,846 1198,864 852,864 852,847" stroke="#8560AA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+    <text fill="#8560AA" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="1017" y="895">BITSLIP → 14 lanes</text>
+  </g>
+  <g id="runtime_settings_and_diagnostics">
+    <rect fill="#F9FCFE" height="380" rx="23" ry="23" stroke="#D6E5EE" stroke-width="2" width="2080" x="60" y="930"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" x="90" y="976">B  /  Configuration and diagnostics</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" x="2100" y="974">Run-time controls are separate from Vivado implementation settings</text>
+    <rect fill="#EAF5FB" height="272" rx="16" ry="16" stroke="#BBD9E9" stroke-width="1.8" width="782" x="90" y="1004"/>
+    <rect fill="#2C78AB" height="272" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="90" y="1004"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" x="112" y="1042">PS / AXI4-Lite · software controls</text>
+    <polyline fill="none" points="112,1057 850,1057" stroke="#C6DAE8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <rect fill="#FFFFFF" height="29" rx="8" ry="8" stroke="#BED7E8" stroke-width="1.2" width="175" x="114" y="1071"/>
+    <text fill="#2C78AB" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="201.5" y="1091">Reg10[3]</text>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start" x="308" y="1091">RUN_SELECTIO — shared for all 3 links</text>
+    <rect fill="#FFFFFF" height="29" rx="8" ry="8" stroke="#BED7E8" stroke-width="1.2" width="175" x="114" y="1119"/>
+    <text fill="#2C78AB" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="201.5" y="1139">Reg8[0]</text>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start" x="308" y="1140">ALT_FRAME — link 0 only</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="116" y="1194">StartSerdes() enables the receiver.</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="116" y="1223">“artix altclk” selects the spare FRAME</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="116" y="1247">input (historical CLI name).</text>
+    <rect fill="#F4EFFA" height="272" rx="16" ry="16" stroke="#D8C9EA" stroke-width="1.8" width="590" x="895" y="1004"/>
+    <rect fill="#8560AA" height="272" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="895" y="1004"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" x="917" y="1042">Automatic alignment &amp; monitoring</text>
+    <polyline fill="none" points="917,1057 1463,1057" stroke="#DED3EF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <text fill="#8560AA" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="922" y="1095">FRAME 00/FF → aligned</text>
+    <text fill="#8560AA" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="922" y="1132">Other pattern → BITSLIP</text>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start" x="922" y="1171">24-bit BITSLIP counters:</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="922" y="1201">Reg20 · Reg21 · Reg22</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="922" y="1234">VALID / LAST follow FRAME.</text>
+    <rect fill="#F2F6FA" height="272" rx="16" ry="16" stroke="#C8D8E5" stroke-width="1.8" width="606" x="1508" y="1004"/>
+    <rect fill="#BA7D2D" height="272" rx="3" ry="3" stroke="none" stroke-width="0" width="6" x="1508" y="1004"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" x="1530" y="1042">Vivado / XDC · fixed in bitstream</text>
+    <polyline fill="none" points="1530,1057 2092,1057" stroke="#D7E1E8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" x="1533" y="1094">LVDS · DDR400 · 8:1</text>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start" x="1533" y="1132">DIFF_TERM = TRUE</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="1533" y="1172">CLK_TAP: 8 / 0 / 0</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="1533" y="1201">BUS_IN_TAP: 3 / 0 / 0</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="1533" y="1237">Tap values shown in receiver order 0, 1, 2.</text>
+  </g>
+  <g id="scope_footnote">
+    <rect fill="#EEF4F8" height="73" rx="14" ry="14" stroke="#D6E5EE" stroke-width="1.5" width="2080" x="60" y="1329"/>
+    <text fill="#17324F" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="88" y="1358">SCOPE</text>
+    <text fill="#5A7188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="194" y="1358">ZynqBoard receive path only; Artix and SPACIROC configuration are outside this figure.</text>
+    <text fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="194" y="1385">Software controls: blue    •    Automatic logic: violet    •    Build-time settings: grey</text>
+    <text fill="#71869A" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="2122" y="1385">Source: design_1.tcl · bitslip_sm.vhd · data_provider.c/h · XDC</text>
+  </g>
+</svg>

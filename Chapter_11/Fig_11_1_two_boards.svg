@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="495" viewBox="0 0 1200 495" role="img">
+  <title>Matching two D1 records from one camera trigger</title>
+  <desc>Shared PPS and camera trigger, the same sample time on two boards in an example, and different local trigger information.</desc>
+  <rect x="0" y="0" width="1200" height="495" fill="#f6f9fb" stroke="none" rx="0" />
+  <rect x="0" y="0" width="1200" height="94" fill="#18374f" stroke="none" rx="0" />
+  <text x="34" y="31" fill="#bcd6e3" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start">FIGURE 11.1  ·  ZYNQBOARD / SPB-2</text>
+  <text x="34" y="73" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="33" font-weight="700" text-anchor="start">Matching two D1 records from one camera trigger</text>
+  <rect x="30" y="116" width="1140" height="64" fill="#eff5fa" stroke="#c5d8e2" rx="10" />
+  <text x="55" y="155" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">Clock Board</text>
+  <text x="277" y="155" fill="#287aa4" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Common 1PPS reference</text>
+  <text x="692" y="155" fill="#008677" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Common external trigger</text>
+  <line x1="318" y1="180" x2="318" y2="211" stroke="#287aa4" stroke-width="3" />
+  <polygon points="318,211 312,201 324,201" fill="#287aa4" />
+  <line x1="883" y1="180" x2="883" y2="211" stroke="#287aa4" stroke-width="3" />
+  <polygon points="883,211 877,201 889,201" fill="#287aa4" />
+  <rect x="30" y="216" width="560" height="180" fill="#ffffff" stroke="#c5d8e2" rx="10" />
+  <text x="52" y="250" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start">ZynqBoard 1</text>
+  <text x="52" y="285" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">D1 timestamp</text>
+  <text x="272" y="285" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">S seconds, GTU 1000</text>
+  <text x="52" y="317" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">External pulse count</text>
+  <text x="272" y="317" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">17</text>
+  <text x="52" y="353" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">Local trigger word</text>
+  <text x="272" y="353" fill="#008677" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">PC flag (bit 30) set</text>
+  <text x="52" y="378" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">PDM identifier</text>
+  <text x="272" y="378" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start">1</text>
+  <rect x="610" y="216" width="560" height="180" fill="#ffffff" stroke="#c5d8e2" rx="10" />
+  <text x="632" y="250" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start">ZynqBoard 2</text>
+  <text x="632" y="285" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">D1 timestamp</text>
+  <text x="852" y="285" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">S seconds, GTU 1000</text>
+  <text x="632" y="317" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">External pulse count</text>
+  <text x="852" y="317" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">17</text>
+  <text x="632" y="353" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">Local trigger word</text>
+  <text x="852" y="353" fill="#008677" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">Local flags clear</text>
+  <text x="632" y="378" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">PDM identifier</text>
+  <text x="852" y="378" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start">2</text>
+  <rect x="30" y="415" width="1140" height="60" fill="#e7f4f0" stroke="#c5d8e2" rx="10" />
+  <text x="52" y="441" fill="#18374f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Illustrative records from two ready boards with aligned frame counts and a common counter reset.</text>
+  <text x="52" y="464" fill="#4b677e" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">The event time is latched during capture. The external pulse count is read later by the ARM.</text>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1240" height="538" viewBox="0 0 1240 538" role="img">
+  <title id="title">When a D1 file becomes visible over FTP</title>
+  <desc id="desc">Events 1 to 25 fill buffer slots 0 to 24. Event 26 starts a new group at slot 25, making file A visible. A normal FTP transfer of file A then releases the listed slots for acquisition.</desc>
+  <rect stroke-width="1.5" x="0" y="0" width="1240" height="538" fill="#f4f8fa" stroke="none" rx="0" />
+  <rect stroke-width="1.5" x="0" y="0" width="1240" height="105" fill="#173650" stroke="none" rx="0" />
+  <text font-size="15" font-weight="700" text-anchor="start" x="35" y="32" fill="#bedbe8">FIGURE 9.2   ·   ZYNQBOARD / SPB-2</text>
+  <text font-size="34" font-weight="700" text-anchor="start" x="34" y="77" fill="white">When a D1 file becomes visible over FTP</text>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#2879a5" />
+    </marker>
+    <marker id="green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#008575" />
+    </marker>
+    <marker id="gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#99631a" />
+    </marker>
+  </defs>
+  <rect stroke-width="1.5" x="27" y="126" width="1186" height="207" fill="white" stroke="#cfdee8" rx="10" />
+  <text font-size="23" font-weight="700" text-anchor="start" x="50" y="163" fill="#173650">Continuous acquisition from slot 0</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="50" y="197" fill="#008575">File A  ·  25 consecutive event records</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="867" y="197" fill="#2879a5">File B  ·  next group</text>
+  <rect stroke-width="1.5" x="50" y="215" width="169" height="83" fill="#e6f4f1" stroke="#cfdee8" rx="10" />
+  <text font-size="20" font-weight="700" text-anchor="middle" x="134.5" y="249" fill="#173650">Event 1</text>
+  <text font-size="16" font-weight="400" text-anchor="middle" x="134.5" y="279" fill="#49657a">Slot 0</text>
+  <rect stroke-width="1.5" x="225" y="215" width="169" height="83" fill="#e6f4f1" stroke="#cfdee8" rx="10" />
+  <text font-size="20" font-weight="700" text-anchor="middle" x="309.5" y="249" fill="#173650">Event 2</text>
+  <text font-size="16" font-weight="400" text-anchor="middle" x="309.5" y="279" fill="#49657a">Slot 1</text>
+  <rect stroke-width="1.5" x="400" y="215" width="152" height="83" fill="#e6f4f1" stroke="#cfdee8" rx="10" />
+  <text font-size="20" font-weight="700" text-anchor="middle" x="476.0" y="249" fill="#173650">…</text>
+  <text font-size="16" font-weight="400" text-anchor="middle" x="476.0" y="279" fill="#49657a">Slots 2–23</text>
+  <rect stroke-width="1.5" x="558" y="215" width="198" height="83" fill="#e6f4f1" stroke="#cfdee8" rx="10" />
+  <text font-size="20" font-weight="700" text-anchor="middle" x="657.0" y="249" fill="#173650">Event 25</text>
+  <text font-size="16" font-weight="400" text-anchor="middle" x="657.0" y="279" fill="#49657a">Slot 24</text>
+  <rect stroke-width="1.5" x="863" y="215" width="324" height="83" fill="#edf5fa" stroke="#cfdee8" rx="10" />
+  <text font-size="20" font-weight="700" text-anchor="middle" x="1025.0" y="249" fill="#173650">Event 26</text>
+  <text font-size="16" font-weight="400" text-anchor="middle" x="1025.0" y="279" fill="#49657a">Slot 25</text>
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="765,256 849,256" />
+  <rect stroke-width="1.5" x="27" y="350" width="1186" height="158" fill="white" stroke="#cfdee8" rx="10" />
+  <text font-size="23" font-weight="700" text-anchor="start" x="50" y="387" fill="#173650">Lifetime of file A</text>
+  <rect stroke-width="1.5" x="50" y="408" width="250" height="75" fill="#edf5fa" stroke="#cfdee8" rx="10" />
+  <text font-size="18" font-weight="700" text-anchor="start" x="64" y="437" fill="#173650">Open</text>
+  <text font-size="15" font-weight="400" text-anchor="start" x="64" y="464" fill="#49657a">Collect records 1–25</text>
+  <rect stroke-width="1.5" x="349" y="408" width="250" height="75" fill="#e6f4f1" stroke="#cfdee8" rx="10" />
+  <text font-size="18" font-weight="700" text-anchor="start" x="363" y="437" fill="#173650">Published</text>
+  <text font-size="15" font-weight="400" text-anchor="start" x="363" y="464" fill="#49657a">Event 26 closes file A</text>
+  <rect stroke-width="1.5" x="650" y="408" width="220" height="75" fill="#edf5fa" stroke="#cfdee8" rx="10" />
+  <text font-size="18" font-weight="700" text-anchor="start" x="664" y="437" fill="#173650">Transfer</text>
+  <text font-size="15" font-weight="400" text-anchor="start" x="664" y="464" fill="#49657a">Client requests RETR</text>
+  <rect stroke-width="1.5" x="921" y="408" width="266" height="75" fill="#e6f4f1" stroke="#cfdee8" rx="10" />
+  <text font-size="18" font-weight="700" text-anchor="start" x="935" y="437" fill="#173650">Released</text>
+  <text font-size="15" font-weight="400" text-anchor="start" x="935" y="464" fill="#49657a">Slots 0–24 reusable</text>
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="305,446 340,446" />
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="605,446 640,446" />
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="875,446 910,446" />
+</svg>

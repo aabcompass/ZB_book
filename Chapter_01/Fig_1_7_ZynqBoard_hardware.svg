@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1590" height="542" viewBox="0 0 2120 723" role="img" aria-labelledby="sys-title sys-desc">
+  <title id="sys-title">ZynqBoard hardware and external interfaces</title>
+  <desc id="sys-desc">Hardware panel from the author-supplied ZynqBoard functional architecture. Three Cross Boards deliver data to Zynq. The processing system connects to DDR3 and Ethernet. The Clock Board and high-voltage interface connect to the programmable logic.</desc>
+  <defs>
+    <marker id="dataArrow" markerHeight="10" markerUnits="userSpaceOnUse" markerWidth="11" orient="auto" refX="10" refY="5">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4B6573"/>
+    </marker>
+    <marker id="ctlArrow" markerHeight="10" markerUnits="userSpaceOnUse" markerWidth="11" orient="auto" refX="10" refY="5">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#216F7B"/>
+    </marker>
+  </defs>
+  <rect fill="white" height="723" width="2120" x="0" y="0"/>
+  <rect fill="#FFFFFF" height="679" rx="19" ry="19" stroke="#B8C8D0" stroke-width="2.0" width="2047" x="37" y="27"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" letter-spacing="0.6" text-anchor="start" x="72" y="83">HARDWARE AND EXTERNAL INTERFACES</text>
+  <line stroke="#B8C8D0" stroke-width="2" x1="72" x2="2049" y1="104" y2="104"/>
+  <rect fill="#F7FAFC" height="522" rx="18" ry="18" stroke="#2A6688" stroke-width="3" width="1024" x="742" y="151"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="31" font-weight="bold" text-anchor="start" x="775" y="196">ZYNQBOARD  /  MAIN PCB</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="26" font-weight="normal" text-anchor="end" x="1731" y="195">14-layer PCB</text>
+  <line stroke="#CFDCE2" stroke-width="2" x1="775" x2="1730" y1="213" y2="213"/>
+  <path d="M 341,333 L 394,333" fill="none" marker-end="url(#dataArrow)" stroke="#4B6573" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.0"/>
+  <path d="M 679,333 L 791,333" fill="none" marker-end="url(#dataArrow)" stroke="#4B6573" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.0"/>
+  <path d="M 1016,333 L 1089,333" fill="none" marker-end="url(#dataArrow)" stroke="#4B6573" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.0"/>
+  <path d="M 1355,333 L 1407,333" fill="none" marker-end="url(#dataArrow)" stroke="#4B6573" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.0"/>
+  <path d="M 1709,333 L 1822,333" fill="none" marker-end="url(#dataArrow)" marker-start="url(#dataArrow)" stroke="#4B6573" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.0"/>
+  <path d="M 1222,391 L 1222,432 L 1563,432 L 1563,478" fill="none" marker-end="url(#dataArrow)" marker-start="url(#dataArrow)" stroke="#4B6573" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.0"/>
+  <path d="M 1067,546 L 1093,546" fill="none" marker-end="url(#ctlArrow)" stroke="#216F7B" stroke-dasharray="9,8" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.0"/>
+  <path d="M 341,502 L 704,502 L 704,355 L 791,355" fill="none" marker-end="url(#ctlArrow)" marker-start="url(#ctlArrow)" stroke="#216F7B" stroke-dasharray="9,8" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.0"/>
+  <path d="M 791,379 L 728,379 L 728,618 L 341,618" fill="none" marker-end="url(#ctlArrow)" stroke="#216F7B" stroke-dasharray="9,8" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.0"/>
+  <rect fill="#F2F5F6" height="132" rx="11" ry="11" stroke="#B8C8D0" stroke-width="2.4" width="274" x="67" y="267"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="26" font-weight="bold" text-anchor="middle" x="204.0" y="307">PHOTODETECTOR</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="24" font-weight="normal" text-anchor="middle" x="204.0" y="343">36 × SPACIROC ASICs</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="24" font-weight="normal" text-anchor="middle" x="204.0" y="375">PC + KI channels</text>
+  <rect fill="#E8F2F8" height="132" rx="11" ry="11" stroke="#2A6688" stroke-width="2.4" width="285" x="394" y="267"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="26" font-weight="bold" text-anchor="middle" x="536.5" y="307">3 × CROSS BOARDS</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="25" font-weight="normal" text-anchor="middle" x="536.5" y="343">Artix-7 FPGAs</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="25" font-weight="normal" text-anchor="middle" x="536.5" y="375">data multiplexing</text>
+  <rect fill="#E9F5F3" height="132" rx="11" ry="11" stroke="#216F7B" stroke-width="2.4" width="225" x="791" y="267"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="32" font-weight="bold" text-anchor="middle" x="903.5" y="307">ZYNQ PL</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="26" font-weight="normal" text-anchor="middle" x="903.5" y="343">data acquisition</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="26" font-weight="normal" text-anchor="middle" x="903.5" y="375">triggers / DMA</text>
+  <rect fill="#E8F2F8" height="132" rx="11" ry="11" stroke="#2A6688" stroke-width="2.4" width="266" x="1089" y="267"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="31" font-weight="bold" text-anchor="middle" x="1222.0" y="307">ARM PS</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="26" font-weight="normal" text-anchor="middle" x="1222.0" y="343">run control</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="26" font-weight="normal" text-anchor="middle" x="1222.0" y="375">TCP / FTP, SD boot</text>
+  <rect fill="#F2F5F6" height="132" rx="11" ry="11" stroke="#B8C8D0" stroke-width="2.4" width="302" x="1407" y="267"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="31" font-weight="bold" text-anchor="middle" x="1558.0" y="307">ETHERNET PHY</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="26" font-weight="normal" text-anchor="middle" x="1558.0" y="343">KSZ9031 + magnetics</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="26" font-weight="normal" text-anchor="middle" x="1558.0" y="375">Gigabit interface</text>
+  <rect fill="#F2F5F6" height="132" rx="11" ry="11" stroke="#B8C8D0" stroke-width="2.4" width="227" x="1822" y="267"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="30" font-weight="bold" text-anchor="middle" x="1935.5" y="307">DAQ / HOST</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="25" font-weight="normal" text-anchor="middle" x="1935.5" y="343">TCP commands</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="25" font-weight="normal" text-anchor="middle" x="1935.5" y="375">FTP data files</text>
+  <rect fill="#F2F5F6" height="103" rx="11" ry="11" stroke="#B8C8D0" stroke-width="2.4" width="274" x="67" y="451"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="27" font-weight="bold" text-anchor="middle" x="204.0" y="484">CLOCK BOARD</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="23" font-weight="normal" text-anchor="middle" x="204.0" y="515">SPB-2: GTU, 1PPS</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="23" font-weight="normal" text-anchor="middle" x="204.0" y="542">LVDS / trigger</text>
+  <rect fill="#F2F5F6" height="103" rx="11" ry="11" stroke="#B8C8D0" stroke-width="2.4" width="274" x="67" y="566"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="28" font-weight="bold" text-anchor="middle" x="204.0" y="599">HVPS</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="24" font-weight="normal" text-anchor="middle" x="204.0" y="630">detector bias</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="24" font-weight="normal" text-anchor="middle" x="204.0" y="657">HV control</text>
+  <rect fill="#EAF4E9" height="136" rx="11" ry="11" stroke="#598364" stroke-width="2.4" width="276" x="791" y="478"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="31" font-weight="bold" text-anchor="middle" x="929.0" y="518">STM32 MCU</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="25" font-weight="normal" text-anchor="middle" x="929.0" y="554">power sequencing</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="25" font-weight="normal" text-anchor="middle" x="929.0" y="586">HK / CAN / sensors</text>
+  <rect fill="#EAF4E9" height="136" rx="11" ry="11" stroke="#598364" stroke-width="2.4" width="262" x="1093" y="478"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="31" font-weight="bold" text-anchor="middle" x="1224.0" y="518">POWER</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="24" font-weight="normal" text-anchor="middle" x="1224.0" y="554">DC/DC converters</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="24" font-weight="normal" text-anchor="middle" x="1224.0" y="586">regulated voltage rails</text>
+  <rect fill="#EAF4E9" height="136" rx="11" ry="11" stroke="#598364" stroke-width="2.4" width="302" x="1407" y="478"/>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="31" font-weight="bold" text-anchor="middle" x="1558.0" y="518">DDR3 MEMORY</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="25" font-weight="normal" text-anchor="middle" x="1558.0" y="554">2 × 4 Gbit DDR3</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="25" font-weight="normal" text-anchor="middle" x="1558.0" y="586">1 GiB total</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="21" font-weight="normal" text-anchor="middle" x="735" y="253">LVDS DDR</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="23" font-weight="normal" text-anchor="middle" x="1051" y="253">AXI</text>
+  <text fill="#4E6471" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="22" font-weight="normal" text-anchor="middle" x="1381" y="253">RGMII</text>
+  <text fill="#1F3442" font-family="Liberation Sans,Arial,Helvetica,sans-serif" font-size="23" font-weight="normal" text-anchor="middle" x="1768" y="308"/>
+</svg>

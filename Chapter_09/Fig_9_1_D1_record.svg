@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1240" height="509" viewBox="0 0 1240 509" role="img">
+  <title id="title">One D1 record in DDR</title>
+  <desc id="desc">An FTP record starts at byte zero. DMA writes 368640 bytes starting at byte 32. The 8-byte board header, 24-byte event metadata and 32-byte trailer bring the total to 368704 bytes. Regions are not drawn to scale.</desc>
+  <rect stroke-width="1.5" x="0" y="0" width="1240" height="509" fill="#f4f8fa" stroke="none" rx="0" />
+  <rect stroke-width="1.5" x="0" y="0" width="1240" height="105" fill="#173650" stroke="none" rx="0" />
+  <text font-size="15" font-weight="700" text-anchor="start" x="35" y="32" fill="#bedbe8">FIGURE 9.1   ·   ZYNQBOARD / SPB-2</text>
+  <text font-size="34" font-weight="700" text-anchor="start" x="34" y="77" fill="white">One D1 record in DDR</text>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#2879a5" />
+    </marker>
+    <marker id="green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#008575" />
+    </marker>
+    <marker id="gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#99631a" />
+    </marker>
+  </defs>
+  <rect stroke-width="1.5" x="27" y="128" width="1186" height="345" fill="white" stroke="#cfdee8" rx="10" />
+  <text font-size="23" font-weight="700" text-anchor="start" x="51" y="171" fill="#173650">From one trigger to 128 consecutive PDM frames</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="51" y="200" fill="#49657a">Byte offsets are relative to the beginning of the record. Region widths are schematic.</text>
+  <text font-size="16" font-weight="700" text-anchor="start" x="53" y="252" fill="#49657a">0</text>
+  <rect stroke-width="1.5" x="50" y="268" width="192" height="87" fill="#edf5fa" stroke="#b4cbd3" rx="0" />
+  <text font-size="19" font-weight="700" text-anchor="start" x="66" y="304" fill="#173650">Board header</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="66" y="334" fill="#49657a">8 bytes</text>
+  <text font-size="16" font-weight="700" text-anchor="start" x="245" y="252" fill="#49657a">8</text>
+  <rect stroke-width="1.5" x="242" y="268" width="211" height="87" fill="#edf5fa" stroke="#b4cbd3" rx="0" />
+  <text font-size="19" font-weight="700" text-anchor="start" x="258" y="304" fill="#173650">Event metadata</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="258" y="334" fill="#49657a">24 bytes</text>
+  <text font-size="16" font-weight="700" text-anchor="start" x="456" y="252" fill="#49657a">32</text>
+  <rect stroke-width="1.5" x="453" y="268" width="500" height="87" fill="#e6f4f1" stroke="#b4cbd3" rx="0" />
+  <text font-size="19" font-weight="700" text-anchor="start" x="469" y="304" fill="#173650">Frames 0–127</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="469" y="334" fill="#008575">368,640 bytes</text>
+  <text font-size="16" font-weight="700" text-anchor="start" x="956" y="252" fill="#49657a">368,672</text>
+  <rect stroke-width="1.5" x="953" y="268" width="234" height="87" fill="#edf5fa" stroke="#b4cbd3" rx="0" />
+  <text font-size="19" font-weight="700" text-anchor="start" x="969" y="304" fill="#173650">Trailer</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="969" y="334" fill="#49657a">32 bytes</text>
+  <text font-size="19" font-weight="700" text-anchor="start" x="51" y="389" fill="#2879a5">FTP reads from byte 0</text>
+  <text font-size="19" font-weight="700" text-anchor="start" x="454" y="389" fill="#008575">DMA writes from byte 32</text>
+  <polyline fill="none" stroke="#2879a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)" points="51,406 1183,406" />
+  <text font-size="19" font-weight="700" text-anchor="start" x="50" y="447" fill="#173650">File length per event: 368,704 bytes</text>
+  <text font-size="18" font-weight="400" text-anchor="end" x="1184" y="447" fill="#49657a">128 × 2,880 bytes of detector data</text>
+</svg>

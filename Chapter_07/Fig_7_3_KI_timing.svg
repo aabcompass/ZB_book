@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1240" height="657" viewBox="0 0 1240 657" role="img">
+  <title id="title">When the KI trigger marks a short charge signal</title>
+  <desc id="desc">Examples for two elementary cells over six GTUs. EC2 has an accepted two-GTU run ending before GTU 4. EC5 has a rejected three-GTU run and an accepted one-GTU run ending before GTU 6.</desc>
+  <rect stroke-width="1.5" x="0" y="0" width="1240" height="657" fill="#f4f8fa" stroke="none" rx="0" />
+  <rect stroke-width="1.5" x="0" y="0" width="1240" height="105" fill="#173650" stroke="none" rx="0" />
+  <text font-size="15" font-weight="700" text-anchor="start" x="35" y="32" fill="#bedbe8">FIGURE 7.3   ·   ZYNQBOARD / SPB-2</text>
+  <text font-size="34" font-weight="700" text-anchor="start" x="34" y="77" fill="white">When the KI trigger marks a short charge signal</text>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#2879a5" />
+    </marker>
+    <marker id="green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#008575" />
+    </marker>
+    <marker id="gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 0 L 9 5 L 0 10 z" fill="#99631a" />
+    </marker>
+  </defs>
+  <rect stroke-width="1.5" x="26" y="126" width="1188" height="459" fill="white" stroke="#cfdee8" rx="10" />
+  <text font-size="22" font-weight="700" text-anchor="start" x="49" y="159" fill="#173650">Code threshold = 7   ·   Maximum accepted run = 2 GTUs</text>
+  <text font-size="17" font-weight="400" text-anchor="start" x="49" y="189" fill="#49657a">One of 32 charge codes is shown per EC. All other codes are between 1 and 7.</text>
+  <text font-size="17" font-weight="700" text-anchor="middle" x="431" y="232" fill="#49657a">GTU 1</text>
+  <text font-size="17" font-weight="700" text-anchor="middle" x="564" y="232" fill="#49657a">GTU 2</text>
+  <text font-size="17" font-weight="700" text-anchor="middle" x="697" y="232" fill="#49657a">GTU 3</text>
+  <text font-size="17" font-weight="700" text-anchor="middle" x="830" y="232" fill="#49657a">GTU 4</text>
+  <text font-size="17" font-weight="700" text-anchor="middle" x="963" y="232" fill="#49657a">GTU 5</text>
+  <text font-size="17" font-weight="700" text-anchor="middle" x="1096" y="232" fill="#49657a">GTU 6</text>
+  <text font-size="23" font-weight="700" text-anchor="start" x="50" y="274" fill="#173650">EC2</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="150" y="272" fill="#173650">Charge code</text>
+  <rect stroke-width="1.5" x="390" y="247" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="431" y="270" fill="#14334a">7</text>
+  <rect stroke-width="1.5" x="523" y="247" width="82" height="32" fill="#008575" stroke="none" rx="5" />
+  <text font-size="18" font-weight="700" text-anchor="middle" x="564" y="270" fill="white">9</text>
+  <rect stroke-width="1.5" x="656" y="247" width="82" height="32" fill="#008575" stroke="none" rx="5" />
+  <text font-size="18" font-weight="700" text-anchor="middle" x="697" y="270" fill="white">0</text>
+  <rect stroke-width="1.5" x="789" y="247" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="830" y="270" fill="#14334a">7</text>
+  <rect stroke-width="1.5" x="922" y="247" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="963" y="270" fill="#14334a">6</text>
+  <rect stroke-width="1.5" x="1055" y="247" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="1096" y="270" fill="#14334a">6</text>
+  <text font-size="18" font-weight="400" text-anchor="start" x="150" y="313" fill="#49657a">Run counter</text>
+  <rect stroke-width="1.5" x="390" y="288" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="431" y="311" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="523" y="288" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="564" y="311" fill="#14334a">1</text>
+  <rect stroke-width="1.5" x="656" y="288" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="697" y="311" fill="#14334a">2</text>
+  <rect stroke-width="1.5" x="789" y="288" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="830" y="311" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="922" y="288" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="963" y="311" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="1055" y="288" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="1096" y="311" fill="#14334a">0</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="150" y="354" fill="#173650">Decision bit</text>
+  <rect stroke-width="1.5" x="390" y="329" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="431" y="352" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="523" y="329" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="564" y="352" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="656" y="329" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="697" y="352" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="789" y="329" width="82" height="32" fill="#99631a" stroke="none" rx="5" />
+  <text font-size="18" font-weight="700" text-anchor="middle" x="830" y="352" fill="white">1</text>
+  <rect stroke-width="1.5" x="922" y="329" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="963" y="352" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="1055" y="329" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="1096" y="352" fill="#14334a">0</text>
+  <polyline fill="none" stroke="#cfdee8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="50,392 1184,392" />
+  <text font-size="23" font-weight="700" text-anchor="start" x="50" y="442" fill="#173650">EC5</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="150" y="440" fill="#173650">Charge code</text>
+  <rect stroke-width="1.5" x="390" y="415" width="82" height="32" fill="#008575" stroke="none" rx="5" />
+  <text font-size="18" font-weight="700" text-anchor="middle" x="431" y="438" fill="white">12</text>
+  <rect stroke-width="1.5" x="523" y="415" width="82" height="32" fill="#008575" stroke="none" rx="5" />
+  <text font-size="18" font-weight="700" text-anchor="middle" x="564" y="438" fill="white">8</text>
+  <rect stroke-width="1.5" x="656" y="415" width="82" height="32" fill="#008575" stroke="none" rx="5" />
+  <text font-size="18" font-weight="700" text-anchor="middle" x="697" y="438" fill="white">11</text>
+  <rect stroke-width="1.5" x="789" y="415" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="830" y="438" fill="#14334a">6</text>
+  <rect stroke-width="1.5" x="922" y="415" width="82" height="32" fill="#008575" stroke="none" rx="5" />
+  <text font-size="18" font-weight="700" text-anchor="middle" x="963" y="438" fill="white">9</text>
+  <rect stroke-width="1.5" x="1055" y="415" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="1096" y="438" fill="#14334a">7</text>
+  <text font-size="18" font-weight="400" text-anchor="start" x="150" y="481" fill="#49657a">Run counter</text>
+  <rect stroke-width="1.5" x="390" y="456" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="431" y="479" fill="#14334a">1</text>
+  <rect stroke-width="1.5" x="523" y="456" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="564" y="479" fill="#14334a">2</text>
+  <rect stroke-width="1.5" x="656" y="456" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="697" y="479" fill="#14334a">3</text>
+  <rect stroke-width="1.5" x="789" y="456" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="830" y="479" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="922" y="456" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="963" y="479" fill="#14334a">1</text>
+  <rect stroke-width="1.5" x="1055" y="456" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="1096" y="479" fill="#14334a">0</text>
+  <text font-size="18" font-weight="700" text-anchor="start" x="150" y="522" fill="#173650">Decision bit</text>
+  <rect stroke-width="1.5" x="390" y="497" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="431" y="520" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="523" y="497" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="564" y="520" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="656" y="497" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="697" y="520" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="789" y="497" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="830" y="520" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="922" y="497" width="82" height="32" fill="#edf5fa" stroke="none" rx="5" />
+  <text font-size="18" font-weight="400" text-anchor="middle" x="963" y="520" fill="#14334a">0</text>
+  <rect stroke-width="1.5" x="1055" y="497" width="82" height="32" fill="#99631a" stroke="none" rx="5" />
+  <text font-size="18" font-weight="700" text-anchor="middle" x="1096" y="520" fill="white">1</text>
+  <text font-size="16" font-weight="400" text-anchor="start" x="50" y="555" fill="#49657a">Counter values are shown after each GTU. The decision uses the run length before reset.</text>
+  <rect stroke-width="1.5" x="26" y="600" width="1188" height="40" fill="#e6f4f1" stroke="#cfdee8" rx="10" />
+  <text font-size="17" font-weight="700" text-anchor="start" x="49" y="626" fill="#008575">Active GTU: any code above 7 or equal to 0. A decision is issued in the first quiet GTU.</text>
+</svg>

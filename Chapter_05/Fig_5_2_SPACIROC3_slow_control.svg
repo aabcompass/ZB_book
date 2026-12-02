@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1001" viewBox="0 0 1500 1001" role="img" aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif">
+  <title id="title">SPACIROC3 slow-control interface</title>
+  <desc id="desc">The ARM processor prepares 36 configuration records. The Zynq PL shifts six chains in parallel. Each serial chain contains six 992-bit registers. The clock is forwarded by the Artix-7 and the serial output of the last ASIC returns to the Zynq. LOADB_SC applies one complete configuration, including DAC10 and 64 individual DAC7 settings per chip.</desc>
+  <rect x="0" y="0" width="1500" height="1001" fill="#f5f8fa" stroke="none" stroke-width="1.5" rx="0"/>
+  <rect x="0" y="0" width="1500" height="105" fill="#173650" stroke="none" stroke-width="1.5" rx="0"/>
+  <text x="35" y="25" fill="#bed7e5" font-size="16" font-weight="700" text-anchor="start">FIGURE 5.2  ·  ZYNQBOARD / SPB-2</text>
+  <text x="35" y="70" fill="white" font-size="39" font-weight="700" text-anchor="start">SPACIROC3 slow-control interface</text>
+  <text x="36" y="94" fill="#d7e7ef" font-size="19" font-weight="400" text-anchor="start">Configuration path for one photodetector module (PDM)</text>
+  <rect x="28" y="124" width="1444" height="167" fill="#ffffff" stroke="#c5d7e1" stroke-width="1.5" rx="10"/>
+  <text x="52" y="158" fill="#173650" font-size="25" font-weight="700" text-anchor="start">From ARM settings to the serial links</text>
+  <rect x="52" y="180" width="357" height="84" fill="#e7f2f8" stroke="#c5d7e1" stroke-width="1.5" rx="8"/>
+  <text x="70" y="212" fill="#286e9b" font-size="23" font-weight="700" text-anchor="start">Zynq PS / ARM</text>
+  <text x="70" y="242" fill="#48677c" font-size="18" font-weight="400" text-anchor="start">Builds 36 configuration records</text>
+  <rect x="456" y="180" width="464" height="84" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="8"/>
+  <text x="474" y="212" fill="#08796e" font-size="23" font-weight="700" text-anchor="start">Zynq PL / spaciroc3_sc</text>
+  <text x="474" y="242" fill="#48677c" font-size="18" font-weight="400" text-anchor="start">AXI FIFO for data, AXI registers for control</text>
+  <rect x="970" y="180" width="476" height="84" fill="#e7f2f8" stroke="#c5d7e1" stroke-width="1.5" rx="8"/>
+  <text x="988" y="212" fill="#286e9b" font-size="23" font-weight="700" text-anchor="start">Cross Boards and EC-Units</text>
+  <text x="988" y="242" fill="#48677c" font-size="18" font-weight="400" text-anchor="start">Six serial chains serve 36 SPACIROC3 ASICs</text>
+  <path d="M 409 222 H 451" stroke="#08796e" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M 442 217 L 451 222 L 442 227" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <path d="M 920 222 H 965" stroke="#08796e" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M 956 217 L 965 222 L 956 227" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <rect x="28" y="313" width="1444" height="362" fill="#ffffff" stroke="#c5d7e1" stroke-width="1.5" rx="10"/>
+  <text x="52" y="351" fill="#173650" font-size="25" font-weight="700" text-anchor="start">One of six parallel chains</text>
+  <text x="52" y="379" fill="#48677c" font-size="18" font-weight="400" text-anchor="start">Boxes follow serial order along the data wire. Each ASIC contains a 992-bit shift register.</text>
+  <rect x="52" y="407" width="216" height="54" fill="#efeaf5" stroke="#c5d7e1" stroke-width="1.5" rx="8"/>
+  <text x="160" y="441" fill="#725496" font-size="18" font-weight="700" text-anchor="middle">Artix-7 clock buffer</text>
+  <path d="M 268 434 H 1309" stroke="#725496" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <circle cx="331" cy="434" r="3" fill="#725496"/>
+  <path d="M 331 434 V 480" stroke="#725496" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <path d="M 326 472 L 331 480 L 336 472" stroke="#725496" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <circle cx="527" cy="434" r="3" fill="#725496"/>
+  <path d="M 527 434 V 480" stroke="#725496" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <path d="M 522 472 L 527 480 L 532 472" stroke="#725496" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <circle cx="723" cy="434" r="3" fill="#725496"/>
+  <path d="M 723 434 V 480" stroke="#725496" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <path d="M 718 472 L 723 480 L 728 472" stroke="#725496" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <circle cx="919" cy="434" r="3" fill="#725496"/>
+  <path d="M 919 434 V 480" stroke="#725496" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <path d="M 914 472 L 919 480 L 924 472" stroke="#725496" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <circle cx="1115" cy="434" r="3" fill="#725496"/>
+  <path d="M 1115 434 V 480" stroke="#725496" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <path d="M 1110 472 L 1115 480 L 1120 472" stroke="#725496" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <circle cx="1311" cy="434" r="3" fill="#725496"/>
+  <path d="M 1311 434 V 480" stroke="#725496" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <path d="M 1306 472 L 1311 480 L 1316 472" stroke="#725496" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <text x="580" y="421" fill="#725496" font-size="17" font-weight="700" text-anchor="start">SR_CK  ·  common shift clock from Zynq PL</text>
+  <rect x="52" y="491" width="135" height="57" fill="#e7f2f8" stroke="#c5d7e1" stroke-width="1.5" rx="6"/>
+  <text x="119" y="514" fill="#286e9b" font-size="16" font-weight="700" text-anchor="middle">Zynq PL</text>
+  <text x="119" y="536" fill="#286e9b" font-size="16" font-weight="400" text-anchor="middle">serial out</text>
+  <rect x="256" y="482" width="150" height="78" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="6"/>
+  <text x="331" y="511" fill="#08796e" font-size="21" font-weight="700" text-anchor="middle">ASIC 1</text>
+  <text x="331" y="539" fill="#203c50" font-size="15" font-weight="400" text-anchor="middle">SR_IN → SR_OUT</text>
+  <path d="M 187 521 H 252" stroke="#08796e" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M 243 516 L 252 521 L 243 526" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <rect x="452" y="482" width="150" height="78" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="6"/>
+  <text x="527" y="511" fill="#08796e" font-size="21" font-weight="700" text-anchor="middle">ASIC 2</text>
+  <text x="527" y="539" fill="#203c50" font-size="15" font-weight="400" text-anchor="middle">SR_IN → SR_OUT</text>
+  <path d="M 406 521 H 448" stroke="#08796e" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M 439 516 L 448 521 L 439 526" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <rect x="648" y="482" width="150" height="78" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="6"/>
+  <text x="723" y="511" fill="#08796e" font-size="21" font-weight="700" text-anchor="middle">ASIC 3</text>
+  <text x="723" y="539" fill="#203c50" font-size="15" font-weight="400" text-anchor="middle">SR_IN → SR_OUT</text>
+  <path d="M 602 521 H 644" stroke="#08796e" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M 635 516 L 644 521 L 635 526" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <rect x="844" y="482" width="150" height="78" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="6"/>
+  <text x="919" y="511" fill="#08796e" font-size="21" font-weight="700" text-anchor="middle">ASIC 4</text>
+  <text x="919" y="539" fill="#203c50" font-size="15" font-weight="400" text-anchor="middle">SR_IN → SR_OUT</text>
+  <path d="M 798 521 H 840" stroke="#08796e" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M 831 516 L 840 521 L 831 526" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <rect x="1040" y="482" width="150" height="78" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="6"/>
+  <text x="1115" y="511" fill="#08796e" font-size="21" font-weight="700" text-anchor="middle">ASIC 5</text>
+  <text x="1115" y="539" fill="#203c50" font-size="15" font-weight="400" text-anchor="middle">SR_IN → SR_OUT</text>
+  <path d="M 994 521 H 1036" stroke="#08796e" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M 1027 516 L 1036 521 L 1027 526" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <rect x="1236" y="482" width="150" height="78" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="6"/>
+  <text x="1311" y="511" fill="#08796e" font-size="21" font-weight="700" text-anchor="middle">ASIC 6</text>
+  <text x="1311" y="539" fill="#203c50" font-size="15" font-weight="400" text-anchor="middle">SR_IN → SR_OUT</text>
+  <path d="M 1190 521 H 1232" stroke="#08796e" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M 1223 516 L 1232 521 L 1223 526" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <path d="M 1386 521 H 1416 V 605 H 270" stroke="#286e9b" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+  <path d="M 279 600 L 270 605 L 279 610" stroke="#286e9b" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <rect x="52" y="582" width="216" height="48" fill="#e7f2f8" stroke="#c5d7e1" stroke-width="1.5" rx="7"/>
+  <text x="160" y="612" fill="#286e9b" font-size="18" font-weight="700" text-anchor="middle">PL readback FIFO</text>
+  <text x="798" y="595" fill="#286e9b" font-size="17" font-weight="700" text-anchor="middle">SR_OUT from the last ASIC</text>
+  <text x="52" y="651" fill="#203c50" font-size="18" font-weight="400" text-anchor="start">One load requires 6 × 992 = 5,952 shift clocks. The active-low LOADB_SC pulse then applies the settings to all ASICs.</text>
+  <rect x="28" y="697" width="1444" height="278" fill="#ffffff" stroke="#c5d7e1" stroke-width="1.5" rx="10"/>
+  <text x="52" y="735" fill="#173650" font-size="25" font-weight="700" text-anchor="start">Inside one SPACIROC3</text>
+  <text x="88" y="794" fill="#08796e" font-size="17" font-weight="700" text-anchor="middle">SR_IN</text>
+  <path d="M 121 788 H 203" stroke="#08796e" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+  <path d="M 194 783 L 203 788 L 194 793" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <rect x="209" y="760" width="1070" height="53" fill="#f1f7f6" stroke="#c5d7e1" stroke-width="1.5" rx="7"/>
+  <text x="744" y="793" fill="#203c50" font-size="20" font-weight="400" text-anchor="middle">992-bit shift register   ·   global settings, 64 pixel fields, gain and charge-channel settings</text>
+  <path d="M 1280 788 H 1351" stroke="#08796e" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+  <path d="M 1342 783 L 1351 788 L 1342 793" stroke="#08796e" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <text x="1404" y="794" fill="#08796e" font-size="17" font-weight="700" text-anchor="middle">SR_OUT</text>
+  <path d="M 745 813 V 837 H 374 V 858 M 745 837 H 1101 V 858" stroke="#725496" stroke-width="2" fill="none" stroke-linejoin="round"/>
+  <path d="M 369 850 L 374 858 L 379 850" stroke="#725496" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <path d="M 1096 850 L 1101 858 L 1106 850" stroke="#725496" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  <rect x="549" y="820" width="392" height="32" fill="#ffffff" stroke="none" stroke-width="1.5" rx="0"/>
+  <text x="745" y="843" fill="#725496" font-size="18" font-weight="700" text-anchor="middle">LOADB_SC applies the stored codes</text>
+  <rect x="52" y="861" width="672" height="91" fill="#e7f2f8" stroke="#c5d7e1" stroke-width="1.5" rx="8"/>
+  <text x="74" y="896" fill="#286e9b" font-size="23" font-weight="700" text-anchor="start">DAC10  ·  one common threshold</text>
+  <text x="74" y="928" fill="#203c50" font-size="18" font-weight="400" text-anchor="start">One 10-bit code (0–1023) serves all 64 photon channels.</text>
+  <rect x="749" y="861" width="697" height="91" fill="#e6f3ef" stroke="#c5d7e1" stroke-width="1.5" rx="8"/>
+  <text x="771" y="896" fill="#08796e" font-size="23" font-weight="700" text-anchor="start">DAC7  ·  one trim per photon channel</text>
+  <text x="771" y="928" fill="#203c50" font-size="18" font-weight="400" text-anchor="start">64 independently stored 7-bit codes (0–127).</text>
+</svg>

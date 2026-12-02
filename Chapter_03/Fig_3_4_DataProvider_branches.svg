@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="911" viewBox="0 0 1620 911" role="img" aria-labelledby="title desc">
+  <title id="title">DataProvider routing and parallel processing</title>
+  <desc id="desc">The incoming PDM stream has three taps. Brightness monitoring sees the science input directly. PC and KI trigger formatters see the same input with a frame gate. Only the full-frame D1 and integration outputs can select the test pattern.</desc>
+  <rect x="0" y="0" width="1620" height="911" fill="white" stroke="none" stroke-width="1.4" rx="0" />
+  <rect x="0" y="0" width="1620" height="108" fill="#173451" stroke="#173451" stroke-width="1.4" rx="0" />
+  <text x="40" y="25" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#cce2f1" text-anchor="start">FIGURE 3.4  ·  SOC ZYNQBOARD / SPB-2</text>
+  <text x="40" y="66" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="700" fill="white" text-anchor="start">DataProvider routing and parallel processing</text>
+  <text x="42" y="94" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#d7e6f0" text-anchor="start">SPB-2 fluorescence telescope  ·  one PDM  ·  science input at 200 MHz</text>
+  <rect x="32" y="118" width="1556" height="736" fill="#f6f9fb" stroke="#c8dbe6" stroke-width="1.4" rx="16" />
+  <text x="59" y="160" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#173451" text-anchor="start">DataConverter output</text>
+  <text x="432" y="160" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#173451" text-anchor="start">Inside DataProvider</text>
+  <text x="1138" y="160" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#173451" text-anchor="start">Consumers</text>
+  <rect x="59" y="352" width="274" height="111" fill="#e8f3f9" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="60" y="354" width="5" height="107" fill="#2776a3" stroke="#2776a3" stroke-width="1.4" rx="2" />
+  <text x="79" y="385" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">PDM frame</text>
+  <text x="79" y="415" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">128-bit science stream</text>
+  <text x="80" y="441" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#446279" text-anchor="start">TUSER · TLAST · TVALID</text>
+  <path d="M 333 404 L 377 404" fill="none" stroke="#2776a3" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 377 243 L 377 636" fill="none" stroke="#2776a3" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 377 243 L 430 243" fill="none" stroke="#2776a3" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 421 238 L 430 243 L 421 248" fill="none" stroke="#2776a3" stroke-width="3" />
+  <path d="M 377 372 L 430 372" fill="none" stroke="#2776a3" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 421 367 L 430 372 L 421 377" fill="none" stroke="#2776a3" stroke-width="3" />
+  <circle cx="377" cy="372" r="5" fill="#2776a3" />
+  <path d="M 377 488 L 430 488" fill="none" stroke="#2776a3" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 421 483 L 430 488 L 421 493" fill="none" stroke="#2776a3" stroke-width="3" />
+  <circle cx="377" cy="488" r="5" fill="#2776a3" />
+  <path d="M 377 636 L 430 636" fill="none" stroke="#2776a3" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 421 631 L 430 636 L 421 641" fill="none" stroke="#2776a3" stroke-width="3" />
+  <circle cx="377" cy="404" r="5" fill="#2776a3" />
+  <rect x="432" y="199" width="465" height="88" fill="#e9f5f2" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="433" y="201" width="5" height="84" fill="#087d71" stroke="#087d71" stroke-width="1.4" rx="2" />
+  <text x="452" y="232" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">Brightness monitor · ADCV</text>
+  <text x="452" y="262" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">PC counts from the science input</text>
+  <rect x="432" y="328" width="465" height="88" fill="#e8f3f9" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="433" y="330" width="5" height="84" fill="#2776a3" stroke="#2776a3" stroke-width="1.4" rx="2" />
+  <text x="452" y="361" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">PC formatter · data_provider_4trig</text>
+  <text x="452" y="391" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">PC words W0–W3  ·  eight bits per count</text>
+  <rect x="432" y="444" width="465" height="88" fill="#e8f3f9" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="433" y="446" width="5" height="84" fill="#2776a3" stroke="#2776a3" stroke-width="1.4" rx="2" />
+  <text x="452" y="477" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">KI formatter · data_provider_4ki</text>
+  <text x="452" y="507" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">KI codes from W4  ·  six bits per code</text>
+  <rect x="432" y="592" width="465" height="88" fill="#f1edf7" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="433" y="594" width="5" height="84" fill="#795497" stroke="#795497" stroke-width="1.4" rx="2" />
+  <text x="452" y="625" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">Full-frame source selector</text>
+  <text x="452" y="655" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">Science or test data  ·  pass gates frame output</text>
+  <rect x="59" y="741" width="274" height="83" fill="#fcf3e7" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="60" y="743" width="5" height="79" fill="#ab681f" stroke="#ab681f" stroke-width="1.4" rx="2" />
+  <text x="79" y="774" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">Test generator</text>
+  <text x="79" y="804" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">Frame-timed byte pattern</text>
+  <path d="M 333 781 L 581 781 L 581 682" fill="none" stroke="#ab681f" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 5" />
+  <path d="M 576 691 L 581 682 L 586 691" fill="none" stroke="#ab681f" stroke-width="3" />
+  <rect x="1136" y="199" width="420" height="88" fill="#e9f5f2" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="1137" y="201" width="5" height="84" fill="#087d71" stroke="#087d71" stroke-width="1.4" rx="2" />
+  <text x="1156" y="232" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">Cathode controller</text>
+  <text x="1156" y="262" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">Nine EC brightness flags</text>
+  <rect x="1136" y="328" width="420" height="88" fill="#e8f3f9" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="1137" y="330" width="5" height="84" fill="#2776a3" stroke="#2776a3" stroke-width="1.4" rx="2" />
+  <text x="1156" y="361" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">PC trigger · SPB2_1</text>
+  <text x="1156" y="391" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">Trigger decision and macro-pixel sums</text>
+  <rect x="1136" y="444" width="420" height="88" fill="#e8f3f9" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="1137" y="446" width="5" height="84" fill="#2776a3" stroke="#2776a3" stroke-width="1.4" rx="2" />
+  <text x="1156" y="477" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">KI trigger · KI_Trigger_0</text>
+  <text x="1156" y="507" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">Charge-based trigger decision</text>
+  <rect x="1136" y="574" width="420" height="88" fill="#f1edf7" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="1137" y="576" width="5" height="84" fill="#795497" stroke="#795497" stroke-width="1.4" rx="2" />
+  <text x="1156" y="607" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">Flow Control D1</text>
+  <text x="1156" y="637" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">Full frames for the event window</text>
+  <rect x="1136" y="714" width="420" height="88" fill="#f1edf7" stroke="#c8dbe6" stroke-width="1.4" rx="12" />
+  <rect x="1137" y="716" width="5" height="84" fill="#795497" stroke="#795497" stroke-width="1.4" rx="2" />
+  <text x="1156" y="747" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#173451" text-anchor="start">FIFO → scurve_adder36</text>
+  <text x="1156" y="777" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">Full frames for integration</text>
+  <path d="M 897 243 L 1134 243" fill="none" stroke="#087d71" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 1125 238 L 1134 243 L 1125 248" fill="none" stroke="#087d71" stroke-width="3" />
+  <text x="1015" y="230" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#087d71" text-anchor="middle">ec_sig_out</text>
+  <text x="1015" y="268" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#446279" text-anchor="middle">9 bits</text>
+  <path d="M 897 372 L 1134 372" fill="none" stroke="#2776a3" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 1125 367 L 1134 372 L 1125 377" fill="none" stroke="#2776a3" stroke-width="3" />
+  <text x="1015" y="359" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#2776a3" text-anchor="middle">DATA + FRAME</text>
+  <text x="1015" y="397" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#446279" text-anchor="middle">144 lanes</text>
+  <path d="M 897 488 L 1134 488" fill="none" stroke="#2776a3" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 1125 483 L 1134 488 L 1125 493" fill="none" stroke="#2776a3" stroke-width="3" />
+  <text x="1015" y="475" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#2776a3" text-anchor="middle">DATA_KI + FRAME_KI</text>
+  <text x="1015" y="513" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#446279" text-anchor="middle">18 lanes</text>
+  <path d="M 897 636 L 944 636" fill="none" stroke="#795497" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 944 636 L 944 618 L 1134 618" fill="none" stroke="#795497" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 1125 613 L 1134 618 L 1125 623" fill="none" stroke="#795497" stroke-width="3" />
+  <path d="M 944 636 L 944 758 L 1134 758" fill="none" stroke="#795497" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 1125 753 L 1134 758 L 1125 763" fill="none" stroke="#795497" stroke-width="3" />
+  <circle cx="944" cy="636" r="5" fill="#795497" />
+  <text x="1038" y="603" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#795497" text-anchor="middle">m01_axis</text>
+  <text x="1036" y="646" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#446279" text-anchor="middle">D1 enable</text>
+  <text x="1040" y="744" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#795497" text-anchor="middle">m_axis</text>
+  <text x="432" y="559" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#446279" text-anchor="start">Both trigger FRAME outputs also require L1 enable.</text>
+  <text x="60" y="882" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#446279" text-anchor="start">ADCV samples the input before frame gating and test selection. The trigger formatters use science data gated by pass.</text>
+</svg>

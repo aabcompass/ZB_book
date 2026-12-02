@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1660" viewBox="0 0 2400 1660" font-family="DejaVu Sans, sans-serif">
+<title>SPB-2 DataConverter: two-stage multiplexing and packet buffering</title>
+<desc>Three parallel 12-to-1 MAPMT collectors feed three packet FIFOs and one fixed cyclic 3-to-1 selector. An inset shows the per-MAPMT clock conversion, packet FIFO, width conversion, pipeline and record gate. TLAST changes from MAPMT-record to Artix-block to PDM-frame boundary. The ordering strip represents valid transfers, not cycle-exact timing. Source revision 0003fa4ae6186f6c3fb6a95271cada5b1898ea11.</desc>
+<defs>
+<marker id="arrow_317bb1" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#317bb1"/></marker>
+<marker id="arrow_198c83" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#198c83"/></marker>
+<marker id="arrow_7962ad" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#7962ad"/></marker>
+<marker id="arrow_567083" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#567083"/></marker>
+<marker id="arrow_ac7127" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4 L0,8 Z" fill="#ac7127"/></marker>
+</defs>
+<rect x="0" y="0" width="2400" height="1660" rx="0" fill="#f6f8fb" stroke="#f6f8fb" stroke-width="2"/>
+<rect x="0" y="0" width="2400" height="160" rx="0" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="60" y="57" font-size="23" font-weight="700" fill="#a9cfdf" text-anchor="start">FIGURE 3.1  ·  SOC ZYNQBOARD / SPB-2</text>
+<text x="60" y="108" font-size="39" font-weight="700" fill="white" text-anchor="start">DataConverter: two-stage multiplexing &amp; packet buffering</text>
+<text x="60" y="145" font-size="24" font-weight="400" fill="#d5e6ef" text-anchor="start">36 MAPMT streams → 3 Artix blocks → 1 PDM stream</text>
+<rect x="60" y="200" width="2280" height="625" rx="20" fill="#ffffff" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="220" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="250" font-size="26" font-weight="700" fill="white" text-anchor="middle">A</text>
+<text x="142" y="250" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Three parallel collectors and one shared output</text>
+<text x="360" y="294" font-size="22" font-weight="700" fill="#567083" text-anchor="start">36 independent MAPMT paths</text>
+<text x="847" y="294" font-size="22" font-weight="700" fill="#567083" text-anchor="start">STAGE 1  × 3</text>
+<text x="1188" y="294" font-size="22" font-weight="700" fill="#567083" text-anchor="start">INTERSTAGE BUFFERS</text>
+<text x="1609" y="294" font-size="22" font-weight="700" fill="#567083" text-anchor="start">STAGE 2  × 1</text>
+<rect x="82" y="309" width="1384" height="142" rx="18" fill="#edf5fb" stroke="#edf5fb" stroke-width="2"/>
+<text x="105" y="344" font-size="25" font-weight="700" fill="#317bb1" text-anchor="start">Artix 0 input</text>
+<text x="105" y="379" font-size="22" font-weight="400" fill="#567083" text-anchor="start">12×DATA8b</text>
+<text x="105" y="409" font-size="22" font-weight="400" fill="#567083" text-anchor="start">@100MHz</text>
+<text x="105" y="439" font-size="22" font-weight="400" fill="#567083" text-anchor="start">+ VALID/LAST</text>
+<polyline points="291,380 340,380" fill="none" stroke="#317bb1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_317bb1)"/>
+<rect x="340" y="321" width="430" height="118" rx="14" fill="white" stroke="#317bb1" stroke-width="2"/>
+<text x="555" y="358" font-size="26" font-weight="700" fill="#317bb1" text-anchor="middle">12 × MAPMT paths</text>
+<text x="555" y="393" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">CDC · FIFO0b · packing · gates</text>
+<text x="555" y="422" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">Detail in panel B</text>
+<polyline points="770,380 830,380" fill="none" stroke="#317bb1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_317bb1)"/>
+<rect x="830" y="321" width="250" height="118" rx="14" fill="white" stroke="#317bb1" stroke-width="2"/>
+<text x="955" y="359" font-size="25" font-weight="700" fill="#317bb1" text-anchor="middle">12→1 selector</text>
+<text x="955" y="393" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">MAPMT 0 → … → 11</text>
+<text x="955" y="422" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">1 MAPMT / turn</text>
+<polyline points="1080,380 1140,380" fill="none" stroke="#317bb1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_317bb1)"/>
+<rect x="1140" y="321" width="285" height="118" rx="14" fill="white" stroke="#317bb1" stroke-width="2"/>
+<text x="1282.5" y="357" font-size="25" font-weight="700" fill="#317bb1" text-anchor="middle">FIFO1[0] · packet</text>
+<text x="1282.5" y="391" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">128×128b + tags</text>
+<text x="1282.5" y="420" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">60 beats / Artix block</text>
+<polyline points="1425,380 1580,380" fill="none" stroke="#317bb1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_317bb1)"/>
+<text x="1501" y="368" font-size="21" font-weight="700" fill="#317bb1" text-anchor="middle">i=0</text>
+<rect x="82" y="484" width="1384" height="142" rx="18" fill="#edf8f5" stroke="#edf8f5" stroke-width="2"/>
+<text x="105" y="519" font-size="25" font-weight="700" fill="#198c83" text-anchor="start">Artix 1 input</text>
+<text x="105" y="554" font-size="22" font-weight="400" fill="#567083" text-anchor="start">12×DATA8b</text>
+<text x="105" y="584" font-size="22" font-weight="400" fill="#567083" text-anchor="start">@100MHz</text>
+<text x="105" y="614" font-size="22" font-weight="400" fill="#567083" text-anchor="start">+ VALID/LAST</text>
+<polyline points="291,555 340,555" fill="none" stroke="#198c83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_198c83)"/>
+<rect x="340" y="496" width="430" height="118" rx="14" fill="white" stroke="#198c83" stroke-width="2"/>
+<text x="555" y="533" font-size="26" font-weight="700" fill="#198c83" text-anchor="middle">12 × MAPMT paths</text>
+<text x="555" y="568" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">CDC · FIFO0b · packing · gates</text>
+<text x="555" y="597" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">Detail in panel B</text>
+<polyline points="770,555 830,555" fill="none" stroke="#198c83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_198c83)"/>
+<rect x="830" y="496" width="250" height="118" rx="14" fill="white" stroke="#198c83" stroke-width="2"/>
+<text x="955" y="534" font-size="25" font-weight="700" fill="#198c83" text-anchor="middle">12→1 selector</text>
+<text x="955" y="568" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">MAPMT 0 → … → 11</text>
+<text x="955" y="597" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">1 MAPMT / turn</text>
+<polyline points="1080,555 1140,555" fill="none" stroke="#198c83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_198c83)"/>
+<rect x="1140" y="496" width="285" height="118" rx="14" fill="white" stroke="#198c83" stroke-width="2"/>
+<text x="1282.5" y="532" font-size="25" font-weight="700" fill="#198c83" text-anchor="middle">FIFO1[1] · packet</text>
+<text x="1282.5" y="566" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">128×128b + tags</text>
+<text x="1282.5" y="595" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">60 beats / Artix block</text>
+<polyline points="1425,555 1580,555" fill="none" stroke="#198c83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_198c83)"/>
+<text x="1501" y="543" font-size="21" font-weight="700" fill="#198c83" text-anchor="middle">i=1</text>
+<rect x="82" y="659" width="1384" height="142" rx="18" fill="#f4f0fa" stroke="#f4f0fa" stroke-width="2"/>
+<text x="105" y="694" font-size="25" font-weight="700" fill="#7962ad" text-anchor="start">Artix 2 input</text>
+<text x="105" y="729" font-size="22" font-weight="400" fill="#567083" text-anchor="start">12×DATA8b</text>
+<text x="105" y="759" font-size="22" font-weight="400" fill="#567083" text-anchor="start">@100MHz</text>
+<text x="105" y="789" font-size="22" font-weight="400" fill="#567083" text-anchor="start">+ VALID/LAST</text>
+<polyline points="291,730 340,730" fill="none" stroke="#7962ad" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_7962ad)"/>
+<rect x="340" y="671" width="430" height="118" rx="14" fill="white" stroke="#7962ad" stroke-width="2"/>
+<text x="555" y="708" font-size="26" font-weight="700" fill="#7962ad" text-anchor="middle">12 × MAPMT paths</text>
+<text x="555" y="743" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">CDC · FIFO0b · packing · gates</text>
+<text x="555" y="772" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">Detail in panel B</text>
+<polyline points="770,730 830,730" fill="none" stroke="#7962ad" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_7962ad)"/>
+<rect x="830" y="671" width="250" height="118" rx="14" fill="white" stroke="#7962ad" stroke-width="2"/>
+<text x="955" y="709" font-size="25" font-weight="700" fill="#7962ad" text-anchor="middle">12→1 selector</text>
+<text x="955" y="743" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">MAPMT 0 → … → 11</text>
+<text x="955" y="772" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">1 MAPMT / turn</text>
+<polyline points="1080,730 1140,730" fill="none" stroke="#7962ad" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_7962ad)"/>
+<rect x="1140" y="671" width="285" height="118" rx="14" fill="white" stroke="#7962ad" stroke-width="2"/>
+<text x="1282.5" y="707" font-size="25" font-weight="700" fill="#7962ad" text-anchor="middle">FIFO1[2] · packet</text>
+<text x="1282.5" y="741" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">128×128b + tags</text>
+<text x="1282.5" y="770" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">60 beats / Artix block</text>
+<polyline points="1425,730 1580,730" fill="none" stroke="#7962ad" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_7962ad)"/>
+<text x="1501" y="718" font-size="21" font-weight="700" fill="#7962ad" text-anchor="middle">i=2</text>
+<rect x="1580" y="321" width="300" height="468" rx="18" fill="#eef3f8" stroke="#317bb1" stroke-width="3"/>
+<text x="1730" y="411" font-size="30" font-weight="700" fill="#173650" text-anchor="middle">3→1 selector</text>
+<text x="1730" y="466" font-size="25" font-weight="400" fill="#1d3448" text-anchor="middle">Fixed cyclic order</text>
+<text x="1730" y="505" font-size="25" font-weight="400" fill="#1d3448" text-anchor="middle">Artix 0 → 1 → 2</text>
+<line x1="1615" y1="532" x2="1845" y2="532" stroke="#d7e2e9" stroke-width="2"/>
+<text x="1730" y="576" font-size="25" font-weight="700" fill="#1d3448" text-anchor="middle">One Artix block</text>
+<text x="1730" y="611" font-size="25" font-weight="700" fill="#1d3448" text-anchor="middle">per turn</text>
+<text x="1730" y="678" font-size="23" font-weight="400" fill="#567083" text-anchor="middle">Wait for the</text>
+<text x="1730" y="709" font-size="23" font-weight="400" fill="#567083" text-anchor="middle">selected source</text>
+<polyline points="1880,555 1960,555" fill="none" stroke="#317bb1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_317bb1)"/>
+<rect x="1960" y="439" width="330" height="232" rx="17" fill="#edf7fa" stroke="#317bb1" stroke-width="2"/>
+<text x="2125" y="478" font-size="25" font-weight="700" fill="#173650" text-anchor="middle">To Pixel Remapping</text>
+<text x="2125" y="521" font-size="26" font-weight="700" fill="#317bb1" text-anchor="middle">AXIS128b@200MHz</text>
+<text x="2125" y="558" font-size="23" font-weight="400" fill="#567083" text-anchor="middle">3.2 GB/s capacity</text>
+<text x="2125" y="609" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">+ source / record tags</text>
+<text x="2125" y="640" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">TLAST: PDM frame end</text>
+<text x="1960" y="723" font-size="23" font-weight="700" fill="#567083" text-anchor="start">128-bit path: CLK200MHz</text>
+<text x="1960" y="757" font-size="22" font-weight="400" fill="#567083" text-anchor="start">FIFO1 keeps TUSER[5:0]</text>
+<rect x="60" y="855" width="1480" height="365" rx="20" fill="#ffffff" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="875" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="905" font-size="26" font-weight="700" fill="white" text-anchor="middle">B</text>
+<text x="142" y="905" font-size="28" font-weight="700" fill="#173650" text-anchor="start">One MAPMT path (36 copies)</text>
+<rect x="474" y="932" width="1038" height="222" rx="14" fill="#f5f8fb" stroke="#d7e2e9" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="502" y="959" font-size="19" font-weight="700" fill="#567083" text-anchor="start">COMMON CLK200MHz</text>
+<text x="89" y="1014" font-size="22" font-weight="700" fill="#1d3448" text-anchor="start">DATA8b</text>
+<text x="89" y="1045" font-size="21" font-weight="400" fill="#567083" text-anchor="start">+ V / L</text>
+<text x="89" y="1076" font-size="21" font-weight="400" fill="#567083" text-anchor="start">100MHz</text>
+<polyline points="188,1031 225,1031" fill="none" stroke="#317bb1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_317bb1)"/>
+<rect x="225" y="976" width="210" height="112" rx="14" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="330" y="1008" font-size="27" font-weight="700" fill="#317bb1" text-anchor="middle">CDC</text>
+<text x="330" y="1041" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">100 → 200MHz</text>
+<text x="330" y="1070" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">8b + TLAST</text>
+<polyline points="435,1031 500,1031" fill="none" stroke="#317bb1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_317bb1)"/>
+<rect x="500" y="976" width="262" height="112" rx="14" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="631" y="1008" font-size="24" font-weight="700" fill="#198c83" text-anchor="middle">FIFO0b · packet</text>
+<text x="631" y="1041" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">512×8b + TLAST</text>
+<text x="631" y="1070" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">72 B / MAPMT</text>
+<polyline points="762,1031 818,1031" fill="none" stroke="#198c83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_198c83)"/>
+<rect x="818" y="976" width="287" height="112" rx="14" fill="#f5f3fb" stroke="#7962ad" stroke-width="2"/>
+<text x="961.5" y="1008" font-size="24" font-weight="700" fill="#7962ad" text-anchor="middle">Pack &amp; pipeline</text>
+<text x="961.5" y="1041" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">zero mask · 8→128b</text>
+<text x="961.5" y="1070" font-size="22" font-weight="400" fill="#1d3448" text-anchor="middle">2× register slice</text>
+<polyline points="1105,1031 1162,1031" fill="none" stroke="#7962ad" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_7962ad)"/>
+<rect x="1162" y="976" width="320" height="112" rx="14" fill="#eef3f8" stroke="#317bb1" stroke-width="2"/>
+<text x="1322" y="1008" font-size="24" font-weight="700" fill="#317bb1" text-anchor="middle">MAPMT record gate</text>
+<text x="1322" y="1041" font-size="21" font-weight="400" fill="#1d3448" text-anchor="middle">Select j · pass until TLAST</text>
+<text x="1322" y="1070" font-size="21" font-weight="400" fill="#1d3448" text-anchor="middle">then wait for next turn</text>
+<polyline points="1322,1093 1322,1125 631,1125 631,1093" fill="none" stroke="#567083" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow_567083)" stroke-dasharray="9 7"/>
+<text x="972" y="1118" font-size="19" font-weight="400" fill="#567083" text-anchor="middle">local TREADY</text>
+<text x="87" y="1186" font-size="23" font-weight="400" fill="#567083" text-anchor="start">CDC crosses clock domains; FIFO0b accumulates a MAPMT packet and absorbs waiting time.</text>
+<rect x="1580" y="855" width="760" height="365" rx="20" fill="#ffffff" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="1602" y="875" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="1623" y="905" font-size="26" font-weight="700" fill="white" text-anchor="middle">C</text>
+<text x="1662" y="905" font-size="28" font-weight="700" fill="#173650" text-anchor="start">TLAST at each aggregation level</text>
+<rect x="1607" y="933" width="706" height="67" rx="10" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="2"/>
+<rect x="1607" y="933" width="7" height="67" rx="3" fill="#317bb1" stroke="#317bb1" stroke-width="2"/>
+<text x="1630" y="960" font-size="22" font-weight="700" fill="#317bb1" text-anchor="start">MAPMT record</text>
+<text x="1862" y="960" font-size="21" font-weight="400" fill="#1d3448" text-anchor="start">5th beat of each MAPMT</text>
+<text x="1630" y="987" font-size="19" font-weight="400" fill="#567083" text-anchor="start">before 12→1</text>
+<rect x="1607" y="1012" width="706" height="67" rx="10" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="2"/>
+<rect x="1607" y="1012" width="7" height="67" rx="3" fill="#198c83" stroke="#198c83" stroke-width="2"/>
+<text x="1630" y="1039" font-size="22" font-weight="700" fill="#198c83" text-anchor="start">Artix block</text>
+<text x="1862" y="1039" font-size="21" font-weight="400" fill="#1d3448" text-anchor="start">MAPMT j=11 · 60th beat</text>
+<text x="1630" y="1066" font-size="19" font-weight="400" fill="#567083" text-anchor="start">into / out of FIFO1</text>
+<rect x="1607" y="1091" width="706" height="67" rx="10" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="2"/>
+<rect x="1607" y="1091" width="7" height="67" rx="3" fill="#7962ad" stroke="#7962ad" stroke-width="2"/>
+<text x="1630" y="1118" font-size="22" font-weight="700" fill="#7962ad" text-anchor="start">PDM frame</text>
+<text x="1862" y="1118" font-size="21" font-weight="400" fill="#1d3448" text-anchor="start">Artix i=2, j=11 · 180th beat</text>
+<text x="1630" y="1145" font-size="19" font-weight="400" fill="#567083" text-anchor="start">after 3→1 + qualification</text>
+<rect x="60" y="1250" width="2280" height="310" rx="20" fill="#ffffff" stroke="#d7e2e9" stroke-width="2"/>
+<rect x="82" y="1270" width="42" height="42" rx="10" fill="#173650" stroke="#173650" stroke-width="2"/>
+<text x="103" y="1300" font-size="26" font-weight="700" fill="white" text-anchor="middle">D</text>
+<text x="142" y="1300" font-size="28" font-weight="700" fill="#173650" text-anchor="start">Output order for one GTU</text>
+<text x="2310" y="1300" font-size="22" font-weight="400" fill="#567083" text-anchor="end">Valid transfers only · clock gaps omitted</text>
+<rect x="95" y="1328" width="665" height="145" rx="13" fill="#edf5fb" stroke="#317bb1" stroke-width="2"/>
+<text x="113" y="1361" font-size="25" font-weight="700" fill="#317bb1" text-anchor="start">Artix 0</text>
+<text x="742" y="1361" font-size="23" font-weight="400" fill="#567083" text-anchor="end">60 beats · 960 B</text>
+<rect x="110.0" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="134.95833333333334" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">0</text>
+<rect x="162.91666666666666" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="187.875" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">1</text>
+<rect x="215.83333333333331" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="240.79166666666666" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">2</text>
+<rect x="268.75" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="293.7083333333333" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">3</text>
+<rect x="321.66666666666663" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="346.62499999999994" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">4</text>
+<rect x="374.5833333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="399.54166666666663" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">5</text>
+<rect x="427.5" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="452.4583333333333" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">6</text>
+<rect x="480.41666666666663" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="505.37499999999994" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">7</text>
+<rect x="533.3333333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="558.2916666666666" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">8</text>
+<rect x="586.25" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="611.2083333333334" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">9</text>
+<rect x="639.1666666666666" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="664.125" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">10</text>
+<rect x="692.0833333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#317bb1" stroke-width="1.3"/>
+<text x="717.0416666666666" y="1414" font-size="23" font-weight="700" fill="#317bb1" text-anchor="middle">11</text>
+<text x="427.5" y="1457" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">MAPMT index j · 5×128b per record</text>
+<rect x="788" y="1328" width="665" height="145" rx="13" fill="#edf8f5" stroke="#198c83" stroke-width="2"/>
+<text x="806" y="1361" font-size="25" font-weight="700" fill="#198c83" text-anchor="start">Artix 1</text>
+<text x="1435" y="1361" font-size="23" font-weight="400" fill="#567083" text-anchor="end">60 beats · 960 B</text>
+<rect x="803.0" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="827.9583333333334" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">0</text>
+<rect x="855.9166666666666" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="880.875" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">1</text>
+<rect x="908.8333333333334" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="933.7916666666667" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">2</text>
+<rect x="961.75" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="986.7083333333334" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">3</text>
+<rect x="1014.6666666666666" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="1039.625" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">4</text>
+<rect x="1067.5833333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="1092.5416666666665" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">5</text>
+<rect x="1120.5" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="1145.4583333333333" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">6</text>
+<rect x="1173.4166666666665" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="1198.3749999999998" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">7</text>
+<rect x="1226.3333333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="1251.2916666666665" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">8</text>
+<rect x="1279.25" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="1304.2083333333333" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">9</text>
+<rect x="1332.1666666666665" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="1357.1249999999998" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">10</text>
+<rect x="1385.0833333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#198c83" stroke-width="1.3"/>
+<text x="1410.0416666666665" y="1414" font-size="23" font-weight="700" fill="#198c83" text-anchor="middle">11</text>
+<text x="1120.5" y="1457" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">MAPMT index j · 5×128b per record</text>
+<rect x="1481" y="1328" width="665" height="145" rx="13" fill="#f4f0fa" stroke="#7962ad" stroke-width="2"/>
+<text x="1499" y="1361" font-size="25" font-weight="700" fill="#7962ad" text-anchor="start">Artix 2</text>
+<text x="2128" y="1361" font-size="23" font-weight="400" fill="#567083" text-anchor="end">60 beats · 960 B</text>
+<rect x="1496.0" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1520.9583333333333" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">0</text>
+<rect x="1548.9166666666667" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1573.875" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">1</text>
+<rect x="1601.8333333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1626.7916666666665" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">2</text>
+<rect x="1654.75" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1679.7083333333333" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">3</text>
+<rect x="1707.6666666666667" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1732.625" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">4</text>
+<rect x="1760.5833333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1785.5416666666665" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">5</text>
+<rect x="1813.5" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1838.4583333333333" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">6</text>
+<rect x="1866.4166666666665" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1891.3749999999998" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">7</text>
+<rect x="1919.3333333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1944.2916666666665" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">8</text>
+<rect x="1972.25" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="1997.2083333333333" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">9</text>
+<rect x="2025.1666666666665" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="2050.125" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">10</text>
+<rect x="2078.083333333333" y="1381" width="49.916666666666664" height="49" rx="5" fill="white" stroke="#7962ad" stroke-width="1.3"/>
+<text x="2103.0416666666665" y="1414" font-size="23" font-weight="700" fill="#7962ad" text-anchor="middle">11</text>
+<text x="1813.5" y="1457" font-size="22" font-weight="400" fill="#567083" text-anchor="middle">MAPMT index j · 5×128b per record</text>
+<text x="2239" y="1364" font-size="22" font-weight="700" fill="#173650" text-anchor="middle">TOTAL</text>
+<text x="2239" y="1405" font-size="25" font-weight="700" fill="#1d3448" text-anchor="middle">180 beats</text>
+<text x="2239" y="1442" font-size="25" font-weight="700" fill="#1d3448" text-anchor="middle">2880 B</text>
+<text x="95" y="1519" font-size="25" font-weight="400" fill="#1d3448" text-anchor="start">GTU=1.05µs: 210 clock cycles at 200MHz · 180 data beats · ideal bus occupancy 85.7%</text>
+<text x="60" y="1599" font-size="22" font-weight="400" fill="#567083" text-anchor="start">Packet mode: normally release after TLAST; a full FIFO can also release data. Buffer depths are configured values.</text>
+<text x="60" y="1632" font-size="21" font-weight="400" fill="#567083" text-anchor="start">Fixed scheduling + buffering; no end-to-end TREADY through the custom muxes. RTL: aabcompass/zynq_board @ 0003fa4ae618.</text>
+</svg>

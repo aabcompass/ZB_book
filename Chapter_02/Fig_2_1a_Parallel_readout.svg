@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Два масштаба параллельного считывания</title>
+  <desc id="desc">Восемь линий PC и одна KI одной SPACIROC3 дают в Artix 72 байта. Они последовательно идут по одной линии DATA. На Zynq каждый из двенадцати входов за 10 нс даёт один байт того же 96-битного слова. Таблица показывает номера тактов по горизонтали и линии по вертикали.</desc>
+  <rect x="0" y="0" width="1600" height="900" rx="0" fill="white" stroke="none" stroke-width="1.4" />
+  <rect x="0" y="0" width="1600" height="9" rx="0" fill="#193753" stroke="none" stroke-width="1.4" />
+  <text x="40" y="64" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="39" font-weight="700" text-anchor="start">Два масштаба параллельного считывания</text>
+  <text x="42" y="101" fill="#49647b" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start">SPB-2  ·  одна плата Cross Board  ·  цифрами на DATA обозначены номера физических линий</text>
+  <rect x="36" y="128" width="1528" height="304" rx="16" fill="#f5f9fc" stroke="#cedce6" stroke-width="1.4" />
+  <rect x="58" y="147" width="40" height="29" rx="11" fill="#193753" stroke="none" stroke-width="1.4" />
+  <text x="78" y="168" fill="white" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">А</text>
+  <text x="112" y="171" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start">Один МАФЭУ и одна SPACIROC3</text>
+  <text x="61" y="206" fill="#49647b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Выходы одной ASIC работают одновременно. Artix собирает данные за один GTU и передаёт запись побайтно.</text>
+  <rect x="66" y="225" width="429" height="180" rx="13" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="87" y="258" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start">Выходы SPACIROC3</text>
+  <line x1="91" y1="277" x2="140" y2="277" stroke="#216b99" stroke-width="2.6" />
+  <line x1="91" y1="285" x2="140" y2="285" stroke="#216b99" stroke-width="2.6" />
+  <line x1="91" y1="293" x2="140" y2="293" stroke="#216b99" stroke-width="2.6" />
+  <line x1="91" y1="301" x2="140" y2="301" stroke="#216b99" stroke-width="2.6" />
+  <line x1="91" y1="309" x2="140" y2="309" stroke="#216b99" stroke-width="2.6" />
+  <line x1="91" y1="317" x2="140" y2="317" stroke="#216b99" stroke-width="2.6" />
+  <line x1="91" y1="325" x2="140" y2="325" stroke="#216b99" stroke-width="2.6" />
+  <line x1="91" y1="333" x2="140" y2="333" stroke="#216b99" stroke-width="2.6" />
+  <text x="156" y="303" fill="#216b99" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">PC0 … PC7</text>
+  <text x="156" y="329" fill="#49647b" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">8 отсчётов × 8 бит на линию</text>
+  <line x1="91" y1="365" x2="140" y2="365" stroke="#087d6c" stroke-width="3" />
+  <text x="156" y="371" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">KI · 8 кодов × 6 бит</text>
+  <line x1="504" y1="316" x2="552" y2="316" stroke="#216b99" stroke-width="3.5" />
+  <path d="M 549 310 L 559 316 L 549 322" fill="none" stroke="#216b99" stroke-width="3" />
+  <rect x="568" y="225" width="443" height="180" rx="13" fill="#eef7fa" stroke="#b7d6e4" stroke-width="1.4" />
+  <text x="591" y="259" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start">Artix-7 · один считыватель</text>
+  <text x="591" y="300" fill="#216b99" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start">64 байта PC + 8 байтов KI</text>
+  <text x="591" y="334" fill="#49647b" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="start">Один код KI занимает один байт.</text>
+  <text x="591" y="373" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">Запись одного МАФЭУ · 72 байта</text>
+  <line x1="1021" y1="316" x2="1068" y2="316" stroke="#087d6c" stroke-width="3.5" />
+  <path d="M 1065 310 L 1075 316 L 1065 322" fill="none" stroke="#087d6c" stroke-width="3" />
+  <rect x="1083" y="225" width="450" height="180" rx="13" fill="#e9f6f2" stroke="#afd9ce" stroke-width="1.4" />
+  <text x="1106" y="259" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start">Выход Artix · линия DATA0</text>
+  <text x="1106" y="296" fill="#49647b" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="start">Байты одной записи по времени</text>
+  <rect x="1106" y="315" width="73" height="40" rx="6" fill="white" stroke="#a9cfc3" stroke-width="1.4" />
+  <text x="1142.5" y="342" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="middle">1</text>
+  <rect x="1194" y="315" width="73" height="40" rx="6" fill="white" stroke="#a9cfc3" stroke-width="1.4" />
+  <text x="1230.5" y="342" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="middle">2</text>
+  <rect x="1282" y="315" width="73" height="40" rx="6" fill="white" stroke="#a9cfc3" stroke-width="1.4" />
+  <text x="1318.5" y="342" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="middle">…</text>
+  <rect x="1370" y="315" width="73" height="40" rx="6" fill="white" stroke="#a9cfc3" stroke-width="1.4" />
+  <text x="1406.5" y="342" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="middle">72</text>
+  <line x1="1107" y1="378" x2="1436" y2="378" stroke="#087d6c" stroke-width="3.5" />
+  <path d="M 1433 372 L 1443 378 L 1433 384" fill="none" stroke="#087d6c" stroke-width="3" />
+  <rect x="36" y="452" width="1528" height="410" rx="16" fill="#f5f9fc" stroke="#cedce6" stroke-width="1.4" />
+  <rect x="58" y="471" width="40" height="29" rx="11" fill="#193753" stroke="none" stroke-width="1.4" />
+  <text x="78" y="492" fill="white" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Б</text>
+  <text x="112" y="495" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start">Двенадцать МАФЭУ и один приёмник Zynq</text>
+  <text x="61" y="530" fill="#49647b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">У каждой ASIC своя линия DATA. Столбец таблицы объединяет байты, которые приёмник выдаёт за один такт.</text>
+  <rect x="63" y="555" width="241" height="49" rx="4" fill="#e1ebf3" stroke="#cedce6" stroke-width="1.4" />
+  <text x="183.5" y="586" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Линия Artix</text>
+  <rect x="306" y="555" width="171" height="49" rx="4" fill="#e1ebf3" stroke="#cedce6" stroke-width="1.4" />
+  <text x="391.5" y="586" fill="#775396" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Такт 1</text>
+  <rect x="479" y="555" width="171" height="49" rx="4" fill="#e1ebf3" stroke="#cedce6" stroke-width="1.4" />
+  <text x="564.5" y="586" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Такт 2</text>
+  <rect x="652" y="555" width="143" height="49" rx="4" fill="#e1ebf3" stroke="#cedce6" stroke-width="1.4" />
+  <text x="723.5" y="586" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">…</text>
+  <rect x="797" y="555" width="171" height="49" rx="4" fill="#e1ebf3" stroke="#cedce6" stroke-width="1.4" />
+  <text x="882.5" y="586" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Такт 72</text>
+  <rect x="63" y="606" width="241" height="49" rx="4" fill="#e4f3ee" stroke="#cedce6" stroke-width="1.4" />
+  <text x="183.5" y="637" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">DATA0</text>
+  <rect x="306" y="606" width="171" height="49" rx="4" fill="#e4f3ee" stroke="#cedce6" stroke-width="1.4" />
+  <text x="391.5" y="637" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">0x12</text>
+  <rect x="479" y="606" width="171" height="49" rx="4" fill="#e4f3ee" stroke="#cedce6" stroke-width="1.4" />
+  <text x="564.5" y="637" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">0x34</text>
+  <rect x="652" y="606" width="143" height="49" rx="4" fill="#e4f3ee" stroke="#cedce6" stroke-width="1.4" />
+  <text x="723.5" y="637" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">…</text>
+  <rect x="797" y="606" width="171" height="49" rx="4" fill="#e4f3ee" stroke="#cedce6" stroke-width="1.4" />
+  <text x="882.5" y="637" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Байт 72</text>
+  <rect x="63" y="657" width="241" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="183.5" y="688" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">DATA1</text>
+  <rect x="306" y="657" width="171" height="49" rx="4" fill="#f1eaf6" stroke="#cedce6" stroke-width="1.4" />
+  <text x="391.5" y="688" fill="#775396" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">0x41</text>
+  <rect x="479" y="657" width="171" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="564.5" y="688" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">0x57</text>
+  <rect x="652" y="657" width="143" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="723.5" y="688" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">…</text>
+  <rect x="797" y="657" width="171" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="882.5" y="688" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Байт 72</text>
+  <rect x="63" y="708" width="241" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="183.5" y="739" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">DATA2 … DATA10</text>
+  <rect x="306" y="708" width="171" height="49" rx="4" fill="#f1eaf6" stroke="#cedce6" stroke-width="1.4" />
+  <text x="391.5" y="739" fill="#775396" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">⋮</text>
+  <rect x="479" y="708" width="171" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="564.5" y="739" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">⋮</text>
+  <rect x="652" y="708" width="143" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="723.5" y="739" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">…</text>
+  <rect x="797" y="708" width="171" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="882.5" y="739" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">⋮</text>
+  <rect x="63" y="759" width="241" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="183.5" y="790" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">DATA11</text>
+  <rect x="306" y="759" width="171" height="49" rx="4" fill="#f1eaf6" stroke="#cedce6" stroke-width="1.4" />
+  <text x="391.5" y="790" fill="#775396" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">0x80</text>
+  <rect x="479" y="759" width="171" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="564.5" y="790" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">0x09</text>
+  <rect x="652" y="759" width="143" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="723.5" y="790" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">…</text>
+  <rect x="797" y="759" width="171" height="49" rx="4" fill="white" stroke="#cedce6" stroke-width="1.4" />
+  <text x="882.5" y="790" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Байт 72</text>
+  <text x="64" y="835" fill="#49647b" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">Пример значений в шестнадцатеричной системе.</text>
+  <rect x="1000" y="554" width="533" height="115" rx="12" fill="#edf7f3" stroke="#bedcd2" stroke-width="1.4" />
+  <text x="1020" y="587" fill="#087d6c" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">По строке → запись одного МАФЭУ</text>
+  <text x="1020" y="622" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">72 последовательных байта за 72 такта.</text>
+  <text x="1020" y="651" fill="#49647b" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">У каждого байта одна и та же позиция в слове.</text>
+  <rect x="1000" y="686" width="533" height="120" rx="12" fill="#f3eff8" stroke="#d6cae1" stroke-width="1.4" />
+  <text x="1020" y="720" fill="#775396" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">По столбцу ↓ слово приёмника</text>
+  <text x="1020" y="755" fill="#193753" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">12 линий × 8 бит = 96 бит за 10 нс.</text>
+  <text x="1020" y="785" fill="#49647b" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="start">По одному байту от каждого из 12 МАФЭУ.</text>
+</svg>

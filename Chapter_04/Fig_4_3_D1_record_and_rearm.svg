@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1610" height="962" viewBox="0 0 1610 962" role="img" aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif">
+  <title id="title">How a D1 event record reaches DDR3 and how capture resumes</title>
+  <desc id="desc">The ARM reads event metadata from Flow Control registers and writes them into the D1 event record. DMA transfers 128 successive frames directly to the frames array in DDR3. The lower panel follows one event from DMA setup through packet readout, the wait for release and preparation of the next buffer.</desc>
+  <rect x="0" y="0" width="1610" height="962" fill="#f5f8fa" stroke="none" stroke-width="1.6" rx="0"/>
+  <rect x="0" y="0" width="1610" height="106" fill="#173650" stroke="none" stroke-width="1.6" rx="0"/>
+  <text x="37" y="25" font-size="15" fill="#bdd6e6" font-weight="700" text-anchor="start">FIGURE 4.3  ·  SOC ZYNQBOARD / SPB-2</text>
+  <text x="36" y="65" font-size="36" fill="white" font-weight="700" text-anchor="start">From a trigger to a D1 record in DDR3</text>
+  <text x="38" y="93" font-size="19" fill="#d7e6ed" font-weight="400" text-anchor="start">One PDM  ·  timestamps and trigger information  ·  128 full frames per event</text>
+  <rect x="28" y="128" width="1554" height="473" fill="white" stroke="#c7d9e3" stroke-width="1.6" rx="14"/>
+  <text x="54" y="166" font-size="24" fill="#173650" font-weight="700" text-anchor="start">Two paths into one event record</text>
+  <text x="56" y="205" font-size="18" fill="#506c80" font-weight="700" text-anchor="start">Sources</text>
+  <text x="888" y="205" font-size="18" fill="#506c80" font-weight="700" text-anchor="start">D1 record in processor memory</text>
+  <rect x="54" y="222" width="595" height="159" fill="#e7f4f1" stroke="#a8d1c9" stroke-width="1.6" rx="10"/>
+  <text x="75" y="260" font-size="22" fill="#087b71" font-weight="700" text-anchor="start">Flow Control  ·  event registers</text>
+  <text x="76" y="291" font-size="17" fill="#087b71" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">0x50</text>
+  <text x="157" y="291" font-size="18" fill="#1d3448" font-weight="400" text-anchor="start">GTU count within the second</text>
+  <text x="76" y="319" font-size="17" fill="#087b71" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">0x54</text>
+  <text x="157" y="319" font-size="18" fill="#1d3448" font-weight="400" text-anchor="start">Trigger flags and trigger information</text>
+  <text x="76" y="347" font-size="17" fill="#087b71" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">0x58</text>
+  <text x="157" y="347" font-size="18" fill="#1d3448" font-weight="400" text-anchor="start">Unix seconds</text>
+  <text x="76" y="373" font-size="15" fill="#506c80" font-weight="400" text-anchor="start">ARM also reads the board ID and event counters.</text>
+  <rect x="54" y="409" width="595" height="144" fill="#e9f2f8" stroke="#aecbdc" stroke-width="1.6" rx="10"/>
+  <text x="75" y="446" font-size="22" fill="#286f9e" font-weight="700" text-anchor="start">DMA  ·  S2MM</text>
+  <text x="75" y="481" font-size="18" fill="#1d3448" font-weight="400" text-anchor="start">Flow Control supplies 46,080 words of 64 bits.</text>
+  <text x="75" y="512" font-size="18" fill="#1d3448" font-weight="400" text-anchor="start">ARM sets the destination address before capture.</text>
+  <rect x="885" y="222" width="668" height="159" fill="#e7f4f1" stroke="#a8d1c9" stroke-width="1.6" rx="10"/>
+  <text x="907" y="260" font-size="22" fill="#087b71" font-weight="700" text-anchor="start">Event metadata</text>
+  <text x="907" y="296" font-size="19" fill="#1d3448" font-weight="400" text-anchor="start">Time, trigger type and local trigger information</text>
+  <text x="907" y="329" font-size="19" fill="#1d3448" font-weight="400" text-anchor="start">Board ID, internal event count and CLKB event count</text>
+  <rect x="885" y="409" width="668" height="144" fill="#e9f2f8" stroke="#aecbdc" stroke-width="1.6" rx="10"/>
+  <text x="907" y="444" font-size="22" fill="#286f9e" font-weight="700" text-anchor="start">frames[0 … 127]   ·   368,640 bytes</text>
+  <rect x="906" y="461" width="113" height="39" fill="#d7eaf5" stroke="none" stroke-width="1.6" rx="4"/>
+  <text x="962.5" y="487" font-size="17" fill="#286f9e" font-weight="700" text-anchor="middle">Frame 0</text>
+  <rect x="1025" y="461" width="113" height="39" fill="#d7eaf5" stroke="none" stroke-width="1.6" rx="4"/>
+  <text x="1081.5" y="487" font-size="17" fill="#286f9e" font-weight="700" text-anchor="middle">Frame 1</text>
+  <rect x="1144" y="461" width="105" height="39" fill="#d7eaf5" stroke="none" stroke-width="1.6" rx="4"/>
+  <text x="1196.5" y="487" font-size="17" fill="#286f9e" font-weight="700" text-anchor="middle">…</text>
+  <rect x="1255" y="461" width="124" height="39" fill="#d7eaf5" stroke="none" stroke-width="1.6" rx="4"/>
+  <text x="1317.0" y="487" font-size="17" fill="#286f9e" font-weight="700" text-anchor="middle">Frame 126</text>
+  <rect x="1385" y="461" width="146" height="39" fill="#d7eaf5" stroke="none" stroke-width="1.6" rx="4"/>
+  <text x="1458.0" y="487" font-size="17" fill="#286f9e" font-weight="700" text-anchor="middle">Frame 127</text>
+  <text x="908" y="532" font-size="18" fill="#1d3448" font-weight="400" text-anchor="start">2,880 bytes per frame   ·   chronological order</text>
+  <path d="M 650 308 H 876" stroke="#087b71" stroke-width="3" fill="none"/>
+  <path d="M 870 303 L 880 308 L 870 313" stroke="#087b71" stroke-width="3" fill="none"/>
+  <text x="765" y="289" font-size="17" fill="#087b71" font-weight="700" text-anchor="middle">ARM reads / writes</text>
+  <path d="M 650 484 H 876" stroke="#286f9e" stroke-width="3" fill="none"/>
+  <path d="M 870 479 L 880 484 L 870 489" stroke="#286f9e" stroke-width="3" fill="none"/>
+  <text x="765" y="465" font-size="18" fill="#286f9e" font-weight="700" text-anchor="middle">S_AXI_HP0</text>
+  <text x="55" y="582" font-size="17" fill="#506c80" font-weight="400" text-anchor="start">Register offsets are in bytes from the Flow Control base address 0x43C50000.</text>
+  <rect x="28" y="624" width="1554" height="310" fill="white" stroke="#c7d9e3" stroke-width="1.6" rx="14"/>
+  <text x="54" y="666" font-size="24" fill="#173650" font-weight="700" text-anchor="start">Capture and rearm</text>
+  <rect x="54" y="702" width="315" height="160" fill="#f4f7fa" stroke="#c7d9e3" stroke-width="1.6" rx="10"/>
+  <text x="73" y="738" font-size="21" fill="#173650" font-weight="700" text-anchor="start">Prepare the first buffer</text>
+  <text x="73" y="772" font-size="16" fill="#506c80" font-weight="400" text-anchor="start">ARM programs DMA for one</text>
+  <text x="73" y="799" font-size="16" fill="#506c80" font-weight="400" text-anchor="start">event, then starts DataProvider.</text>
+  <rect x="408" y="702" width="338" height="160" fill="#f4f7fa" stroke="#c7d9e3" stroke-width="1.6" rx="10"/>
+  <text x="427" y="738" font-size="21" fill="#173650" font-weight="700" text-anchor="start">Write the frame array</text>
+  <text x="427" y="772" font-size="16" fill="#506c80" font-weight="400" text-anchor="start">DMA writes each selected frame.</text>
+  <text x="427" y="799" font-size="16" fill="#506c80" font-weight="400" text-anchor="start">Packet TLAST marks the last word.</text>
+  <rect x="786" y="702" width="350" height="160" fill="#f4f7fa" stroke="#c7d9e3" stroke-width="1.6" rx="10"/>
+  <text x="805" y="738" font-size="21" fill="#173650" font-weight="700" text-anchor="start">Poll Flow Control</text>
+  <text x="805" y="772" font-size="16" fill="#506c80" font-weight="400" text-anchor="start">After packet end and relaxation,</text>
+  <text x="805" y="799" font-size="16" fill="#506c80" font-weight="400" text-anchor="start">state 7 signals a wait for RELEASE.</text>
+  <rect x="1174" y="702" width="379" height="160" fill="#f4f7fa" stroke="#c7d9e3" stroke-width="1.6" rx="10"/>
+  <text x="1193" y="738" font-size="21" fill="#173650" font-weight="700" text-anchor="start">Release for the next event</text>
+  <text x="1193" y="772" font-size="16" fill="#506c80" font-weight="400" text-anchor="start">ARM finalizes the record and prepares</text>
+  <text x="1193" y="799" font-size="16" fill="#506c80" font-weight="400" text-anchor="start">the next DMA buffer. It then pulses</text>
+  <text x="1193" y="826" font-size="16" fill="#506c80" font-weight="400" text-anchor="start">RELEASE (0x0C, bit 0).</text>
+  <path d="M 370 784 H 402" stroke="#73549a" stroke-width="3" fill="none"/>
+  <path d="M 396 779 L 406 784 L 396 789" stroke="#73549a" stroke-width="3" fill="none"/>
+  <path d="M 747 784 H 780" stroke="#73549a" stroke-width="3" fill="none"/>
+  <path d="M 774 779 L 784 784 L 774 789" stroke="#73549a" stroke-width="3" fill="none"/>
+  <path d="M 1137 784 H 1168" stroke="#73549a" stroke-width="3" fill="none"/>
+  <path d="M 1162 779 L 1172 784 L 1162 789" stroke="#73549a" stroke-width="3" fill="none"/>
+  <text x="55" y="903" font-size="18" fill="#506c80" font-weight="400" text-anchor="start">START enables new triggers. PAUSE4FTP holds off new captures while the application frees record buffers.</text>
+</svg>
